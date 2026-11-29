@@ -18,7 +18,6 @@ number | group | name | source
 1019 | Local | ACE Country Radio KPVM-LD (480p) | iptv-org US
 1020 | Local | Ace TV KCKS-LD (720p) | iptv-org US
 1021 | Local | AWE Plus KPVM-LD (484p) | iptv-org US
-1022 | Local | CBS 6 Richmond WTVR | Tubi
 1023 | Local | CBS KIRO-TV (1080p) | iptv-org US
 1024 | Local | CBS KWTV-DT (720p) [Not 24/7] | iptv-org US
 1025 | Local | CBS KZTV (720p) | iptv-org US
@@ -128,32 +127,28 @@ number | group | name | source
 1138 | Local | UniMas WXTV-DT (1080p) | iptv-org US
 1139 | Local | Univision KMEX-DT (1080p) [Geo-blocked] | iptv-org US
 1140 | Local | Univision WLTV-DT (720p) | iptv-org US
-1141 | Entertainment | Very Boston WCVB | Tubi
 1142 | Local | WATC-DT 57.1 (1080p) | iptv-org US
 1143 | Local | WATC-DT 57.2 (720p) | iptv-org US
 1144 | Local | Watch it KID! (720p) | iptv-org US
-1145 | Entertainment | WBAL Very Baltimore 11 | Tubi
 1146 | Local | WBTV 64.1 (720p) | iptv-org US
 1147 | Local | WCETV Digital Channel 31.8 | iptv-org US
 1148 | Local | WCOT (720p) | iptv-org US
-1149 | Entertainment | WGAL Very Lancaster 8 | Tubi
 1150 | Local | WGGS-TV 16.1 | iptv-org US
 1151 | Local | WHOH-TV (360p) | iptv-org US
 1152 | Local | WLMB (1080p) | iptv-org US
 1153 | Local | WLNG Radio (410p) [Not 24/7] | iptv-org US
-1154 | Entertainment | WMAR 2 Baltimore | Tubi
 1155 | Local | World Channel WGTV (1080p) | iptv-org US
 1156 | Local | WOX TV (1080p) | iptv-org US
 1157 | Local | WPLG 10.1 (720p) | iptv-org US
 1158 | Local | WPS-TV (360p) | iptv-org US
 1159 | Local | WSOC Now (1080p) [Geo-blocked] | iptv-org US
-1160 | Entertainment | WUSA DC/MD/VA 9 | Tubi
 1161 | Local | WVCU-LP (1080p) | iptv-org US
 1162 | Local | WVVH-CD 18.1 (720p) | iptv-org US
 1163 | Local | WWON-TV Channel 48 | iptv-org US
 1164 | Local | Youtoo America KVVB-LD (1080p) [Not 24/7] | iptv-org US
 1170 | Local | CBS News Boston | Pluto TV
 1173 | Local | OAN Plus KPVM-LD (1080p) | iptv-org US
+1177 | Entertainment | KCCI Very Iowa Des Moines 8 | Tubi
 1183 | Local | ABC KATC (1080p) | iptv-org US
 1184 | Local | ABC KIVI-TV (1080p) | iptv-org US
 1185 | Local | ABC WBAY-TV (1080p) [Geo-blocked] | iptv-org US
@@ -275,6 +270,7 @@ number | group | name | source
 2070 | News | First Alert 4 St. Louis | Roku Channel
 2071 | News | The First TV (1080p) | iptv-org US
 2075 | News | Fox News Radio (720p) | iptv-org US
+2076 | News | FRANCE 24 | Plex
 2077 | News | Free Speech TV (720p) | iptv-org US
 2078 | News | The Hill | Samsung TV Plus
 2079 | News | HLN (720p) | iptv-org US
@@ -288,8 +284,8 @@ number | group | name | source
 2088 | News | NBC News NOW (1080p) | iptv-org US
 2089 | News | News of the World Arabic (720p) | iptv-org US
 2090 | News | News of the World USA (1080p) | iptv-org US
-2091 | News | News12 Conneticut (1080p) [Geo-blocked] | iptv-org US
 2092 | News | News12 Westchester (1080p) [Geo-blocked] | iptv-org US
+2093 | News | News12+ Connecticut (1080p) [Geo-blocked] | iptv-org US
 2094 | News | News12+ Hudson Valley (1080p) [Geo-blocked] | iptv-org US
 2095 | News | News12+ Long Island (1080p) [Geo-blocked] | iptv-org US
 2096 | News | News12+ New Jersey (1080p) [Geo-blocked] | iptv-org US
@@ -330,9 +326,12 @@ number | group | name | source
 2132 | News | Yahoo Finance | Samsung TV Plus
 2133 | News | Yahoo! Finance (1080p) | iptv-org US
 2134 | News | The Young Turks (720p) | iptv-org US
+2136 | News | News12 Bronx (1080p) [Geo-blocked] | iptv-org US
+2137 | News | News12+ New York (1080p) [Geo-blocked] | iptv-org US
 2140 | Culture & Heritage | theGrio | Tubi
 2144 | News | CNN Headlines (1080p) [Geo-blocked] | iptv-org US
 2145 | News | CBS News Texas | Pluto TV
+2147 | News | KMTV 3 News Omaha | Tubi
 2148 | News | News12 New York (1080p) | iptv-org US
 2149 | News | FINTECH.TV (1080p) | iptv-org US
 3000 | Government | AccessVision Channel 17 (720p) | iptv-org US
@@ -341,6 +340,7 @@ number | group | name | source
 3003 | Government | ATXN1 (1080p) | iptv-org US
 3004 | Government | ATXN2 (1080p) | iptv-org US
 3005 | Government | BATV Government Channel (1080p) | iptv-org US
+3006 | Government | Brevard Government Access TV (720p) | iptv-org US
 3007 | Government | CFM TV Channel 98 (360p) | iptv-org US
 3008 | Government | Channel 10 (United States) (720p) | iptv-org US
 3009 | Government | City of Fort Pierce (720p) | iptv-org US
@@ -348,6 +348,7 @@ number | group | name | source
 3011 | Government | City of Pompano Beach (720p) | iptv-org US
 3012 | Government | City TV Channel 3/41 (360p) | iptv-org US
 3013 | Government | CityTV 20 Santa Monica (360p) [Not 24/7] | iptv-org US
+3014 | Government | CityTV San Diego (360p) | iptv-org US
 3015 | Government | CMAP Channel 17 (720p) | iptv-org US
 3016 | Government | Cruz TV (1080p) | iptv-org US
 3017 | Government | CT-N Court Feed (360p) [Not 24/7] | iptv-org US
@@ -370,6 +371,7 @@ number | group | name | source
 3034 | Government | Hillsborough TV (360p) | iptv-org US
 3035 | Government | HTV 1 Houston Television (720p) | iptv-org US
 3036 | Government | HTV 2 Houston Television (720p) | iptv-org US
+3037 | Government | Kern County TV (720p) | iptv-org US
 3038 | Government | Lake Havasu City 4 (360p) | iptv-org US
 3039 | Government | Leominster TV Government (720p) | iptv-org US
 3040 | Government | Lex TV (720p) | iptv-org US
@@ -379,14 +381,21 @@ number | group | name | source
 3045 | Government | Monroe County TV (1080p) | iptv-org US
 3046 | Government | Natick Government Channel (720p) | iptv-org US
 3047 | Government | Natick Public Access Channel (720p) | iptv-org US
+3048 | Government | NMBTV (720p) | iptv-org US
+3049 | Government | Olelo 49 (720p) | iptv-org US
+3050 | Government | Olelo 54 (720p) | iptv-org US
+3051 | Government | Ontario Public Access Channel (360p) | iptv-org US
 3052 | Government | Orange Government Access TV (720p) | iptv-org US
 3053 | Government | PBC TV Channel 20 (720p) | iptv-org US
+3054 | Government | PCTV 26 (480p) | iptv-org US
 3055 | Government | The Peninsula Channel (720p) | iptv-org US
 3056 | Government | PHLgovTV (720p) | iptv-org US
 3057 | Government | PHXTV (720p) | iptv-org US
 3058 | Government | PSL TV (360p) | iptv-org US
 3059 | Government | RVTV Civic (720p) | iptv-org US
+3060 | Government | SFGovTV (720p) | iptv-org US
 3061 | Government | SMCTV Channel 23 (720p) | iptv-org US
+3062 | Government | SPTV (360p) | iptv-org US
 3063 | Government | TV4 (United States) (360p) | iptv-org US
 3064 | Government | TVSA Government Channel (720p) | iptv-org US
 3065 | Government | YouDotGov (1080p) | iptv-org US
@@ -406,6 +415,8 @@ number | group | name | source
 4008 | Community TV | BATV Public Channel (1080p) | iptv-org US
 4009 | Community TV | Berks Community TV (1080p) | iptv-org US
 4010 | Community TV | Best of BATV Channel (1080p) | iptv-org US
+4011 | Community TV | BHTV10 (720p) | iptv-org US
+4012 | Community TV | BHTV35 (720p) | iptv-org US
 4013 | Community TV | BMC-HD TV (720p) | iptv-org US
 4014 | Community TV | CAN TV19 (1080p) | iptv-org US
 4015 | Community TV | CAN TV21 (1080p) | iptv-org US
@@ -428,6 +439,8 @@ number | group | name | source
 4036 | Community TV | The Monterey Channel (720p) | iptv-org US
 4037 | Community TV | MRVTV Channel 44 (720p) | iptv-org US
 4038 | Community TV | MRVTV Channel 45 (720p) | iptv-org US
+4039 | Community TV | Olelo 53 (720p) | iptv-org US
+4040 | Community TV | Olelo 55 (720p) | iptv-org US
 4041 | Community TV | SLO County Channel 21 (360p) | iptv-org US
 4042 | Community TV | Sound View Community Media (480p) | iptv-org US
 4043 | Community TV | TAP TV Channel 23 (720p) | iptv-org US
@@ -620,6 +633,8 @@ number | group | name | source
 6189 | Sports | Todo Cine | Roku Channel
 6193 | Sports | Swerve Sports Talk | Roku Channel
 6194 | Sports | Pickleball TV (1080p) [Geo-blocked] | iptv-org US
+6197 | Sports | ACL Cornhole TV (1080p) | iptv-org US
+6198 | Sports | Sports First TV (1080p) | iptv-org US
 7000 | Movies | 00s Replay | Pluto TV
 7001 | Movies | 21 Jump Street | Samsung TV Plus
 7002 | Movies | 24 Hour Free Movies | Plex
@@ -701,6 +716,7 @@ number | group | name | source
 7078 | Movies | FilmRise Series Gratis | Plex
 7079 | Movies | FilmRise Western | Samsung TV Plus
 7080 | Movies | Flicks of Fury | Pluto TV
+7081 | Movies | Free Movies Plus | Plex
 7082 | Movies | FrightFlix (720p) | iptv-org US
 7083 | Movies | Genie K-Drama | Samsung TV Plus
 7084 | Movies | Genie K-Movie | Samsung TV Plus
@@ -1081,7 +1097,6 @@ number | group | name | source
 12091 | Entertainment | Silent Witness and New Tricks | Tubi
 12092 | Crime & Mystery | To Catch a Smuggler | Samsung TV Plus
 12095 | Crime & Mystery | TruBlu | Samsung TV Plus
-12096 | Crime & Mystery | TruBlu Crime Channel | Roku Channel
 12097 | Crime & Mystery | True Crime Network (1080p) [Geo-blocked] | iptv-org US
 12098 | Crime & Mystery | True Crime Now (1080p) | iptv-org US
 12099 | Crime & Mystery | TV One Crime & Justice | Samsung TV Plus
@@ -1093,7 +1108,6 @@ number | group | name | source
 12105 | Entertainment | The FBI Files | Tubi
 12106 | Crime & Mystery | JAIL | Roku Channel
 12107 | Crime & Mystery | Los Asesinatos de Midsomer | Roku Channel
-12108 | Crime & Mystery | Paternity Court | Roku Channel
 12109 | Crime & Mystery | Real Crime | Roku Channel
 12110 | Crime & Mystery | True Crime Now | Tubi
 12114 | Crime & Mystery | Reelz Famous & Infamous (1080p) | iptv-org US
@@ -1143,6 +1157,7 @@ number | group | name | source
 13041 | Reality | Fear Factor | Samsung TV Plus
 13042 | Reality | Fear Factor (1080p) | iptv-org US
 13043 | Reality | Forged In Fire | Samsung TV Plus
+13044 | Reality | Four in a Bed | Plex
 13045 | Reality | Ghost Hunters | Pluto TV
 13046 | Reality | Gordon Ramsay's Hell's Kitchen | Pluto TV
 13048 | Reality | Hell's Kitchen | Samsung TV Plus
@@ -1565,6 +1580,7 @@ number | group | name | source
 18032 | Kids & Family | Family Ties | Pluto TV
 18033 | Kids & Family | Family Unscripted | Plex
 18034 | Kids & Family | FilmRise Kids | Plex
+18035 | Kids & Family | Fluffy TV | Plex
 18036 | Kids & Family | FMH Kids (720p) | iptv-org US
 18037 | Kids & Family | Garfield and Friends | Pluto TV
 18039 | Kids & Family | Go Go Gadget! | Pluto TV
@@ -1650,7 +1666,6 @@ number | group | name | source
 18122 | Kids & Family | TVS Pinball Network (480p) | iptv-org US
 18123 | Kids & Family | Y2Kids TV | Pluto TV
 18124 | Kids & Family | ZooMoo | Samsung TV Plus
-18126 | Kids & Family | Fluffy TV | Roku Channel
 18127 | Kids & Family | Cartoon Network (United States) [Not 24/7;Geo-blocked] | iptv-org US
 18128 | Kids & Family | Nick Jr. (United States) (720p) | iptv-org US
 18129 | Kids & Family | Nicktoons (United States) (720p) | iptv-org US
@@ -2018,12 +2033,13 @@ number | group | name | source
 23084 | Spanish | EWTN (United States) Spanish (720p) [Geo-blocked] | iptv-org US
 23085 | Spanish | FilAmTV Network (1080p) | iptv-org US
 23086 | Spanish | Fox Sports En Español | Tubi
+23087 | Spanish | FreeTV Acción | Plex
 23088 | Spanish | FreeTV Asia | Roku Channel
+23091 | Spanish | FreeTV Drama | Plex
 23092 | Spanish | FreeTV Estelar | Samsung TV Plus
 23097 | Spanish | FreeTV Terror | Roku Channel
 23098 | Spanish | Galanes | Samsung TV Plus
 23099 | Spanish | Galavision East HD (1080p) [Geo-blocked] | iptv-org US
-23100 | Spanish | Galavision West (720p) | iptv-org US
 23101 | Spanish | Galavision West HD (1080p) [Geo-blocked] | iptv-org US
 23102 | Spanish | Historia | Samsung TV Plus
 23105 | Spanish | Investiga | Pluto TV
@@ -2115,7 +2131,6 @@ number | group | name | source
 23208 | Spanish | RCN Noticias | Roku Channel
 23209 | Spanish | Runtime Español | Roku Channel
 23210 | Spanish | Todo Novelas Más Pasiones | Roku Channel
-23216 | Spanish | FreeTV Acción | Roku Channel
 23217 | Spanish | FreeTV Clásico | Roku Channel
 23218 | Spanish | FreeTV Hits | Roku Channel
 23219 | Spanish | FreeTV Sureño | Roku Channel
@@ -2260,6 +2275,7 @@ number | group | name | source
 26123 | Entertainment | Payam-e-Afghan TV (480p) [Not 24/7] | iptv-org US
 26124 | Entertainment | PCT Channel 26 (720p) | iptv-org US
 26125 | Entertainment | PCT Channel 27 (720p) | iptv-org US
+26126 | Entertainment | PCTV 28 (480p) | iptv-org US
 26128 | Entertainment | PhillyCAM (720p) | iptv-org US
 26132 | Entertainment | PixL TV (720p) | iptv-org US
 26146 | Entertainment | Roar (1080p) | iptv-org US
@@ -2269,6 +2285,8 @@ number | group | name | source
 26153 | Entertainment | RVTV Grants Pass (720p) | iptv-org US
 26154 | Entertainment | RVTV Prime (720p) | iptv-org US
 26155 | Entertainment | RVTV Voices (720p) | iptv-org US
+26160 | Entertainment | Scottsdale Channel 11 | iptv-org US
+26163 | Entertainment | SFGovTV2 (720p) | iptv-org US
 26164 | Entertainment | SGTN-49 (720p) | iptv-org US
 26166 | Entertainment | Shout! Factory TV (1080p) | iptv-org US
 26170 | Entertainment | SMCTV Channel 25 (720p) | iptv-org US
@@ -2310,5 +2328,4 @@ number | group | name | source
 26259 | Entertainment | Home.Made.Nation (1080p) | iptv-org US
 26260 | Entertainment | Love Thy Neighbor (1080p) [Geo-blocked] | iptv-org US
 26261 | Entertainment | Spark TV Light & Love (1080p) | iptv-org US
-26262 | Entertainment | TSTV (720p) | iptv-org US
 26263 | Entertainment | America TeVe (1080p) | iptv-org US

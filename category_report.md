@@ -1,37 +1,37 @@
 # Category report
 
-Generated 2026-11-29. 2330 channels.
+Generated 2026-11-30. 2320 channels.
 
 | Group | Channels |
 |---|---|
 | Local | 196 |
-| News | 135 |
+| News | 139 |
 | Government | 70 |
 | Community TV | 46 |
 | Weather | 10 |
-| Sports | 172 |
-| Movies | 211 |
+| Sports | 174 |
+| Movies | 201 |
 | Holiday | 18 |
-| Classic TV | 30 |
+| Classic TV | 29 |
 | Comedy | 86 |
 | Drama | 26 |
-| Crime & Mystery | 101 |
-| Reality | 100 |
+| Crime & Mystery | 102 |
+| Reality | 99 |
 | Sci-Fi & Fantasy | 34 |
 | Documentary | 112 |
-| Lifestyle | 145 |
+| Lifestyle | 144 |
 | Game Shows | 36 |
 | Kids & Family | 127 |
 | Anime & Gaming | 44 |
 | Music | 95 |
 | Relaxation | 21 |
-| Religious | 116 |
-| Spanish | 189 |
+| Religious | 115 |
+| Spanish | 187 |
 | Culture & Heritage | 70 |
 | Shopping | 20 |
-| Entertainment | 120 |
+| Entertainment | 119 |
 
-## Still in Entertainment (120)
+## Still in Entertainment (119)
 
 ### General (37)
 AFTV (1080p), AMGA TV (720p) [Not 24/7], AMP 1 (720p), Binge (720p), NAT TV (1080p), NCTV79 (1080p), NTD TV (1080p), NTD TV West (720p), Pacific Island Network (1080p), Pars TV, Payam-e-Afghan TV (480p) [Not 24/7], PCT Channel 26 (720p), PCT Channel 27 (720p), PCTV 28 (480p), PhillyCAM (720p), RTH-TV1 (1080p), RTVi US (1080p), RVTV Grants Pass (720p), RVTV Prime (720p), RVTV Voices (720p), Scottsdale Channel 11, SFGovTV2 (720p), SGTN-49 (720p), Shout! Factory TV (1080p), SMCTV Channel 25 (720p) ...
@@ -42,8 +42,8 @@ AFTV (1080p), AMGA TV (720p) [Not 24/7], AMP 1 (720p), Binge (720p), NAT TV (108
 ### Fast Tubi (20)
 FOX LOCAL New York, FOX LOCAL Washington DC, KCCI Very Iowa Des Moines 8, Jesser, Real Madrid, UEFA.tv, Hersphere, MADtv, Chasing Criminals, Silent Witness and New Tricks, The FBI Files, The Breakfast Club on iHeartRadio, Love & Marriage, Ghosts are Real, Paws & Claws, Sweet Escapes, Welcome Home, Lucha Plus, Jubilee, The Biggest Loser
 
-### Undefined (15)
-CC-TV (720p), Celebrity Scene TV (720p), CTV (United States) (480p), Fast TV (720p), Homeful US (1080p), MTC, PixL TV (720p), RVTV (1080p), The Walk TV, Window TV (720p), Semillitas TV (1080p), 3TV (1080p) [Geo-blocked], The Hill TV (1080p), Spark TV Light & Love (1080p), America TeVe (1080p)
+### Undefined (14)
+CC-TV (720p), Celebrity Scene TV (720p), CTV (United States) (480p), Fast TV (720p), Homeful US (1080p), MTC, PixL TV (720p), RVTV (1080p), The Walk TV, Window TV (720p), Semillitas TV (1080p), 3TV (1080p) [Geo-blocked], The Hill TV (1080p), Spark TV Light & Love (1080p)
 
 ### United States (12)
 AddictaTV, Aliwko, Alternative, Bizaar, BOOT, Cindie TV, Combat War Channel, Creator Television, Dove, Entertains, FEVA TV, A Touch of Frost

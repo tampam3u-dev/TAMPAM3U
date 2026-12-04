@@ -103,6 +103,54 @@ def report(channels, stats, problems, details, hours=24):
     lines += ['', 'Only verified source programmes are published; missing titles are never invented.', '']
     return '\n'.join(lines)
 
+
+GROUP_RE = re.compile(r'group-title="([^"]*)"')
+
+def read_channel_groups(path):
+    """Read the published M3U's exact category assignments, not source defaults."""
+    groups = {}
+    with open(path, encoding='utf-8-sig') as f:
+        for line in f:
+            if line.startswith('#EXTINF:'):
+                channel = ID_RE.search(line)
+                if channel:
+                    match = GROUP_RE.search(line)
+                    groups[channel.group(1)] = (match.group(1) if match else 'Uncategorized').split(';')[-1]
+    return groups
+
+
+def category_gap_report(m3u, channels, details, hours=24):
+    """Complete report of all channels with missing current/upcoming time slots."""
+    groups = read_channel_groups(m3u)
+    problems = {}
+    for missing_minutes, name, cid, note in details:
+        category = groups.get(cid, 'Uncategorized')
+        problems.setdefault(category, []).append((missing_minutes, name, cid, note))
+    totals = {}
+    for cid in channels:
+        group = groups.get(cid, 'Uncategorized')
+        totals[group] = totals.get(group, 0) + 1
+    rows = ['# Kodi TV Guide Gaps by Category', '',
+        f'Window: next {hours} hours. Total channels: {len(channels)}.', '',
+        'A missing channel has no upcoming programmes or at least one uncovered time slot. '
+        'Only real programme schedules are used; no times are invented.', '',
+        '## Category summary', '',
+        '| Category | Channels | No upcoming listings | Partial time gaps | Fully covered |',
+        '|---|---:|---:|---:|---:|']
+    for group, total in sorted(totals.items(), key=lambda x: (-len(problems.get(x[0], [])), x[0])):
+        affected = problems.get(group, [])
+        none = sum(1 for record in affected if record[3] == 'no upcoming listings')
+        partial = len(affected) - none
+        rows.append(f'| {group.replace("|", "/")} | {total} | {none} | {partial} | {total - len(affected)} |')
+    rows += ['', '## All incomplete channels', '']
+    for group, records in sorted(problems.items(), key=lambda x: (-len(x[1]), x[0])):
+        rows += [f'### {group} ({len(records)} incomplete)', '',
+                 '| Channel | Guide ID | Missing minutes | Status |', '|---|---|---:|---|']
+        for minutes, name, cid, note in sorted(records, key=lambda x: (-x[0], x[1])):
+            rows.append(f'| {name.replace("|", "/")} | `{cid}` | {minutes} | {note} |')
+        rows.append('')
+    return '\n'.join(rows) + '\n'
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('--m3u', default='tampam3u.m3u')
@@ -115,6 +163,8 @@ def main():
     channels, stats, problems, details = audit(args.m3u, args.epg, hours=args.hours)
     with open(args.out, 'w', encoding='utf-8') as f:
         f.write(report(channels, stats, problems, details, args.hours))
+    with open('guide_gaps_by_category.md', 'w', encoding='utf-8') as f:
+        f.write(category_gap_report(args.m3u, channels, details, args.hours))
     print(f'Guide health: {len(channels)} channels; {stats["full_window"]} fully covered; '
           f'{stats["no_upcoming"]} without upcoming listings; {stats["channels_with_gaps"]} with gaps')
     if problems['invalid_timestamps']:

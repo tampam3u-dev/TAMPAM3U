@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2392.
+Window: next 24 hours. Channels: 2462.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 670 |
-| No programs in next 24 hours | 676 |
-| No program currently airing (among channels with upcoming listings) | 18 |
-| Channels with uncovered time slots | 878 |
-| Completely covered next 24 hours | 838 |
+| No program listings at all | 721 |
+| No programs in next 24 hours | 730 |
+| No program currently airing (among channels with upcoming listings) | 21 |
+| Channels with uncovered time slots | 911 |
+| Completely covered next 24 hours | 821 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -21,7 +21,6 @@ Window: next 24 hours. Channels: 2392.
 | theDove TV (720p) | `theDoveTV.us@SD` | 1440 | no upcoming listings |
 | pocket.watch (1080p) | `pocketwatch.us@SD` | 1440 | no upcoming listings |
 | bon appetit (1080p) | `bonappetit.us@SD` | 1440 | no upcoming listings |
-| beIN Sports USA (576p) | `beINSportsUSA.us@SD` | 1440 | no upcoming listings |
 | Yuma77 | `Yuma77.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 73 (1080p) | `YumaChannel73.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 72 (1080p) | `YumaChannel72.us@SD` | 1440 | no upcoming listings |
@@ -37,6 +36,7 @@ Window: next 24 hours. Channels: 2392.
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | Window TV (720p) | `WindowTV.us@SD` | 1440 | no upcoming listings |
+| Willamette Falls Media Center (1080p) | `WillametteFallsMediaCenter.us@SD` | 1440 | no upcoming listings |
 | White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
@@ -66,6 +66,7 @@ Window: next 24 hours. Channels: 2392.
 | Velayat TV Network (480p) | `VelayatTVNetwork.us@SD` | 1440 | no upcoming listings |
 | Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
+| VSCTV (1080p) | `VSCTV.us@SD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
@@ -76,6 +77,5 @@ Window: next 24 hours. Channels: 2392.
 | True History (720p) | `TrueHistory.us@SD` | 1440 | no upcoming listings |
 | True Crime Network (1080p) [Geo-blocked] | `TrueCrimeNetwork.us@SD` | 1440 | no upcoming listings |
 | Top Stories by Newsy (720p) | `TopStoriesbyNewsy.us@SD` | 1440 | no upcoming listings |
-| Toonami Aftermath West (480p) | `ToonamiAftermath.us@West` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

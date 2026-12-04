@@ -110,7 +110,6 @@ Entertainment | Ace TV (480p) | AceTV.us@SD | iptv-org US
 Entertainment | AFTV (1080p) | AFTV.us@SD | iptv-org US
 Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
-Entertainment | ARTN TV (1080p) [Not 24/7] | ARTNTV.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
 Entertainment | CC-TV (720p) | CCTV.us@SD | iptv-org US
 Entertainment | Celebrity Scene TV (720p) | CelebritySceneTV.us@SD | iptv-org US
@@ -238,7 +237,9 @@ Government | Yuma77 | Yuma77.us@SD | iptv-org US
 Kids & Family | AMG TV (1080p) | AMGTV.us@SD | iptv-org US
 Kids & Family | BabyFirst (720p) | BabyFirst.us@US | iptv-org US
 Kids & Family | Brat TV (1080p) | BratTV.us@SD | iptv-org US
+Kids & Family | Cartoon Network (United States) West (1080p) [Geo-blocked] | CartoonNetwork.us@West | iptv-org US
 Kids & Family | Giggle Mug (576p) | GiggleMug.us@SD | iptv-org US
+Kids & Family | Hasbro Legends (1080p) [Geo-blocked] | HasbroLegends.us@SD | iptv-org US
 Kids & Family | Lego Channel (1080p) | LegoChannel.us@SD | iptv-org US
 Kids & Family | Maxcine Family (720p) | MaxcineFamily.us@HD | iptv-org US
 Kids & Family | Maxcine Kids (720p) | MaxcineKids.us@HD | iptv-org US
@@ -339,6 +340,7 @@ Movies | Aneflix Live (720p) | AneflixLive.us@HD | iptv-org US
 Movies | ARTFLIX Movie Classics (720p) | ARTFLIXMovieClassics.us@SD | iptv-org US
 Movies | AVI Rewind (1080p) | AVIRewind.us@SD | iptv-org US
 Movies | Charge! (1080p) | Charge.us@SD | iptv-org US
+Movies | Cine Sony (720p) | CineSony.us@SD | iptv-org US
 Movies | Cinevault 80s (540p) [Geo-blocked] | Cinevault80s.us@SD | iptv-org US
 Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
@@ -350,6 +352,7 @@ Movies | Maxcine Comedy (720p) | MaxcineComedy.us@HD | iptv-org US
 Movies | Mega Extreno HD (720p) | MegaExtrenoHD.us@HD | iptv-org US
 Movies | NOST (720p) | NOST.us@SD | iptv-org US
 Movies | Runtime (720p) | Runtime.us@SD | iptv-org US
+Movies | Sony Movies (United States) (720p) | SonyMovies.us@SD | iptv-org US
 Movies | Star Action (720p) | StarAction.us@SD | iptv-org US
 Movies | Starz West (720p) | Starz.us@West | iptv-org US
 Movies | SYFY (720p) | SYFY.us@East | iptv-org US
@@ -413,6 +416,7 @@ News | IraneFarda TV | IraneFardaTV.uk@SD | iptv-org US
 News | Merit Street (1080p) | MeritStreet.us@SD | iptv-org US
 News | News of the World Arabic (720p) | NewsoftheWorld.us@Arabic | iptv-org US
 News | News of the World USA (1080p) | NewsoftheWorld.us@USA | iptv-org US
+News | News12 Conneticut (1080p) [Geo-blocked] | News12Conneticut.us@SD | iptv-org US
 News | News12+ New York (1080p) [Geo-blocked] | News12PlusNewYork.us@HD | iptv-org US
 News | NTD TV English (1080p) | NTDTVEnglish.us@USA | iptv-org US
 News | Payvand TV (United States) (720p) | PayvandTV.us@SD | iptv-org US

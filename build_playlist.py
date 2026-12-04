@@ -327,7 +327,7 @@ def discover_exact_epg_aliases(epg_urls, wanted_ids, channel_names, explicit_ali
     for url in epg_urls:
         try:
             data = fetch_bytes_cached(url, 300)
-            if data[:2] == b"\\x1f\\x8b":
+            if data[:2] == b"\x1f\x8b":
                 data = gzip.decompress(data)
             for _, el in ET.iterparse(io.BytesIO(data), events=("end",)):
                 if el.tag == "channel":
@@ -755,11 +755,11 @@ def main():
                      f"minimum is {minimum_epg}. Not publishing an empty guide.")
         write_report(merged, prog_ids, "guide_report.md")
         with open("missing_guide_channels.txt", "w", encoding="utf-8") as missing:
-            missing.write("group | channel | tvg-id | source\\n")
+            missing.write("group | channel | tvg-id | source\n")
             for ch in sorted(merged, key=lambda ch: (ch["group"], ch["name"].casefold())):
                 cid = ch["attrs"].get("tvg-id", "")
                 if cid not in prog_ids:
-                    missing.write(f'{ch["group"]} | {ch["name"]} | {cid} | {ch["source"]}\\n')
+                    missing.write(f'{ch["group"]} | {ch["name"]} | {cid} | {ch["source"]}\n')
         print("Complete missing-channel list -> missing_guide_channels.txt")
 
 

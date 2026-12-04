@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - build_playlist.py
+      - guide_health.py
+      - test_health.py
       - test_guide.py
       - sources.json
       - categories.json

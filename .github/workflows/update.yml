@@ -35,7 +35,9 @@ jobs:
         run: python -m unittest discover -p 'test_*.py' -v
       - name: Build playlist
         run: python build_playlist.py ${{ inputs.renumber && '--renumber' || '' }}
-      - name: Audit Kodi time slots\n        run: python guide_health.py\n      - name: Commit changes
+      - name: Audit Kodi time slots
+        run: python guide_health.py
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

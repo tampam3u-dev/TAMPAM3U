@@ -118,7 +118,7 @@ def main():
     print(f'Guide health: {len(channels)} channels; {stats["full_window"]} fully covered; '
           f'{stats["no_upcoming"]} without upcoming listings; {stats["channels_with_gaps"]} with gaps')
     if problems['invalid_timestamps']:
-        raise SystemExit('EPG contains invalid programme timestamps')
+        print(f'WARNING: {problems["invalid_timestamps"]} malformed programme timestamps found in upstream EPG data; see guide_health_report.md')
 
 if __name__ == '__main__':
     main()

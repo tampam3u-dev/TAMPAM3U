@@ -313,6 +313,61 @@ def assign_numbers(channels, store, today, retain_days):
     print(f"Channel numbers: {len(channels) - new_count} kept, {new_count} new, {len(store) - len(channels)} reserved for missing channels")
 
 
+def discover_exact_epg_aliases(epg_urls, wanted_ids, channel_names, explicit_aliases=None, now=None):
+    """Find uniquely named channels with real upcoming programmes in source XMLTV.
+
+    Only exact conservative name keys are accepted. Multiple playlist IDs with
+    the same name, multiple source guide IDs with the same name, and regional
+    variants are deliberately left unmatched. Existing direct/explicit IDs win.
+    """
+    now = now or datetime.now(timezone.utc)
+    end = now + timedelta(hours=48)
+    guide_names = {}
+    scheduled = set()
+    for url in epg_urls:
+        try:
+            data = fetch_bytes_cached(url, 300)
+            if data[:2] == b"\x1f\x8b":
+                data = gzip.decompress(data)
+            for _, el in ET.iterparse(io.BytesIO(data), events=("end",)):
+                if el.tag == "channel":
+                    cid = el.get("id")
+                    if cid:
+                        names = {guide_match_name(child.text or "") for child in el.findall("display-name")}
+                        guide_names.setdefault(cid, set()).update(n for n in names if len(n) >= 8)
+                elif el.tag == "programme":
+                    cid = el.get("channel")
+                    if cid:
+                        start = parse_time(el.get("start"))
+                        stop = parse_time(el.get("stop"))
+                        if start is not None and stop is not None and start < stop and start < end and stop > now:
+                            scheduled.add(cid)
+                if el.tag in ("channel", "programme"):
+                    el.clear()
+        except Exception as e:
+            print(f"WARNING: cannot index EPG names from {url}: {e}", file=sys.stderr)
+    key_to_guide = {}
+    for cid in scheduled:
+        for name in guide_names.get(cid, ()):
+            key_to_guide.setdefault(name, set()).add(cid)
+    key_to_playlist = {}
+    for cid in wanted_ids:
+        name = guide_match_name(channel_names.get(cid, ""))
+        if len(name) >= 8:
+            key_to_playlist.setdefault(name, set()).add(cid)
+    mapped = {}
+    for name, ids in key_to_playlist.items():
+        guides = key_to_guide.get(name, set())
+        if len(ids) != 1 or len(guides) != 1:
+            continue
+        cid, source = next(iter(ids)), next(iter(guides))
+        if cid in scheduled or cid in (explicit_aliases or {}) or cid == source:
+            continue
+        mapped[cid] = source
+    print(f"Exact-name upstream XMLTV discovery: mapped {len(mapped)} channel IDs with upcoming schedules")
+    return mapped
+
+
 def build_epg(epg_urls, wanted_ids, out_path, channel_names=None, epg_aliases=None):
     """Download each guide, keep entries for wanted channel ids, write one .xml.gz."""
     root = ET.Element("tv", {"generator-info-name": "TAMPAM3U"})
@@ -690,13 +745,22 @@ def main():
     if not args.no_epg:
         wanted = {c["attrs"]["tvg-id"] for c in merged if c["attrs"].get("tvg-id")}
         names = {c["attrs"]["tvg-id"]: c["name"] for c in merged if c["attrs"].get("tvg-id")}
+        aliases = dict(cfg.get("epg_aliases", {}))
+        aliases.update(discover_exact_epg_aliases(epg_urls, wanted, names, aliases))
         _, prog_ids = build_epg(epg_urls, wanted, cfg.get("epg_output", "epg.xml.gz"),
-                                names, cfg.get("epg_aliases", {}))
+                                names, aliases)
         minimum_epg = min(cfg.get("minimum_epg_channels", 400), max(1, len(wanted) // 4))
         if len(prog_ids) < minimum_epg:
             sys.exit(f"ERROR: only {len(prog_ids)} guide IDs have programmes; "
                      f"minimum is {minimum_epg}. Not publishing an empty guide.")
         write_report(merged, prog_ids, "guide_report.md")
+        with open("missing_guide_channels.txt", "w", encoding="utf-8") as missing:
+            missing.write("group | channel | tvg-id | source\n")
+            for ch in sorted(merged, key=lambda ch: (ch["group"], ch["name"].casefold())):
+                cid = ch["attrs"].get("tvg-id", "")
+                if cid not in prog_ids:
+                    missing.write(f'{ch["group"]} | {ch["name"]} | {cid} | {ch["source"]}\n')
+        print("Complete missing-channel list -> missing_guide_channels.txt")
 
 
 if __name__ == "__main__":

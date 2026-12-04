@@ -146,6 +146,40 @@ class GuideTests(unittest.TestCase):
             self.assertEqual([p.findtext("title") for p in root.findall("programme")], ["Valid"])
             self.assertEqual(covered, {"station"})
 
+    def test_unique_guide_display_name_maps_real_upcoming_schedule(self):
+        source = b'''<tv><channel id="g.30a"><display-name>30A Golf Kingdom</display-name></channel>
+            <programme channel="g.30a" start="20261204120000 +0000" stop="20261204130000 +0000">
+              <title>Real Golf Show</title></programme></tv>'''
+        from datetime import datetime, timezone
+        with patch.object(builder, "fetch_bytes_cached", return_value=source):
+            found = builder.discover_exact_epg_aliases(
+                ["mock://guide"], {"30a.iptv"}, {"30a.iptv": "30A Golf Kingdom (720p)"},
+                now=datetime(2026, 12, 4, 11, tzinfo=timezone.utc))
+        self.assertEqual(found, {"30a.iptv": "g.30a"})
+
+    def test_name_discovery_rejects_ambiguity_and_regional_mismatch(self):
+        source = b'''<tv><channel id="g1"><display-name>Sports Channel West</display-name></channel>
+            <channel id="g2"><display-name>Sports Channel West</display-name></channel>
+            <programme channel="g1" start="20261204120000 +0000" stop="20261204130000 +0000"><title>A</title></programme>
+            <programme channel="g2" start="20261204120000 +0000" stop="20261204130000 +0000"><title>B</title></programme></tv>'''
+        from datetime import datetime, timezone
+        with patch.object(builder, "fetch_bytes_cached", return_value=source):
+            found = builder.discover_exact_epg_aliases(
+                ["mock://guide"], {"x", "y"},
+                {"x": "Sports Channel West (720p)", "y": "Sports Channel East"},
+                now=datetime(2026, 12, 4, 11, tzinfo=timezone.utc))
+        self.assertEqual(found, {})
+
+    def test_name_discovery_refuses_expired_and_explicitly_mapped(self):
+        source = b'''<tv><channel id="source"><display-name>Some Station HD</display-name></channel>
+            <programme channel="source" start="20261203120000 +0000" stop="20261203130000 +0000"><title>Old</title></programme></tv>'''
+        from datetime import datetime, timezone
+        with patch.object(builder, "fetch_bytes_cached", return_value=source):
+            found = builder.discover_exact_epg_aliases(
+                ["mock://guide"], {"playlist"}, {"playlist": "Some Station HD"},
+                now=datetime(2026, 12, 4, 11, tzinfo=timezone.utc))
+        self.assertEqual(found, {})
+
 
 if __name__ == "__main__":
     unittest.main()

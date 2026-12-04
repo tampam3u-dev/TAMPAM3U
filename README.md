@@ -56,3 +56,7 @@ Run locally: `python build_playlist.py` (add `--no-check` to skip link testing).
 - Streams from Pluto TV and similar services generally only work from US IP addresses.
 - This does not include live ABC/NBC/CBS/Fox local stations; those are not freely streamable. The "Local" group holds local news and station streams that broadcasters publish openly.
 - Only free, publicly offered streams are included. Do not add paid or pirated sources.
+
+## Complete missing-guide worklist
+
+Every automated build also writes [missing_guide_channels.txt](missing_guide_channels.txt), containing all playlist channels that still have no real programmes, with their group, title, exact ID, and source. The existing [guide_health_report.md](guide_health_report.md) measures upcoming gaps separately. The builder inspects XMLTV display names and automatically reuses an upstream schedule only for a **unique exact channel name** with actual upcoming programmes. Regional feeds and ambiguous names are never guessed, and explicit mappings take priority. A supplemental EPGShare US_SPORTS1 guide is included for sports coverage. Neither step can create listings for channels whose providers publish no schedule.

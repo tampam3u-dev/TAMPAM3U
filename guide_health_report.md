@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2303.
+Window: next 24 hours. Channels: 2279.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 635 |
-| No programs in next 24 hours | 635 |
-| No program currently airing (among channels with upcoming listings) | 3 |
-| Channels with uncovered time slots | 780 |
-| Completely covered next 24 hours | 888 |
+| No program listings at all | 556 |
+| No programs in next 24 hours | 562 |
+| No program currently airing (among channels with upcoming listings) | 26 |
+| Channels with uncovered time slots | 886 |
+| Completely covered next 24 hours | 831 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -18,7 +18,6 @@ Window: next 24 hours. Channels: 2303.
 | Channel | Guide ID | Missing minutes | Details |
 |---|---|---:|---|
 | truTV West (720p) [Geo-blocked] | `truTV.us@West` | 1440 | no upcoming listings |
-| theDove TV (720p) | `theDoveTV.us@SD` | 1440 | no upcoming listings |
 | pocket.watch (1080p) | `pocketwatch.us@SD` | 1440 | no upcoming listings |
 | bon appetit (1080p) | `bonappetit.us@SD` | 1440 | no upcoming listings |
 | Yuma77 | `Yuma77.us@SD` | 1440 | no upcoming listings |
@@ -30,10 +29,10 @@ Window: next 24 hours. Channels: 2303.
 | YouDotGov (1080p) | `YouDotGov.us@SD` | 1440 | no upcoming listings |
 | YTA TV (720p) | `YTATV.us@SD` | 1440 | no upcoming listings |
 | Xplore TV (1080p) | `XploreTV.us@SD` | 1440 | no upcoming listings |
-| World Harvest TV (360p) | `WorldHarvestTV.us@SD` | 1440 | no upcoming listings |
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | Window TV (720p) | `WindowTV.us@SD` | 1440 | no upcoming listings |
+| Willamette Falls Media Center (1080p) | `WillametteFallsMediaCenter.us@SD` | 1440 | no upcoming listings |
 | White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
@@ -52,21 +51,20 @@ Window: next 24 hours. Channels: 2303.
 | WCETV Digital Channel 31.8 | `WCETVDigitalChannel318.us@SD` | 1440 | no upcoming listings |
 | WATC-DT 57.2 (720p) | `WATCDT572.us@HD` | 1440 | no upcoming listings |
 | W14DK-D 14.2 (720p) | `W14DKD142.us@SD` | 1440 | no upcoming listings |
-| W14DK-D 14.1 (720p) | `W14DKD141.us@HD` | 1440 | no upcoming listings |
 | VoA TV Persian (1080p) | `VoATVPersian.us@SD` | 1440 | no upcoming listings |
 | VoA TV (1080p) | `VoATV.us@SD` | 1440 | no upcoming listings |
 | Vision Latina Network (1080p) | `VisionLatinaNetwork.us@SD` | 1440 | no upcoming listings |
 | Video Mix TV (1080p) | `VideoMixTV.us@SD` | 1440 | no upcoming listings |
-| Vida Mejor TV (480p) | `VidaMejorTV.us@SD` | 1440 | no upcoming listings |
 | Vevo Retro Rock (1080p) | `VevoRetroRock.us@SD` | 1440 | no upcoming listings |
 | Venevision Internacional (720p) | `VenevisionInternacional.ve@SD` | 1440 | no upcoming listings |
-| Velayat TV Network (480p) | `VelayatTVNetwork.us@SD` | 1440 | no upcoming listings |
 | Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
+| VSCTV (1080p) | `VSCTV.us@SD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
 | UniMas Mountain (1080p) | `UniMas.us@Mountain` | 1440 | no upcoming listings |
+| USA TODAY (1080p) | `USATODAY.us@SD` | 1440 | no upcoming listings |
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
 | TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
 | Turismo HD (720p) [Not 24/7] | `TurismoHD.do@HD` | 1440 | no upcoming listings |
@@ -77,5 +75,7 @@ Window: next 24 hours. Channels: 2303.
 | Toon Time (576p) | `ToonTime.us@SD` | 1440 | no upcoming listings |
 | Tom And Jerry (720p) [Not 24/7] | `TomAndJerry.do@HD` | 1440 | no upcoming listings |
 | Tin TV (720p) | `TinTV.us@SD` | 1440 | no upcoming listings |
+| Timeless TV | `TimelessTV.us@SD` | 1440 | no upcoming listings |
+| Thornton 8 (1080p) | `Thornton8.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

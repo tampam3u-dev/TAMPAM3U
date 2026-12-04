@@ -28,6 +28,7 @@ import zlib
 from datetime import date, datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from guide_health import parse_time
 
 UA = {"User-Agent": "Mozilla/5.0 (TAMPAM3U playlist builder)"}
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
@@ -320,13 +321,13 @@ def build_epg(epg_urls, wanted_ids, out_path, channel_names=None, epg_aliases=No
     for channel_id, guide_id in (epg_aliases or {}).items():
         if channel_id in wanted_ids and guide_id != channel_id:
             aliases_by_guide_id.setdefault(guide_id, []).append(channel_id)
-    now = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    now = datetime.now(timezone.utc)
     for url in epg_urls:
         try:
             data = fetch_bytes_cached(url, 300)
             if data[:2] == b"\x1f\x8b":
                 data = gzip.decompress(data)
-            kept_ch = kept_pr = 0
+            kept_ch = kept_pr = dropped_bad_times = 0
             for _, el in ET.iterparse(io.BytesIO(data), events=("end",)):
                 if el.tag == "channel":
                     cid = el.get("id")
@@ -339,20 +340,26 @@ def build_epg(epg_urls, wanted_ids, out_path, channel_names=None, epg_aliases=No
                 elif el.tag == "programme":
                     cid = el.get("channel")
                     targets = ([cid] if cid in wanted_ids else []) + aliases_by_guide_id.get(cid, [])
+                    if targets:
+                        start, stop = parse_time(el.get("start")), parse_time(el.get("stop"))
+                        if start is None or stop is None or stop <= start:
+                            dropped_bad_times += 1
+                            el.clear()
+                            continue
                     for target in targets:
                         key = (target, el.get("start"))
                         if key in seen_progs:
                             continue
                         seen_progs.add(key)
                         prog_channels.add(target)
-                        if (el.get("start") or "")[:14] <= now < (el.get("stop") or "")[:14]:
+                        if start <= now < stop:
                             on_now.add(target)
                         programme = copy.deepcopy(el)
                         programme.set("channel", target)
                         root.append(programme)
                         kept_pr += 1
                     el.clear()
-            print(f"Guide {url}: kept {kept_ch} channels, {kept_pr} programmes")
+            print(f"Guide {url}: kept {kept_ch} channels, {kept_pr} programmes; dropped {dropped_bad_times} invalid time records")
         except Exception as e:
             print(f"WARNING: could not use guide {url}: {e}", file=sys.stderr)
     # Source playlists frequently duplicate the very same FAST channel under
@@ -381,7 +388,7 @@ def build_epg(epg_urls, wanted_ids, out_path, channel_names=None, epg_aliases=No
             root.append(alias)
             prog_channels.add(cid)
             seen_progs.add((cid, alias.get("start")))
-            if (alias.get("start") or "")[:14] <= now < (alias.get("stop") or "")[:14]:
+            if parse_time(alias.get("start")) <= now < parse_time(alias.get("stop")):
                 on_now.add(cid)
             copied_programmes += 1
         copied_channels += 1

@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2462.
+Window: next 24 hours. Channels: 2303.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 721 |
-| No programs in next 24 hours | 730 |
-| No program currently airing (among channels with upcoming listings) | 21 |
-| Channels with uncovered time slots | 911 |
-| Completely covered next 24 hours | 821 |
+| No program listings at all | 635 |
+| No programs in next 24 hours | 635 |
+| No program currently airing (among channels with upcoming listings) | 3 |
+| Channels with uncovered time slots | 780 |
+| Completely covered next 24 hours | 888 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -28,15 +28,12 @@ Window: next 24 hours. Channels: 2462.
 | Youtoo America KVVB-LD (1080p) [Not 24/7] | `YoutooAmerica.us@KVVBLD` | 1440 | no upcoming listings |
 | Young Hollywood (720p) | `YoungHollywood.us@SD` | 1440 | no upcoming listings |
 | YouDotGov (1080p) | `YouDotGov.us@SD` | 1440 | no upcoming listings |
-| Yes Network (720p) | `YesNetwork.us@SD` | 1440 | no upcoming listings |
 | YTA TV (720p) | `YTATV.us@SD` | 1440 | no upcoming listings |
 | Xplore TV (1080p) | `XploreTV.us@SD` | 1440 | no upcoming listings |
 | World Harvest TV (360p) | `WorldHarvestTV.us@SD` | 1440 | no upcoming listings |
-| World Channel (1080p) | `WorldChannel.us@SD` | 1440 | no upcoming listings |
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | Window TV (720p) | `WindowTV.us@SD` | 1440 | no upcoming listings |
-| Willamette Falls Media Center (1080p) | `WillametteFallsMediaCenter.us@SD` | 1440 | no upcoming listings |
 | White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
@@ -66,7 +63,6 @@ Window: next 24 hours. Channels: 2462.
 | Velayat TV Network (480p) | `VelayatTVNetwork.us@SD` | 1440 | no upcoming listings |
 | Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
-| VSCTV (1080p) | `VSCTV.us@SD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
@@ -74,8 +70,12 @@ Window: next 24 hours. Channels: 2462.
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
 | TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
 | Turismo HD (720p) [Not 24/7] | `TurismoHD.do@HD` | 1440 | no upcoming listings |
-| True History (720p) | `TrueHistory.us@SD` | 1440 | no upcoming listings |
 | True Crime Network (1080p) [Geo-blocked] | `TrueCrimeNetwork.us@SD` | 1440 | no upcoming listings |
 | Top Stories by Newsy (720p) | `TopStoriesbyNewsy.us@SD` | 1440 | no upcoming listings |
+| Toonami Aftermath West (480p) | `ToonamiAftermath.us@West` | 1440 | no upcoming listings |
+| Toonami Aftermath (480p) | `ToonamiAftermath.us@East` | 1440 | no upcoming listings |
+| Toon Time (576p) | `ToonTime.us@SD` | 1440 | no upcoming listings |
+| Tom And Jerry (720p) [Not 24/7] | `TomAndJerry.do@HD` | 1440 | no upcoming listings |
+| Tin TV (720p) | `TinTV.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

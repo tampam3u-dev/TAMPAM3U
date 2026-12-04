@@ -29,7 +29,21 @@
     "24HourFreeMovies.us@SD": "6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d",
     "Cinemax.us@West": "Cinemax.HD.(Pacific).us2",
     "CinemaxClassics.us@East": "Cinemax.Classics.us2",
-    "CinemaxHits.us@East": "Cinemax.Hits.us2"
+    "CinemaxHits.us@East": "Cinemax.Hits.us2",
+    "ACCDigitalNetwork.us@SD": "ACC.Digital.Network.us2",
+    "beINSportsUSA.us@SD": "beIN.Sports.USA.HD.us2",
+    "BigTenNetwork.us@SD": "Big.Ten.Network.HD.us2",
+    "BilliardTV.us@SD": "Billiard.TV.us2",
+    "CBSSportsGolazoNetwork.us@SD": "CBS.Sports.Golazo.Network.us2",
+    "DraftKingsNetwork.us@SD": "DraftKings.Network.us2",
+    "GolfChannel.us@SD": "Golf.Channel.HD.us2",
+    "HBCUGOSports.us@SD": "HBCUGO.SPORTS.us2",
+    "MarqueeSportsNetwork.us@SD": "Marquee.Sports.Network.HD.us2",
+    "NBCSportsNOW.us@SD": "NBC.Sports.Now.us2",
+    "NHLNetwork.us@SD": "NHL.Network.HD.us2",
+    "SECNetwork.us@SD": "SEC.Network.HD.us2",
+    "SportsGrid.us@SD": "SportsGrid.us2",
+    "TennisChannel.us@SD": "Tennis.Channel.HD.us2"
   },
   "callsign_epg": [
     "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz"

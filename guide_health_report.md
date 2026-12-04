@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2292.
+Window: next 24 hours. Channels: 2392.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 672 |
-| No programs in next 24 hours | 672 |
-| No program currently airing (among channels with upcoming listings) | 1 |
-| Channels with uncovered time slots | 1076 |
-| Completely covered next 24 hours | 544 |
+| No program listings at all | 670 |
+| No programs in next 24 hours | 676 |
+| No program currently airing (among channels with upcoming listings) | 18 |
+| Channels with uncovered time slots | 878 |
+| Completely covered next 24 hours | 838 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |

@@ -1,42 +1,42 @@
 # Category report
 
-Generated 2026-12-04. 2292 channels.
+Generated 2026-12-04. 2392 channels.
 
 | Group | Channels |
 |---|---|
 | Local | 200 |
-| News | 152 |
+| News | 153 |
 | Government | 71 |
 | Community TV | 50 |
 | Weather | 10 |
-| Sports | 168 |
-| Movies | 192 |
-| Holiday | 19 |
-| Classic TV | 26 |
-| Comedy | 85 |
-| Drama | 22 |
-| Crime & Mystery | 96 |
-| Reality | 96 |
-| Sci-Fi & Fantasy | 30 |
-| Documentary | 103 |
-| Lifestyle | 134 |
-| Game Shows | 33 |
-| Kids & Family | 120 |
-| Anime & Gaming | 43 |
-| Music | 96 |
+| Sports | 172 |
+| Movies | 198 |
+| Holiday | 22 |
+| Classic TV | 28 |
+| Comedy | 87 |
+| Drama | 26 |
+| Crime & Mystery | 103 |
+| Reality | 99 |
+| Sci-Fi & Fantasy | 35 |
+| Documentary | 111 |
+| Lifestyle | 142 |
+| Game Shows | 35 |
+| Kids & Family | 126 |
+| Anime & Gaming | 44 |
+| Music | 100 |
 | Relaxation | 20 |
-| Religious | 110 |
-| Spanish | 171 |
-| Culture & Heritage | 65 |
-| Shopping | 19 |
-| Entertainment | 161 |
+| Religious | 113 |
+| Spanish | 185 |
+| Culture & Heritage | 69 |
+| Shopping | 20 |
+| Entertainment | 173 |
 
-## Still in Entertainment (161)
+## Still in Entertainment (173)
 
 ### Fast Tubi (74)
 Very Boston WCVB, WBAL Very Baltimore 11, WGAL Very Lancaster 8, WMAR 2 Baltimore, WUSA DC/MD/VA 9, KGTV San Diego ABC10, KNXV Arizona ABC15, KING Seattle 5, KCCI Very Iowa Des Moines 8, WISN Very Milwaukee 12, KERO 23 Bakersfield, WTXL Tallahassee, Jesser, Real Madrid, UEFA.tv, Hersphere, MADtv, Chasing Criminals, Silent Witness and New Tricks, The FBI Files, The Breakfast Club on iHeartRadio, Love & Marriage, Ghosts are Real, Paws & Claws, Sweet Escapes ...
 
-### General (36)
+### General (37)
 AFTV (1080p), AMGA TV (720p) [Not 24/7], AMP 1 (720p), Binge (720p), NAT TV (1080p), NCTV79 (1080p), NTD TV (1080p), NTD TV West (720p), Pacific Island Network (1080p), Pars TV, Payam-e-Afghan TV (480p) [Not 24/7], PCT Channel 26 (720p), PCT Channel 27 (720p), PCTV 28 (480p), PhillyCAM (720p), RTH-TV1 (1080p), RTVi US (1080p), RVTV Grants Pass (720p), RVTV Prime (720p), RVTV Voices (720p), Scottsdale Channel 11, SFGovTV2 (720p), SGTN-49 (720p), Shout! Factory TV (1080p), SMCTV Channel 25 (720p) ...
 
 ### Entertainment (24)
@@ -44,6 +44,9 @@ AFTV (1080p), AMGA TV (720p) [Not 24/7], AMP 1 (720p), Binge (720p), NAT TV (108
 
 ### Undefined (15)
 CC-TV (720p), Celebrity Scene TV (720p), CTV (United States) (480p), Fast TV (720p), Homeful US (1080p), MTC, PixL TV (720p), RVTV (1080p), The Walk TV, Window TV (720p), Semillitas TV (1080p), 3TV (1080p) [Geo-blocked], The Hill TV (1080p), Spark TV Light & Love (1080p), America TeVe (1080p)
+
+### United States (11)
+AddictaTV, Aliwko, Alternative, Bizaar, BOOT, Cindie TV, Combat War Channel, Creator TV, Dove, Entertains, A Touch of Frost
 
 ### TV & Entertainment (8)
 Camino al Cielo, TVOAI Channel, Highway to Heaven, Murdoch Mysteries, Ryan Trahan, Unspeakable, Ideas en 5 Minutos, Zona Investigación

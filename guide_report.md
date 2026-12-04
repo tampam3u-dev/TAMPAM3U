@@ -1,14 +1,15 @@
 # Guide match report
 
-Generated 2026-12-04. 1620 of 2292 channels have guide listings.
+Generated 2026-12-04. 1722 of 2392 channels have guide listings.
 
 | Source | Channels | With listings | No guide ID | ID but no listings |
 |---|---|---|---|---|
-| iptv-org US | 1099 | 428 | 0 | 671 |
-| Tubi | 128 | 128 | 0 | 0 |
+| iptv-org US | 1106 | 437 | 0 | 669 |
+| Tubi | 120 | 120 | 0 | 0 |
 | Pluto TV | 455 | 455 | 0 | 0 |
-| Roku Channel | 157 | 156 | 0 | 1 |
+| Roku Channel | 148 | 147 | 0 | 1 |
 | Samsung TV Plus | 453 | 453 | 0 | 0 |
+| Plex | 110 | 110 | 0 | 0 |
 
 ## iptv-org US
 ID but no listings (first 15): ABC KRGV-TV (720p) (ABC.us@KRGVTV), ABC WSOC-TV (1080p) (ABC.us@WSOCTV), ACE Country Radio KPVM-LD (480p) (ACECountryRadio.us@KPVMLD), AWE Plus KPVM-LD (484p) (AWEPlus.us@KPVMLD), Daystar TV WSLF-LD (720p) (DaystarTV.us@WSLFLD), KIIO-LD 10.4 (480p) (KIIOLD104.us@SD), KOCT Channel 18 (720p) (KOCTChannel18.us@SD), KOCT Channel 19 (720p) (KOCTChannel19.us@SD), KSCE 38.3 (360p) (KSCE383.us@HD), MNT WFLD (1080p) (MNT.us@WFLD), Movies! KPVM-LD (480p) (Movies.us@KPVMLD), MovieSphere Gold WFXT (1080p) (MovieSphereGold.us@WFXT), Newsmax 2 KPVM-LD (484p) (Newsmax2.us@KPVMLD), Outlaw WGGS-TV (720p) (Outlaw.us@WGGSTV), PBS WEDQ (1080p) (PBS.us@WEDQ)

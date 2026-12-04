@@ -6,6 +6,8 @@ on:
     paths:
       - build_playlist.py
       - guide_health.py
+      - loop_schedule.py
+      - test_loop_schedule.py
       - test_health.py
       - test_guide.py
       - sources.json

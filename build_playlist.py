@@ -29,6 +29,7 @@ from datetime import date, datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from guide_health import parse_time
+from loop_schedule import CHANNEL_ID as LOOP_CHANNEL_ID, programmes as loop_programmes
 
 UA = {"User-Agent": "Mozilla/5.0 (TAMPAM3U playlist builder)"}
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
@@ -417,6 +418,24 @@ def build_epg(epg_urls, wanted_ids, out_path, channel_names=None, epg_aliases=No
             print(f"Guide {url}: kept {kept_ch} channels, {kept_pr} programmes; dropped {dropped_bad_times} invalid time records")
         except Exception as e:
             print(f"WARNING: could not use guide {url}: {e}", file=sys.stderr)
+    # WATC provides an official dated weekly grid for The Loop (57.3).
+    # Use only for that exact channel when none of the XMLTV feeds covered it.
+    if LOOP_CHANNEL_ID in wanted_ids and LOOP_CHANNEL_ID not in prog_channels:
+        count = 0
+        for programme in loop_programmes(now=now):
+            key = (LOOP_CHANNEL_ID, programme.get("start"))
+            if key in seen_progs:
+                continue
+            seen_progs.add(key)
+            root.append(programme)
+            count += 1
+            start = parse_time(programme.get("start"))
+            stop = parse_time(programme.get("stop"))
+            if start <= now < stop:
+                on_now.add(LOOP_CHANNEL_ID)
+        if count:
+            prog_channels.add(LOOP_CHANNEL_ID)
+            print(f"WATC The Loop official weekly schedule: {count} programmes")
     # Source playlists frequently duplicate the very same FAST channel under
     # different tvg-ids. Reuse an existing schedule only if its cleaned name
     # identifies exactly ONE scheduled source. Never guess from a fuzzy name.

@@ -18,6 +18,7 @@ number | group | name | source
 1019 | Local | ACE Country Radio KPVM-LD (480p) | iptv-org US
 1020 | Local | Ace TV KCKS-LD (720p) | iptv-org US
 1021 | Local | AWE Plus KPVM-LD (484p) | iptv-org US
+1022 | Local | CBS 6 Richmond WTVR | Tubi
 1023 | Local | CBS KIRO-TV (1080p) | iptv-org US
 1024 | Local | CBS KWTV-DT (720p) [Not 24/7] | iptv-org US
 1025 | Local | CBS KZTV (720p) | iptv-org US
@@ -56,8 +57,6 @@ number | group | name | source
 1059 | Local | Fox (United States) WTXF-TV (1080p) | iptv-org US
 1060 | Local | Fox (United States) WXXV-TV (720p) | iptv-org US
 1061 | Local | FOX LOCAL Los Angeles | Pluto TV
-1062 | Entertainment | FOX LOCAL New York | Tubi
-1063 | Entertainment | FOX LOCAL Washington DC | Tubi
 1064 | Local | GEB Network KBPX-LD (1080p) | iptv-org US
 1065 | Local | God's Learning Channel KPCB-DT (480p) | iptv-org US
 1066 | Local | iHolyfield TV WHPS-CD (614p) | iptv-org US
@@ -65,7 +64,6 @@ number | group | name | source
 1068 | Local | Kentucky Educational Television WKMJ-TV (480p) | iptv-org US
 1069 | Local | Kentucky Educational Television WKPC-TV (480p) | iptv-org US
 1070 | Local | KIIO-LD 10.1 | iptv-org US
-1071 | Local | KIIO-LD 10.4 (480p) | iptv-org US
 1072 | Local | KIRO Seattle | Pluto TV
 1073 | Local | KMCT-TV 39.1 | iptv-org US
 1074 | Local | KNOV-CD 41.1 (720p) | iptv-org US
@@ -127,27 +125,42 @@ number | group | name | source
 1138 | Local | UniMas WXTV-DT (1080p) | iptv-org US
 1139 | Local | Univision KMEX-DT (1080p) [Geo-blocked] | iptv-org US
 1140 | Local | Univision WLTV-DT (720p) | iptv-org US
+1141 | Entertainment | Very Boston WCVB | Tubi
 1142 | Local | WATC-DT 57.1 (1080p) | iptv-org US
 1143 | Local | WATC-DT 57.2 (720p) | iptv-org US
 1144 | Local | Watch it KID! (720p) | iptv-org US
+1145 | Entertainment | WBAL Very Baltimore 11 | Tubi
 1146 | Local | WBTV 64.1 (720p) | iptv-org US
 1147 | Local | WCETV Digital Channel 31.8 | iptv-org US
 1148 | Local | WCOT (720p) | iptv-org US
+1149 | Entertainment | WGAL Very Lancaster 8 | Tubi
 1150 | Local | WGGS-TV 16.1 | iptv-org US
 1151 | Local | WHOH-TV (360p) | iptv-org US
 1152 | Local | WLMB (1080p) | iptv-org US
 1153 | Local | WLNG Radio (410p) [Not 24/7] | iptv-org US
+1154 | Entertainment | WMAR 2 Baltimore | Tubi
 1155 | Local | World Channel WGTV (1080p) | iptv-org US
 1156 | Local | WOX TV (1080p) | iptv-org US
 1157 | Local | WPLG 10.1 (720p) | iptv-org US
 1158 | Local | WPS-TV (360p) | iptv-org US
 1159 | Local | WSOC Now (1080p) [Geo-blocked] | iptv-org US
+1160 | Entertainment | WUSA DC/MD/VA 9 | Tubi
 1161 | Local | WVCU-LP (1080p) | iptv-org US
 1162 | Local | WVVH-CD 18.1 (720p) | iptv-org US
 1163 | Local | WWON-TV Channel 48 | iptv-org US
 1164 | Local | Youtoo America KVVB-LD (1080p) [Not 24/7] | iptv-org US
+1168 | Entertainment | KGTV San Diego ABC10 | Tubi
+1169 | Entertainment | KNXV Arizona ABC15 | Tubi
 1170 | Local | CBS News Boston | Pluto TV
+1171 | News | KGUN 9 Tucson News | Tubi
+1172 | Entertainment | KING Seattle 5 | Tubi
 1173 | Local | OAN Plus KPVM-LD (1080p) | iptv-org US
+1177 | Entertainment | KCCI Very Iowa Des Moines 8 | Tubi
+1178 | Entertainment | WISN Very Milwaukee 12 | Tubi
+1179 | Entertainment | KERO 23 Bakersfield | Tubi
+1180 | Local | NBC 26 WGBA Green Bay | Tubi
+1181 | News | TMJ4 News Milwaukee | Tubi
+1182 | Entertainment | WTXL Tallahassee | Tubi
 1183 | Local | ABC KATC (1080p) | iptv-org US
 1184 | Local | ABC KIVI-TV (1080p) | iptv-org US
 1185 | Local | ABC WBAY-TV (1080p) [Geo-blocked] | iptv-org US
@@ -197,6 +210,8 @@ number | group | name | source
 1231 | Local | WFTS-TV 32.1 (1080p) | iptv-org US
 1233 | Local | ABC KTRK-TV (1080p) | iptv-org US
 1234 | Local | Fox (United States) WDRB (1080p) | iptv-org US
+1235 | Local | WSYM FOX 47 News Lansing | Tubi
+1236 | Local | WXMI FOX 17 West Michigan | Tubi
 2000 | News | 30A Georgia Hollywood Review (720p) | iptv-org US
 2001 | News | 30A Investment Pitch (720p) | iptv-org US
 2002 | News | 30A Lionel Nation | iptv-org US
@@ -285,8 +300,6 @@ number | group | name | source
 2088 | News | NBC News NOW (1080p) | iptv-org US
 2089 | News | News of the World Arabic (720p) | iptv-org US
 2090 | News | News of the World USA (1080p) | iptv-org US
-2091 | News | News12 Conneticut (1080p) [Geo-blocked] | iptv-org US
-2092 | News | News12 Westchester (1080p) [Geo-blocked] | iptv-org US
 2095 | News | News12+ Long Island (1080p) [Geo-blocked] | iptv-org US
 2096 | News | News12+ New Jersey (1080p) [Geo-blocked] | iptv-org US
 2097 | News | Newsmax 2 (1080p) | iptv-org US
@@ -326,11 +339,31 @@ number | group | name | source
 2132 | News | Yahoo Finance | Samsung TV Plus
 2133 | News | Yahoo! Finance (1080p) | iptv-org US
 2134 | News | The Young Turks (720p) | iptv-org US
-2140 | Culture & Heritage | theGrio | Tubi
+2135 | News | News12 Brooklyn (720p) [Geo-blocked] | iptv-org US
+2136 | News | News12 Bronx (1080p) [Geo-blocked] | iptv-org US
 2144 | News | CNN Headlines (1080p) [Geo-blocked] | iptv-org US
+2146 | News | KSBY News California | Tubi
+2147 | News | KMTV 3 News Omaha | Tubi
 2148 | News | News12 New York (1080p) | iptv-org US
 2149 | News | FINTECH.TV (1080p) | iptv-org US
+2150 | News | KPNX Phoenix 12 News | Tubi
 2151 | News | CBS News Pittsburgh | Pluto TV
+2152 | News | 25 News KXXV / KRHD | Tubi
+2153 | News | Action News Jax | Tubi
+2154 | News | Boston 25 News (WFXT) | Tubi
+2155 | News | KBZK News Bozeman | Tubi
+2156 | News | KIVI Idaho News 6 Boise | Tubi
+2157 | News | KJRH 2 News Oklahoma | Tubi
+2158 | News | KMGH Denver 7+ News | Tubi
+2159 | News | KOAA News 5 Colorado | Tubi
+2160 | News | KTNV 13 Action News | Tubi
+2161 | News | KTVH News Helena | Tubi
+2162 | News | News 3 WTKR Norfolk | Tubi
+2163 | News | Q2 News Billings | Tubi
+2164 | News | WEWS Cleveland News 5 | Tubi
+2165 | News | WKBW 7 News Buffalo | Tubi
+2166 | News | WLEX LEX18 News Lexington | Tubi
+2167 | News | WXYZ Detroit 7 Action News | Tubi
 3000 | Government | AccessVision Channel 17 (720p) | iptv-org US
 3001 | Government | ACTV (United States) (720p) | iptv-org US
 3002 | Government | ATL 26 | iptv-org US
@@ -821,6 +854,7 @@ number | group | name | source
 7198 | Movies | TVS Western Movie (270p) | iptv-org US
 7199 | Movies | Unidentified | Samsung TV Plus
 7200 | Movies | Universal Action | Pluto TV
+7201 | Movies | Universal Cinema (1080p) | iptv-org US
 7202 | Movies | Universal Movies | Samsung TV Plus
 7203 | Movies | The UnXplained with William Shatner | Samsung TV Plus
 7204 | Movies | Urban TV + Movies TV One | Tubi
@@ -996,7 +1030,6 @@ number | group | name | source
 11010 | Drama | Dynasty | Pluto TV
 11011 | Drama | Eastenders | Plex
 11013 | Drama | Feel Good Drama | Pluto TV
-11014 | Drama | Generation Drama | Plex
 11015 | Drama | Heartland | Pluto TV
 11016 | Drama | Jane the Virgin | Pluto TV
 11018 | Drama | More TV Drama | Pluto TV
@@ -1008,7 +1041,9 @@ number | group | name | source
 11027 | Drama | Stories by AMC (1080p) | iptv-org US
 11028 | Drama | Third Watch | Pluto TV
 11030 | Drama | TV Land Drama | Pluto TV
+11033 | Drama | Generation Drama | Tubi
 11034 | Drama | BBC Drama US (1080p) | iptv-org US
+11035 | Drama | WFAA Dallas–Fort Worth 8 | Tubi
 12000 | Crime & Mystery | 48 Hours | Pluto TV
 12001 | Crime & Mystery | 48 Hours (1080p) | iptv-org US
 12002 | Crime & Mystery | Mórbido TV | Roku Channel
@@ -1025,7 +1060,6 @@ number | group | name | source
 12013 | Entertainment | Chasing Criminals | Tubi
 12014 | Crime & Mystery | Classic TV Crime Drama | Pluto TV
 12015 | Crime & Mystery | Cold Case Files | Samsung TV Plus
-12016 | Crime & Mystery | Cold Case Files (1080p) | iptv-org US
 12017 | Crime & Mystery | Cold Case Files by A&E | Pluto TV
 12018 | Crime & Mystery | COPS | Pluto TV
 12019 | Crime & Mystery | Court TV | Pluto TV
@@ -1252,6 +1286,7 @@ number | group | name | source
 14036 | Sci-Fi & Fantasy | The X-Files | Pluto TV
 14037 | Entertainment | Ghosts are Real | Tubi
 14038 | Sci-Fi & Fantasy | Paranormal Chronicles | Roku Channel
+14041 | Sci-Fi & Fantasy | Teen Wolf | Pluto TV
 15000 | Documentary | 60 Minutes | Pluto TV
 15001 | Documentary | Alone By History | Samsung TV Plus
 15002 | Documentary | American Heroes Channel (720p) | iptv-org US
@@ -1267,7 +1302,6 @@ number | group | name | source
 15012 | Documentary | BBC Earth US (1080p) | iptv-org US
 15013 | Documentary | Beyond Belief | Plex
 15014 | Documentary | Brave Wilderness | Samsung TV Plus
-15015 | Documentary | BritBox Mysteries (1080p) | iptv-org US
 15016 | Documentary | BUTV10 (1080p) [Not 24/7] | iptv-org US
 15017 | Documentary | Cloudflare TV (720p) | iptv-org US
 15018 | Documentary | Create (1080p) | iptv-org US
@@ -1425,7 +1459,6 @@ number | group | name | source
 16057 | Lifestyle | Destination America (720p) | iptv-org US
 16058 | Lifestyle | Diya TV (1080p) | iptv-org US
 16060 | Lifestyle | The Doctors (720p) [Geo-blocked] | iptv-org US
-16061 | Lifestyle | Dog the Bounty Hunter (1080p) | iptv-org US
 16062 | Lifestyle | Duck Hunting TV (1080p) | iptv-org US
 16063 | Lifestyle | Emeril Lagasse Channel | Samsung TV Plus
 16064 | Lifestyle | Epic Gardening TV | Samsung TV Plus
@@ -1436,7 +1469,6 @@ number | group | name | source
 16069 | Lifestyle | FloRacing 24/7 | Roku Channel
 16070 | Lifestyle | Food Network (United States) (720p) | iptv-org US
 16071 | Lifestyle | Fun Roads (720p) | iptv-org US
-16072 | Lifestyle | Garden with Monty Don | Plex
 16073 | Lifestyle | Global Fashion Channel (1080p) | iptv-org US
 16074 | Lifestyle | Gordon Ramsay | Tubi
 16076 | Lifestyle | Gusto TV | Samsung TV Plus
@@ -1502,6 +1534,7 @@ number | group | name | source
 16143 | Lifestyle | Waypoint TV (1080p) | iptv-org US
 16144 | Lifestyle | Wine Watches & Whiskey (1080p) | iptv-org US
 16145 | Lifestyle | The Doctors | Roku Channel
+16146 | Lifestyle | Garden with Monty Don | Tubi
 16147 | Lifestyle | Highway Thru Hell | Roku Channel
 16148 | Lifestyle | Iron Chef | Roku Channel
 16149 | Lifestyle | Johnny Carson TV | Roku Channel
@@ -1811,6 +1844,7 @@ number | group | name | source
 20108 | Music | Yo! MTV | Pluto TV
 20109 | Music | ZenLIFE by Stingray | Pluto TV
 20110 | Music | Dreamfair | Roku Channel
+20111 | Music | Concert Channel (720p) | iptv-org US
 20112 | Music | Vevo '70s (1080p) | iptv-org US
 20113 | Music | Vevo '80s (1080p) | iptv-org US
 20114 | Music | Vevo '90s (1080p) | iptv-org US
@@ -1856,11 +1890,7 @@ number | group | name | source
 22015 | Religious | Al-Mahdi TV (1080p) | iptv-org US
 22016 | Religious | Aliento Vision (720p) [Not 24/7] | iptv-org US
 22017 | Religious | Alkarma TV Australia (1080p) | iptv-org US
-22018 | Religious | Alkarma TV Family (1080p) [Not 24/7] | iptv-org US
-22019 | Religious | Alkarma TV Middle East (1080p) [Not 24/7] | iptv-org US
 22020 | Religious | Alkarma TV North America & Canada (1080p) [Not 24/7] | iptv-org US
-22021 | Religious | Alkarma TV Praise (720p) [Not 24/7] | iptv-org US
-22022 | Religious | Alkarma TV Talmaza Discipleship (1080p) [Not 24/7] | iptv-org US
 22023 | Religious | Alkarma TV Youth & English (1080p) [Not 24/7] | iptv-org US
 22024 | Religious | Almagd TV Middle East (1080p) [Not 24/7] | iptv-org US
 22025 | Religious | Almagd TV North America (1080p) | iptv-org US
@@ -2102,7 +2132,6 @@ number | group | name | source
 23163 | Spanish | Telemundo Deportes Ahora | Samsung TV Plus
 23165 | Spanish | Telemundo Noticias California | Pluto TV
 23166 | Spanish | Telemundo telenovelas clásicas | Pluto TV
-23168 | Spanish | Todo Familia | Roku Channel
 23171 | Spanish | TUDN (United States) (1080p) [Geo-blocked] | iptv-org US
 23172 | Spanish | Turismo HD (720p) [Not 24/7] | iptv-org US
 23173 | Spanish | TV Hispanic [Not 24/7] | iptv-org US
@@ -2142,6 +2171,7 @@ number | group | name | source
 23221 | Spanish | 123GO! Español | Roku Channel
 23222 | Spanish | BabyFirst Spanish (1080p) | iptv-org US
 23223 | Spanish | AMC en Espanol (1080p) | iptv-org US
+23224 | Spanish | KOAT Very New Mexico 7 | Tubi
 24000 | Culture & Heritage | 365BLK [FAST] | Plex
 24001 | Culture & Heritage | 4UV | Samsung TV Plus
 24002 | Culture & Heritage | AfroLandTV | Plex
@@ -2317,7 +2347,6 @@ number | group | name | source
 26230 | Entertainment | Young Hollywood (720p) | iptv-org US
 26231 | Entertainment | YTA TV (720p) | iptv-org US
 26235 | Entertainment | The Biggest Loser | Tubi
-26236 | Entertainment | The Ed Sullivan Show | Roku Channel
 26237 | Entertainment | Highway to Heaven | Roku Channel
 26238 | Entertainment | Murdoch Mysteries | Roku Channel
 26239 | Entertainment | Ryan Trahan | Roku Channel
@@ -2336,5 +2365,48 @@ number | group | name | source
 26260 | Entertainment | Love Thy Neighbor (1080p) [Geo-blocked] | iptv-org US
 26261 | Entertainment | Spark TV Light & Love (1080p) | iptv-org US
 26263 | Entertainment | America TeVe (1080p) | iptv-org US
+26264 | Entertainment | KGW Portland 8 | Tubi
+26266 | Entertainment | KCRA Very Sacramento 3 | Tubi
+26267 | Entertainment | KSBW Very Monterey 8 | Tubi
+26268 | Entertainment | KXTV Sacramento ABC10 | Tubi
 26269 | Entertainment | WFMY Greensboro 2 | Tubi
 26270 | Entertainment | WXII Very Carolina 12 | Tubi
+26271 | Entertainment | FOX 13 Salt Lake | Tubi
+26272 | Entertainment | FOX13 Memphis | Tubi
+26273 | Entertainment | FOX23 Tulsa | Tubi
+26274 | Entertainment | KARE Minneapolis 11 | Tubi
+26275 | Entertainment | KHBS Very Arkansas 40 | Tubi
+26276 | Entertainment | KHOU Houston 11 | Tubi
+26277 | Entertainment | KMBC Very Kansas City 9 | Tubi
+26278 | Entertainment | KOCO Very Oklahoma 5 | Tubi
+26279 | Entertainment | KPAX Missoula | Tubi
+26280 | Entertainment | KRIS6 Corpus Christi | Tubi
+26281 | Entertainment | KRTV Great Falls | Tubi
+26282 | Entertainment | KSDK St. Louis 5 | Tubi
+26283 | Entertainment | KUSA 9NEWS | Tubi
+26284 | Entertainment | Tampa Bay 28 | Tubi
+26285 | Entertainment | WAPT Very Jackson 16 | Tubi
+26286 | Entertainment | WBNS Columbus 10 | Tubi
+26287 | Entertainment | WCPO 9 Cincinnati | Tubi
+26288 | Entertainment | WDSU Very New Orleans 6 | Tubi
+26289 | Entertainment | WESH Very Orlando 2 | Tubi
+26290 | Entertainment | WFTV Orlando | Tubi
+26291 | Entertainment | WHIO Dayton | Tubi
+26292 | Entertainment | WJCL Very Savannah 22 | Tubi
+26293 | Entertainment | WKYC Cleveland 3 | Tubi
+26294 | Entertainment | WLKY Very Louisville 32 | Tubi
+26295 | Entertainment | WLWT Very Cincinnati 5 | Tubi
+26296 | Entertainment | WMOR Very Tampa Bay 32 | Tubi
+26297 | Entertainment | WMTW Very Maine 8 | Tubi
+26298 | Entertainment | WPBF Very South Florida 25 | Tubi
+26299 | Entertainment | WPTV West Palm Beach 5 | Tubi
+26300 | Entertainment | WPTZ Very Champlain 5 | Tubi
+26301 | Entertainment | WPXI Pittsburgh | Tubi
+26302 | Entertainment | WSB Atlanta | Tubi
+26303 | Entertainment | WTAE Very Pittsburgh 4 | Tubi
+26304 | Entertainment | WTHR Indianapolis 13 | Tubi
+26305 | Entertainment | WTIC Hartford FOX61 | Tubi
+26306 | Entertainment | WTVF Nashville 5 | Tubi
+26307 | Entertainment | WVTM Very Alabama 13 | Tubi
+26308 | Entertainment | WXIA 11Alive | Tubi
+26309 | Entertainment | WYFF Very S. Carolina 4 | Tubi

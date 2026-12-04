@@ -136,5 +136,16 @@ class GuideTests(unittest.TestCase):
         self.assertIn("First, Second", text)
 
 
+    def test_bad_program_times_not_published_to_kodi(self):
+        source = b'''<tv><programme channel="station" start="bad" stop="bad"><title>Invalid</title></programme>
+           <programme channel="station" start="20261204050000 +0000" stop="20261204060000 +0000"><title>Valid</title></programme></tv>'''
+        with tempfile.TemporaryDirectory() as tmp, patch.object(builder, "fetch_bytes_cached", return_value=source):
+            path = str(Path(tmp) / "guide.xml.gz")
+            _, covered = builder.build_epg(["mock://guide"], {"station"}, path, {"station": "Station"})
+            root = ET.parse(gzip.open(path, "rb")).getroot()
+            self.assertEqual([p.findtext("title") for p in root.findall("programme")], ["Valid"])
+            self.assertEqual(covered, {"station"})
+
+
 if __name__ == "__main__":
     unittest.main()

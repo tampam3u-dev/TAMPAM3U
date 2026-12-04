@@ -60,3 +60,9 @@ Run locally: `python build_playlist.py` (add `--no-check` to skip link testing).
 ## Complete missing-guide worklist
 
 Every automated build also writes [missing_guide_channels.txt](missing_guide_channels.txt), containing all playlist channels that still have no real programmes, with their group, title, exact ID, and source. The existing [guide_health_report.md](guide_health_report.md) measures upcoming gaps separately. The builder inspects XMLTV display names and automatically reuses an upstream schedule only for a **unique exact channel name** with actual upcoming programmes. Regional feeds and ambiguous names are never guessed, and explicit mappings take priority. A supplemental EPGShare US_SPORTS1 guide is included for sports coverage. Neither step can create listings for channels whose providers publish no schedule.
+
+## Classic TV: WATC The Loop programme times
+
+The Classic TV channel **The Loop** (channel 9014, `TheLoop.us@SD`) has an official weekly schedule provided by its broadcaster, WATC 57.3. The builder uses [WATC's November 2026 weekly PDF](https://watc.tv/wp-content/uploads/2026/11/The-Loop-Program-Schedule.pdf) through `loop_schedule.py` **only when no upstream EPG programmes already cover this channel**. Start and end times follow the broadcaster's America/New_York local schedule. The PDF identifies shows but not episodes, so only broadcast show titles are included. This static weekly schedule must be reviewed when WATC updates its schedule; don't copy it to unrelated Classic TV networks.
+
+The other Classic TV channels without verified feeds remain listed in `missing_guide_channels.txt`. A working stream is not proof that programme time data exists.

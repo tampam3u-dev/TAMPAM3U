@@ -1,19 +1,19 @@
 # Category report
 
-Generated 2026-12-04. 2233 channels.
+Generated 2026-12-04. 2228 channels.
 
 | Group | Channels |
 |---|---|
-| Local | 200 |
-| News | 157 |
-| Government | 71 |
+| Local | 198 |
+| News | 155 |
+| Government | 70 |
 | Community TV | 50 |
 | Weather | 10 |
-| Sports | 171 |
-| Movies | 206 |
+| Sports | 172 |
+| Movies | 207 |
 | Holiday | 22 |
 | Classic TV | 30 |
-| Comedy | 87 |
+| Comedy | 86 |
 | Drama | 26 |
 | Crime & Mystery | 102 |
 | Reality | 100 |
@@ -25,7 +25,7 @@ Generated 2026-12-04. 2233 channels.
 | Anime & Gaming | 44 |
 | Music | 101 |
 | Relaxation | 20 |
-| Spanish | 190 |
+| Spanish | 189 |
 | Shopping | 20 |
 | Entertainment | 175 |
 
@@ -40,14 +40,14 @@ AFTV (1080p), AMGA TV (720p) [Not 24/7], AMP 1 (720p), Binge (720p), NAT TV (108
 ### Entertainment (24)
 30A Sidewalks (720p), 30A Television Channel (720p), Ace TV (480p), E! East (1080p), Electric Now (720p), ES.TV (720p), ET, Galxy TV (720p), GlobalWorldTV (720p), Great Entertainment Television (720p), Heartland (720p), ION, ION Plus (1080p), ION TV (1080p), Lone Star (1080p), NBCLX (1080p), Roar (1080p), Tin TV (720p), TMZ (1080p) [Geo-blocked], Xplore TV (1080p), Young Hollywood (720p), YTA TV (720p), Impact Network (720p), Best of Dr Phil (1080p)
 
-### United States (14)
-AddictaTV, Aliwko, Alternative, Bizaar, BOOT, Cindie TV, Combat War Channel, Creator TV, Dove, Entertains, FEVA TV, FrightFlix, FUEL TV, A Touch of Frost
+### Undefined (15)
+CC-TV (720p), Celebrity Scene TV (720p), CTV (United States) (480p), Fast TV (720p), Homeful US (1080p), MTC, PixL TV (720p), RVTV (1080p), The Walk TV, Window TV (720p), Semillitas TV (1080p), 3TV (1080p) [Geo-blocked], The Hill TV (1080p), Spark TV Light & Love (1080p), America TeVe (1080p)
 
-### Undefined (14)
-CC-TV (720p), Celebrity Scene TV (720p), CTV (United States) (480p), Fast TV (720p), Homeful US (1080p), MTC, PixL TV (720p), RVTV (1080p), The Walk TV, Window TV (720p), Semillitas TV (1080p), 3TV (1080p) [Geo-blocked], The Hill TV (1080p), Spark TV Light & Love (1080p)
+### United States (12)
+AddictaTV, Aliwko, Alternative, Bizaar, BOOT, Cindie TV, Combat War Channel, Creator TV, Dove, Entertains, FEVA TV, A Touch of Frost
 
-### TV & Entertainment (8)
-Camino al Cielo, TVOAI Channel, Highway to Heaven, Murdoch Mysteries, Ryan Trahan, Unspeakable, Ideas en 5 Minutos, Zona Investigación
+### TV & Entertainment (9)
+Camino al Cielo, TVOAI Channel, The Ed Sullivan Show, Highway to Heaven, Murdoch Mysteries, Ryan Trahan, Unspeakable, Ideas en 5 Minutos, Zona Investigación
 
 ### Series (4)
 Instant Saga, On Patrol: Live (1080p), Home.Made.Nation (1080p), Love Thy Neighbor (1080p) [Geo-blocked]

@@ -233,7 +233,6 @@ Government | TVSA Government Channel (720p) | TVSAGovernmentChannel.us@SD | iptv
 Government | YouDotGov (1080p) | YouDotGov.us@SD | iptv-org US
 Government | Yuma Channel 72 (1080p) | YumaChannel72.us@SD | iptv-org US
 Government | Yuma Channel 73 (1080p) | YumaChannel73.us@SD | iptv-org US
-Government | Yuma77 | Yuma77.us@SD | iptv-org US
 Kids & Family | AMG TV (1080p) | AMGTV.us@SD | iptv-org US
 Kids & Family | BabyFirst (720p) | BabyFirst.us@US | iptv-org US
 Kids & Family | Brat TV (1080p) | BratTV.us@SD | iptv-org US
@@ -308,8 +307,6 @@ Local | ACE Country Radio KPVM-LD (480p) | ACECountryRadio.us@KPVMLD | iptv-org 
 Local | AWE Plus KPVM-LD (484p) | AWEPlus.us@KPVMLD | iptv-org US
 Local | Daystar TV WSLF-LD (720p) | DaystarTV.us@WSLFLD | iptv-org US
 Local | KIIO-LD 10.4 (480p) | KIIOLD104.us@SD | iptv-org US
-Local | KOCT Channel 18 (720p) | KOCTChannel18.us@SD | iptv-org US
-Local | KOCT Channel 19 (720p) | KOCTChannel19.us@SD | iptv-org US
 Local | KSCE 38.3 (360p) | KSCE383.us@HD | iptv-org US
 Local | Local Now (720p) [Geo-blocked] | LocalNow.us@SD | iptv-org US
 Local | MNT WFLD (1080p) | MNT.us@WFLD | iptv-org US
@@ -345,6 +342,7 @@ Movies | Cinevault 80s (540p) [Geo-blocked] | Cinevault80s.us@SD | iptv-org US
 Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
 Movies | FMH Movies (1080p) | FMHMovies.us@SD | iptv-org US
+Movies | FrightFlix (720p) | FrightFlix.us@SD | iptv-org US
 Movies | Girlfriends Films | GirlfriendsFilms.us@SD | iptv-org US
 Movies | Maxcine (720p) | Maxcine.us@HD | iptv-org US
 Movies | Maxcine 2 (720p) | Maxcine2.us@HD | iptv-org US
@@ -417,7 +415,6 @@ News | Merit Street (1080p) | MeritStreet.us@SD | iptv-org US
 News | News of the World Arabic (720p) | NewsoftheWorld.us@Arabic | iptv-org US
 News | News of the World USA (1080p) | NewsoftheWorld.us@USA | iptv-org US
 News | News12 Conneticut (1080p) [Geo-blocked] | News12Conneticut.us@SD | iptv-org US
-News | News12+ New York (1080p) [Geo-blocked] | News12PlusNewYork.us@HD | iptv-org US
 News | NTD TV English (1080p) | NTDTVEnglish.us@USA | iptv-org US
 News | Payvand TV (United States) (720p) | PayvandTV.us@SD | iptv-org US
 News | Reuters TV (1080p) | ReutersTV.us@SD | iptv-org US

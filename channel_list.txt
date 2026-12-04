@@ -69,8 +69,6 @@ number | group | name | source
 1073 | Local | KMCT-TV 39.1 | iptv-org US
 1074 | Local | KNOV-CD 41.1 (720p) | iptv-org US
 1075 | Local | KNXV-TV 61.1 (1080p) | iptv-org US
-1076 | Local | KOCT Channel 18 (720p) | iptv-org US
-1077 | Local | KOCT Channel 19 (720p) | iptv-org US
 1078 | Local | KPTV FOX 12 Oregon News | Roku Channel
 1079 | Local | KPVM-LD 25.1 (720p) | iptv-org US
 1080 | Local | KRGV-TV 5.2 (720p) [Geo-blocked] | iptv-org US
@@ -302,7 +300,7 @@ number | group | name | source
 2089 | News | News of the World Arabic (720p) | iptv-org US
 2090 | News | News of the World USA (1080p) | iptv-org US
 2091 | News | News12 Conneticut (1080p) [Geo-blocked] | iptv-org US
-2092 | News | News12 Westchester (1080p) [Geo-blocked] | iptv-org US
+2094 | News | News12+ Hudson Valley (1080p) [Geo-blocked] | iptv-org US
 2095 | News | News12+ Long Island (1080p) [Geo-blocked] | iptv-org US
 2097 | News | Newsmax 2 (1080p) | iptv-org US
 2098 | News | Newsmax TV (720p) | iptv-org US
@@ -342,9 +340,7 @@ number | group | name | source
 2133 | News | Yahoo! Finance (1080p) | iptv-org US
 2134 | News | The Young Turks (720p) | iptv-org US
 2135 | News | News12 Brooklyn (720p) [Geo-blocked] | iptv-org US
-2136 | News | News12 Bronx (1080p) [Geo-blocked] | iptv-org US
-2137 | News | News12+ New York (1080p) [Geo-blocked] | iptv-org US
-2138 | News | News12 Hudson Valley (1080p) [Geo-blocked] | iptv-org US
+2139 | News | News12 New Jersey (1080p) [Geo-blocked] | iptv-org US
 2144 | News | CNN Headlines (1080p) [Geo-blocked] | iptv-org US
 2146 | News | KSBY News California | Tubi
 2147 | News | KMTV 3 News Omaha | Tubi
@@ -436,7 +432,6 @@ number | group | name | source
 3065 | Government | YouDotGov (1080p) | iptv-org US
 3066 | Government | Yuma Channel 72 (1080p) | iptv-org US
 3067 | Government | Yuma Channel 73 (1080p) | iptv-org US
-3068 | Government | Yuma77 | iptv-org US
 3087 | Government | Pasco TV (480p) | iptv-org US
 3088 | Government | Greensboro TV (720p) | iptv-org US
 4000 | Community TV | Access Humboldt (1080p) | iptv-org US
@@ -663,6 +658,7 @@ number | group | name | source
 6181 | Sports | XFC TV (720p) | iptv-org US
 6182 | Sports | Yahoo! Sports Network | Samsung TV Plus
 6183 | Sports | Yes Network (720p) | iptv-org US
+6184 | Sports | FUEL TV | Roku Channel
 6185 | Sports | HBO Boxing | Tubi
 6186 | Sports | Pam Grier's Soul Flix | Roku Channel
 6187 | Sports | Swerve Combat | Roku Channel
@@ -732,6 +728,7 @@ number | group | name | source
 7057 | Movies | EBS Cinema (720p) | iptv-org US
 7058 | Movies | El Rey Rebel | Pluto TV
 7059 | Movies | ElectricNOW | Samsung TV Plus
+7060 | Movies | Fear Zone | Samsung TV Plus
 7061 | Movies | Felicity | Samsung TV Plus
 7062 | Movies | FilmRise Action | Plex
 7063 | Entertainment | Camino al Cielo | Roku Channel
@@ -986,7 +983,6 @@ number | group | name | source
 10054 | Comedy | National Lampoon | Samsung TV Plus
 10055 | Comedy | NBC Comedy Vault (1080p) | iptv-org US
 10057 | Comedy | Penn & Teller: Fool Us (CW) | Pluto TV
-10059 | Comedy | People Are Awesome (1080p) | iptv-org US
 10060 | Comedy | Portlandia | Samsung TV Plus
 10061 | Comedy | Portlandia (1080p) | iptv-org US
 10062 | Comedy | Quirky AF | Pluto TV
@@ -1966,8 +1962,6 @@ number | group | name | source
 23092 | Spanish | FreeTV Estelar | Samsung TV Plus
 23093 | Spanish | FreeTV Hits | Plex
 23094 | Spanish | FreeTV Horror | Plex
-23095 | Spanish | FreeTV Live | Plex
-23096 | Spanish | FreeTV Sureño | Plex
 23097 | Spanish | FreeTV Terror | Roku Channel
 23098 | Spanish | Galanes | Samsung TV Plus
 23099 | Spanish | Galavision East HD (1080p) [Geo-blocked] | iptv-org US
@@ -2060,6 +2054,7 @@ number | group | name | source
 23208 | Spanish | RCN Noticias | Roku Channel
 23209 | Spanish | Runtime Español | Roku Channel
 23210 | Spanish | Todo Novelas Más Pasiones | Roku Channel
+23219 | Spanish | FreeTV Sureño | Roku Channel
 23220 | Spanish | Love Nature en Espanol (1080p) | iptv-org US
 23221 | Spanish | 123GO! Español | Roku Channel
 23222 | Spanish | BabyFirst Spanish (1080p) | iptv-org US
@@ -2111,8 +2106,6 @@ number | group | name | source
 26028 | Entertainment | ET | Pluto TV
 26029 | Entertainment | Fast TV (720p) | iptv-org US
 26031 | Entertainment | FEVA TV | Plex
-26032 | Entertainment | FrightFlix | Plex
-26033 | Entertainment | FUEL TV | Plex
 26034 | Entertainment | Galxy TV (720p) | iptv-org US
 26042 | Entertainment | GlobalWorldTV (720p) | iptv-org US
 26048 | Entertainment | Great Entertainment Television (720p) | iptv-org US
@@ -2170,6 +2163,7 @@ number | group | name | source
 26230 | Entertainment | Young Hollywood (720p) | iptv-org US
 26231 | Entertainment | YTA TV (720p) | iptv-org US
 26235 | Entertainment | The Biggest Loser | Tubi
+26236 | Entertainment | The Ed Sullivan Show | Roku Channel
 26237 | Entertainment | Highway to Heaven | Roku Channel
 26238 | Entertainment | Murdoch Mysteries | Roku Channel
 26239 | Entertainment | Ryan Trahan | Roku Channel
@@ -2187,6 +2181,7 @@ number | group | name | source
 26259 | Entertainment | Home.Made.Nation (1080p) | iptv-org US
 26260 | Entertainment | Love Thy Neighbor (1080p) [Geo-blocked] | iptv-org US
 26261 | Entertainment | Spark TV Light & Love (1080p) | iptv-org US
+26263 | Entertainment | America TeVe (1080p) | iptv-org US
 26264 | Entertainment | KGW Portland 8 | Tubi
 26266 | Entertainment | KCRA Very Sacramento 3 | Tubi
 26267 | Entertainment | KSBW Very Monterey 8 | Tubi

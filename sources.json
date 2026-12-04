@@ -5,7 +5,6 @@
   "epg_output": "epg.xml.gz",
   "epg_public_url": "https://raw.githubusercontent.com/tampam3u-dev/TAMPAM3U/main/epg.xml.gz",
   "extra_epg": [
-    "https://iptv-org.github.io/epg/guides/us.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
   ],
   "epg_aliases": {

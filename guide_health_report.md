@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2228.
+Window: next 24 hours. Channels: 2182.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 503 |
-| No programs in next 24 hours | 510 |
-| No program currently airing (among channels with upcoming listings) | 24 |
-| Channels with uncovered time slots | 877 |
-| Completely covered next 24 hours | 841 |
+| No program listings at all | 462 |
+| No programs in next 24 hours | 474 |
+| No program currently airing (among channels with upcoming listings) | 26 |
+| Channels with uncovered time slots | 996 |
+| Completely covered next 24 hours | 712 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -20,6 +20,7 @@ Window: next 24 hours. Channels: 2228.
 | truTV West (720p) [Geo-blocked] | `truTV.us@West` | 1440 | no upcoming listings |
 | pocket.watch (1080p) | `pocketwatch.us@SD` | 1440 | no upcoming listings |
 | bon appetit (1080p) | `bonappetit.us@SD` | 1440 | no upcoming listings |
+| Yuma77 | `Yuma77.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 73 (1080p) | `YumaChannel73.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 72 (1080p) | `YumaChannel72.us@SD` | 1440 | no upcoming listings |
 | Yu-Gi-Oh! en espanol (1080p) | `YuGiOhenespanol.us@SD` | 1440 | no upcoming listings |
@@ -76,6 +77,5 @@ Window: next 24 hours. Channels: 2228.
 | The Young Turks (720p) | `TheYoungTurks.us@SD` | 1440 | no upcoming listings |
 | The Walk TV | `TheWalkTV.us@SD` | 1440 | no upcoming listings |
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
-| The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

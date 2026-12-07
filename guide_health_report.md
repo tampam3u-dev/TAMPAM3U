@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2220.
+Window: next 24 hours. Channels: 2167.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 517 |
-| No programs in next 24 hours | 525 |
-| No program currently airing (among channels with upcoming listings) | 14 |
-| Channels with uncovered time slots | 960 |
-| Completely covered next 24 hours | 735 |
+| No program listings at all | 515 |
+| No programs in next 24 hours | 526 |
+| No program currently airing (among channels with upcoming listings) | 24 |
+| Channels with uncovered time slots | 917 |
+| Completely covered next 24 hours | 724 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -38,7 +38,6 @@ Window: next 24 hours. Channels: 2220.
 | Whiplash (720p) | `Whiplash.us@HD` | 1440 | no upcoming listings |
 | Westerns 4U (1080p) | `Westerns4U.us@SD` | 1440 | no upcoming listings |
 | WeatherSpy (United States) (720p) | `WeatherSpy.us@SD` | 1440 | no upcoming listings |
-| WeHoTV (360p) | `WeHoTV.us@SD` | 1440 | no upcoming listings |
 | Watch it Scream! (720p) | `WatchitScream.us@SD` | 1440 | no upcoming listings |
 | WWON-TV Channel 48 | `WWONTVChannel48.us@SD` | 1440 | no upcoming listings |
 | WVCU-LP (1080p) | `WVCULP.us@SD` | 1440 | no upcoming listings |
@@ -77,5 +76,6 @@ Window: next 24 hours. Channels: 2220.
 | The Young Turks (720p) | `TheYoungTurks.us@SD` | 1440 | no upcoming listings |
 | The Walk TV | `TheWalkTV.us@SD` | 1440 | no upcoming listings |
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
+| The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

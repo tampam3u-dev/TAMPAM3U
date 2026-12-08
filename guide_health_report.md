@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2167.
+Window: next 24 hours. Channels: 2133.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 515 |
-| No programs in next 24 hours | 526 |
-| No program currently airing (among channels with upcoming listings) | 24 |
-| Channels with uncovered time slots | 917 |
-| Completely covered next 24 hours | 724 |
+| No program listings at all | 520 |
+| No programs in next 24 hours | 532 |
+| No program currently airing (among channels with upcoming listings) | 30 |
+| Channels with uncovered time slots | 921 |
+| Completely covered next 24 hours | 680 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -38,6 +38,7 @@ Window: next 24 hours. Channels: 2167.
 | Whiplash (720p) | `Whiplash.us@HD` | 1440 | no upcoming listings |
 | Westerns 4U (1080p) | `Westerns4U.us@SD` | 1440 | no upcoming listings |
 | WeatherSpy (United States) (720p) | `WeatherSpy.us@SD` | 1440 | no upcoming listings |
+| WeHoTV (360p) | `WeHoTV.us@SD` | 1440 | no upcoming listings |
 | Watch it Scream! (720p) | `WatchitScream.us@SD` | 1440 | no upcoming listings |
 | WWON-TV Channel 48 | `WWONTVChannel48.us@SD` | 1440 | no upcoming listings |
 | WVCU-LP (1080p) | `WVCULP.us@SD` | 1440 | no upcoming listings |
@@ -55,8 +56,8 @@ Window: next 24 hours. Channels: 2167.
 | Video Mix TV (1080p) | `VideoMixTV.us@SD` | 1440 | no upcoming listings |
 | Vevo Retro Rock (1080p) | `VevoRetroRock.us@SD` | 1440 | no upcoming listings |
 | Venevision Internacional (720p) | `VenevisionInternacional.ve@SD` | 1440 | no upcoming listings |
-| Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
+| VH010 (1080p) | `VH010.us@HD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
@@ -76,6 +77,5 @@ Window: next 24 hours. Channels: 2167.
 | The Young Turks (720p) | `TheYoungTurks.us@SD` | 1440 | no upcoming listings |
 | The Walk TV | `TheWalkTV.us@SD` | 1440 | no upcoming listings |
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
-| The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

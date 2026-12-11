@@ -37,7 +37,6 @@ Comedy | AFV (1080p) | AFV.us@SD | iptv-org US
 Comedy | Camera Smile TV (480p) | CameraSmileTV.us@SD | iptv-org US
 Comedy | Comedy.TV (720p) | ComedyTV.us@SD | iptv-org US
 Comedy | Humor Mill (1080p) | HumorMill.us@SD | iptv-org US
-Comedy | The Chat Show Channel (1080p) | TheChatShowChannel.uk@SD | iptv-org US
 Comedy | TVS Comedy Network (720p) | TVSComedyNetwork.us@SD | iptv-org US
 Community TV | Access Humboldt (1080p) | AccessHumboldt.us@SD | iptv-org US
 Community TV | Access Nashua (720p) | AccessNashua.us@SD | iptv-org US
@@ -102,6 +101,7 @@ Documentary | CVC Education (480p) | CVCEducation.us@SD | iptv-org US
 Documentary | DerryTV 23 (720p) | DerryTV23.us@SD | iptv-org US
 Documentary | Discovery Turbo (United States) (720p) | DiscoveryTurbo.us@SD | iptv-org US
 Documentary | DKN (1080p) | DKN.us@SD | iptv-org US
+Documentary | Horizons Wild (1080p) | HorizonsWild.us@SD | iptv-org US
 Documentary | INWILD (1080p) | INWILD.nl@SD | iptv-org US
 Documentary | Love The Planet (1080p) | LoveThePlanet.es@EN | iptv-org US
 Documentary | MCPSS TV (720p) | MCPSSTV.us@SD | iptv-org US
@@ -123,9 +123,8 @@ Entertainment | 30A Television Channel (720p) | 30ATelevisionChannel.us@SD | ipt
 Entertainment | 3TV (1080p) [Geo-blocked] | 3TV.us@KTVK | iptv-org US
 Entertainment | Ace TV (480p) | AceTV.us@SD | iptv-org US
 Entertainment | AFTV (1080p) | AFTV.us@SD | iptv-org US
-Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
-Entertainment | ARTN TV (1080p) [Not 24/7] | ARTNTV.us@SD | iptv-org US
+Entertainment | AVI (1080p) | AVI.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
 Entertainment | CC-TV (720p) | CCTV.us@SD | iptv-org US
 Entertainment | Celebrity Scene TV (720p) | CelebritySceneTV.us@SD | iptv-org US
@@ -185,6 +184,7 @@ Government | ATL 26 | ATL26.us@SD | iptv-org US
 Government | ATXN1 (1080p) | ATXN1.us@SD | iptv-org US
 Government | ATXN2 (1080p) | ATXN2.us@SD | iptv-org US
 Government | BATV Government Channel (1080p) | BATVGovernmentChannel.us@SD | iptv-org US
+Government | Brevard Government Access TV (720p) | BrevardGovernmentAccessTV.us@SD | iptv-org US
 Government | CFM TV Channel 98 (360p) | CFMTVChannel98.us@SD | iptv-org US
 Government | Channel 10 (United States) (720p) | Channel10.us@SD | iptv-org US
 Government | City of Fort Pierce (720p) | CityofFortPierce.us@SD | iptv-org US
@@ -204,6 +204,7 @@ Government | DCC (1080p) | DCC.us@SD | iptv-org US
 Government | Denver 8 TV (720p) | Denver8TV.us@SD | iptv-org US
 Government | DerryTV 17 (720p) | DerryTV17.us@SD | iptv-org US
 Government | District of Columbia Network (1080p) | DistrictofColumbiaNetwork.us@SD | iptv-org US
+Government | Fernandina Beach Channel (720p) [Not 24/7] | FernandinaBeachChannel.us@SD | iptv-org US
 Government | FGTV (United States) | FGTV.us@SD | iptv-org US
 Government | Gillette Public Access Television Channel 189 | GillettePublicAccessTelevisionChannel189.us@SD | iptv-org US
 Government | Gillette Public Access Television Channel 190 | GillettePublicAccessTelevisionChannel190.us@SD | iptv-org US
@@ -230,6 +231,7 @@ Government | Olelo 49 (720p) | Olelo49.us@SD | iptv-org US
 Government | Olelo 54 (720p) | Olelo54.us@SD | iptv-org US
 Government | Ontario Public Access Channel (360p) | OntarioPublicAccessChannel.us@SD | iptv-org US
 Government | Orange Government Access TV (720p) | OrangeGovernmentAccessTV.us@SD | iptv-org US
+Government | Pasco TV (480p) | PascoTV.us@SD | iptv-org US
 Government | PBC TV Channel 20 (720p) | PBCTVChannel20.us@SD | iptv-org US
 Government | PCTV 26 (480p) | PCTV26.us@SD | iptv-org US
 Government | PHLgovTV (720p) | PHLgovTV.us@SD | iptv-org US
@@ -359,6 +361,7 @@ Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
 Movies | FMH Movies (1080p) | FMHMovies.us@SD | iptv-org US
 Movies | FrightFlix (720p) | FrightFlix.us@SD | iptv-org US
+Movies | FXM (1080p) | FXM.us@East | iptv-org US
 Movies | Girlfriends Films | GirlfriendsFilms.us@SD | iptv-org US
 Movies | Maxcine (720p) | Maxcine.us@HD | iptv-org US
 Movies | Maxcine 2 (720p) | Maxcine2.us@HD | iptv-org US
@@ -391,6 +394,7 @@ Music | Concert Channel (720p) | ConcertChannel.us@SD | iptv-org US
 Music | EBS Musika (720p) | EBSMusika.us@SD | iptv-org US
 Music | High Vision TV (1080p) [Not 24/7] | HighVisionTV.us@SD | iptv-org US
 Music | LIVExLIVE (1080p) | LIVExLIVE.us@SD | iptv-org US
+Music | Metaleitor TV | MetaleitorTV.us@SD | iptv-org US
 Music | MTV Live (1080p) | MTVLive.us@SD | iptv-org US
 Music | Radio y Television Marti (720p) | RadioyTelevisionMarti.us@SD | iptv-org US
 Music | Revolt (720p) | Revolt.us@SD | iptv-org US
@@ -443,6 +447,7 @@ News | VoA TV (1080p) | VoATV.us@SD | iptv-org US
 News | VoA TV Persian (1080p) | VoATVPersian.us@SD | iptv-org US
 News | W14DK-D 14.2 (720p) | W14DKD142.us@SD | iptv-org US
 Reality | Absolute Reality by WE TV (1080p) | AbsoluteRealitybyWETV.us@SD | iptv-org US
+Reality | Nosey (1080p) | Nosey.us@US | iptv-org US
 Reality | Pluto TV Wipeout | PlutoTVWipeout.us@SD | iptv-org US
 Reality | truTV West (720p) [Geo-blocked] | truTV.us@West | iptv-org US
 Relaxation | Better Life Nature Channel (480p) | BetterLifeNatureChannel.us@SD | iptv-org US
@@ -484,7 +489,6 @@ Spanish | Pluto TV Minuto Para Ganar | PlutoTVMinutoParaGanar.us@SD | iptv-org U
 Spanish | Pluto TV Misterios Medicos | PlutoTVMisteriosMedicos.us@SD | iptv-org US
 Spanish | RCTV (United States) (720p) | RCTV.us@SD | iptv-org US
 Spanish | RCTV3 (480p) | RCTV3.us@SD | iptv-org US
-Spanish | Tele Boston (480p) | TeleBoston.us@SD | iptv-org US
 Spanish | Telemundo Corpus Christi (720p) | TelemundoCorpusChristi.us@SD | iptv-org US
 Spanish | TUDN (United States) (1080p) [Geo-blocked] | TUDN.us@SD | iptv-org US
 Spanish | Turismo HD (720p) [Not 24/7] | TurismoHD.do@HD | iptv-org US

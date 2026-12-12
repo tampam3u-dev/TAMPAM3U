@@ -1,14 +1,14 @@
 # Guide match report
 
-Generated 2026-12-11. 1599 of 2122 channels have guide listings.
+Generated 2026-12-12. 1604 of 2111 channels have guide listings.
 
 | Source | Channels | With listings | No guide ID | ID but no listings |
 |---|---|---|---|---|
-| iptv-org US | 973 | 450 | 0 | 523 |
-| Pluto TV | 440 | 440 | 0 | 0 |
-| Roku Channel | 147 | 147 | 0 | 0 |
-| Samsung TV Plus | 432 | 432 | 0 | 0 |
-| Plex | 115 | 115 | 0 | 0 |
+| iptv-org US | 957 | 450 | 0 | 507 |
+| Pluto TV | 446 | 446 | 0 | 0 |
+| Roku Channel | 141 | 141 | 0 | 0 |
+| Samsung TV Plus | 425 | 425 | 0 | 0 |
+| Plex | 127 | 127 | 0 | 0 |
 | Tubi | 15 | 15 | 0 | 0 |
 
 ## iptv-org US

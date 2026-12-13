@@ -124,6 +124,7 @@ Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
 Entertainment | AVI (1080p) | AVI.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
+Entertainment | CC-TV (720p) | CCTV.us@SD | iptv-org US
 Entertainment | Celebrity Scene TV (720p) | CelebritySceneTV.us@SD | iptv-org US
 Entertainment | CTV (United States) (480p) | CTV.us@SD | iptv-org US
 Entertainment | ES.TV (720p) | ESTV.us@SD | iptv-org US
@@ -178,10 +179,10 @@ Entertainment | YTA TV (720p) | YTATV.us@SD | iptv-org US
 Game Shows | TVS Quiz Show Network (720p) | TVSQuizShowNetwork.us@SD | iptv-org US
 Government | AccessVision Channel 17 (720p) | AccessVisionChannel17.us@SD | iptv-org US
 Government | ACTV (United States) (720p) | ACTV.us@SD | iptv-org US
-Government | ATL 26 | ATL26.us@SD | iptv-org US
 Government | ATXN1 (1080p) | ATXN1.us@SD | iptv-org US
 Government | ATXN2 (1080p) | ATXN2.us@SD | iptv-org US
 Government | BATV Government Channel (1080p) | BATVGovernmentChannel.us@SD | iptv-org US
+Government | Brevard Government Access TV (720p) | BrevardGovernmentAccessTV.us@SD | iptv-org US
 Government | CFM TV Channel 98 (360p) | CFMTVChannel98.us@SD | iptv-org US
 Government | Channel 10 (United States) (720p) | Channel10.us@SD | iptv-org US
 Government | City of Pompano Beach (720p) | CityofPompanoBeach.us@SD | iptv-org US
@@ -198,10 +199,6 @@ Government | DCC (1080p) | DCC.us@SD | iptv-org US
 Government | Denver 8 TV (720p) | Denver8TV.us@SD | iptv-org US
 Government | DerryTV 17 (720p) | DerryTV17.us@SD | iptv-org US
 Government | District of Columbia Network (1080p) | DistrictofColumbiaNetwork.us@SD | iptv-org US
-Government | FGTV (United States) | FGTV.us@SD | iptv-org US
-Government | Gillette Public Access Television Channel 189 | GillettePublicAccessTelevisionChannel189.us@SD | iptv-org US
-Government | Gillette Public Access Television Channel 190 | GillettePublicAccessTelevisionChannel190.us@SD | iptv-org US
-Government | Gillette Public Access Television Channel 192 | GillettePublicAccessTelevisionChannel192.us@SD | iptv-org US
 Government | Government TV 16 (720p) | GovernmentTV16.us@SD | iptv-org US
 Government | Greensboro TV (720p) | GreensboroTV.us@SD | iptv-org US
 Government | Hillsborough TV (360p) | HillsboroughTV.us@SD | iptv-org US
@@ -214,6 +211,7 @@ Government | Midpen Media Center Channel 29 (720p) | MidpenMediaCenterChannel29.
 Government | Monroe County TV (1080p) | MonroeCountyTV.us@SD | iptv-org US
 Government | Natick Government Channel (720p) | NatickGovernmentChannel.us@SD | iptv-org US
 Government | Natick Public Access Channel (720p) | NatickPublicAccessChannel.us@SD | iptv-org US
+Government | NMBTV (720p) | NMBTV.us@SD | iptv-org US
 Government | Olelo 49 (720p) | Olelo49.us@SD | iptv-org US
 Government | Olelo 54 (720p) | Olelo54.us@SD | iptv-org US
 Government | Ontario Public Access Channel (360p) | OntarioPublicAccessChannel.us@SD | iptv-org US
@@ -222,6 +220,7 @@ Government | PBC TV Channel 20 (720p) | PBCTVChannel20.us@SD | iptv-org US
 Government | PCTV 26 (480p) | PCTV26.us@SD | iptv-org US
 Government | PHLgovTV (720p) | PHLgovTV.us@SD | iptv-org US
 Government | PHXTV (720p) | PHXTV.us@SD | iptv-org US
+Government | PSL TV (360p) | PSLTV.us@SD | iptv-org US
 Government | RVTV Civic (720p) | RVTVCivic.us@SD | iptv-org US
 Government | SFGovTV (720p) | SFGovTV.us@SD | iptv-org US
 Government | SMCTV Channel 23 (720p) | SMCTVChannel23.us@SD | iptv-org US
@@ -232,7 +231,6 @@ Government | TV4 (United States) (360p) | TV4.us@SD | iptv-org US
 Government | YouDotGov (1080p) | YouDotGov.us@SD | iptv-org US
 Government | Yuma Channel 72 (1080p) | YumaChannel72.us@SD | iptv-org US
 Government | Yuma Channel 73 (1080p) | YumaChannel73.us@SD | iptv-org US
-Government | Yuma77 | Yuma77.us@SD | iptv-org US
 Kids & Family | AMG TV (1080p) | AMGTV.us@SD | iptv-org US
 Kids & Family | BabyFirst (720p) | BabyFirst.us@US | iptv-org US
 Kids & Family | Botflix Kids (1080p) | BotflixKids.us@HD | iptv-org US
@@ -309,8 +307,6 @@ Local | ACE Country Radio KPVM-LD (480p) | ACECountryRadio.us@KPVMLD | iptv-org 
 Local | AWE Plus KPVM-LD (484p) | AWEPlus.us@KPVMLD | iptv-org US
 Local | Daystar TV WSLF-LD (720p) | DaystarTV.us@WSLFLD | iptv-org US
 Local | KIIO-LD 10.4 (480p) | KIIOLD104.us@SD | iptv-org US
-Local | KOCT Channel 18 (720p) | KOCTChannel18.us@SD | iptv-org US
-Local | KOCT Channel 19 (720p) | KOCTChannel19.us@SD | iptv-org US
 Local | KSCE 38.3 (360p) | KSCE383.us@HD | iptv-org US
 Local | Local Now (720p) [Geo-blocked] | LocalNow.us@SD | iptv-org US
 Local | MNT WFLD (1080p) | MNT.us@WFLD | iptv-org US
@@ -345,7 +341,6 @@ Movies | Cinevault 80s (540p) [Geo-blocked] | Cinevault80s.us@SD | iptv-org US
 Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
 Movies | FMH Movies (1080p) | FMHMovies.us@SD | iptv-org US
-Movies | FrightFlix (720p) | FrightFlix.us@SD | iptv-org US
 Movies | Girlfriends Films | GirlfriendsFilms.us@SD | iptv-org US
 Movies | Maxcine (720p) | Maxcine.us@HD | iptv-org US
 Movies | Maxcine 2 (720p) | Maxcine2.us@HD | iptv-org US
@@ -364,6 +359,7 @@ Movies | TVS Nostalgia Movies (480p) | TVSNostalgiaMovies.us@SD | iptv-org US
 Movies | TVS Western Movie (270p) | TVSWesternMovie.us@SD | iptv-org US
 Movies | Universal Cinema (1080p) | UniversalCinema.us@SD | iptv-org US
 Movies | Watch it Scream! (720p) | WatchitScream.us@SD | iptv-org US
+Movies | Westerns 4U (1080p) | Westerns4U.us@SD | iptv-org US
 Movies | Whiplash Cinema (480p) | WhiplashCinema.us@SD | iptv-org US
 Music | 30A Music (720p) | 30AMusic.us@SD | iptv-org US
 Music | Avang TV (1080p) | AvangTV.us@SD | iptv-org US
@@ -417,8 +413,6 @@ News | IraneFarda TV | IraneFardaTV.uk@SD | iptv-org US
 News | Merit Street (1080p) | MeritStreet.us@SD | iptv-org US
 News | News of the World Arabic (720p) | NewsoftheWorld.us@Arabic | iptv-org US
 News | News of the World USA (1080p) | NewsoftheWorld.us@USA | iptv-org US
-News | News12 Conneticut (1080p) [Geo-blocked] | News12Conneticut.us@SD | iptv-org US
-News | News12+ New York (1080p) [Geo-blocked] | News12PlusNewYork.us@HD | iptv-org US
 News | NTD TV English (1080p) | NTDTVEnglish.us@USA | iptv-org US
 News | Payvand TV (United States) (720p) | PayvandTV.us@SD | iptv-org US
 News | Reuters TV (1080p) | ReutersTV.us@SD | iptv-org US
@@ -502,6 +496,7 @@ Sports | TVS Sports (720p) [Not 24/7] | TVSSports.us@SD | iptv-org US
 Sports | TVS Sports Bureau (720p) | TVSSportsBureau.us@SD | iptv-org US
 Sports | TVS Turbo (360p) | TVSTurbo.us@SD | iptv-org US
 Sports | TVS Women Sports (720p) | TVSWomenSports.us@SD | iptv-org US
+Sports | TyC Sports USA | TyCSportsUSA.ar@SD | iptv-org US
 Sports | VSiN (720p) | VSiN.us@SD | iptv-org US
 Sports | Wired2FishTV (720p) [Geo-blocked] | Wired2FishTV.us@SD | iptv-org US
 Weather | NorCast Weather (1080p) | NorCastWeather.us@HD | iptv-org US

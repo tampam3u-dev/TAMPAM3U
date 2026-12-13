@@ -68,8 +68,6 @@ number | group | name | source
 1073 | Local | KMCT-TV 39.1 | iptv-org US
 1074 | Local | KNOV-CD 41.1 (720p) | iptv-org US
 1075 | Local | KNXV-TV 61.1 (1080p) | iptv-org US
-1076 | Local | KOCT Channel 18 (720p) | iptv-org US
-1077 | Local | KOCT Channel 19 (720p) | iptv-org US
 1078 | Local | KPTV FOX 12 Oregon News | Roku Channel
 1079 | Local | KPVM-LD 25.1 (720p) | iptv-org US
 1080 | Local | KRGV-TV 5.2 (720p) [Geo-blocked] | iptv-org US
@@ -105,6 +103,7 @@ number | group | name | source
 1114 | Local | Newsmax 2 KPVM-LD (484p) | iptv-org US
 1115 | Local | Outlaw WGGS-TV (720p) | iptv-org US
 1116 | Local | PBS KMOS-TV (1080p) [Geo-blocked] | iptv-org US
+1117 | Local | PBS KQED (1080p) | iptv-org US
 1118 | Local | PBS KVIE (1080p) | iptv-org US
 1119 | Local | PBS WEDQ (1080p) | iptv-org US
 1120 | Local | PBS WJXT (720p) | iptv-org US
@@ -259,6 +258,7 @@ number | group | name | source
 2070 | News | First Alert 4 St. Louis | Roku Channel
 2071 | News | The First TV (1080p) | iptv-org US
 2075 | News | Fox News Radio (720p) | iptv-org US
+2076 | News | FRANCE 24 | Plex
 2077 | News | Free Speech TV (720p) | iptv-org US
 2078 | News | The Hill | Samsung TV Plus
 2079 | News | HLN (720p) | iptv-org US
@@ -272,10 +272,7 @@ number | group | name | source
 2088 | News | NBC News NOW (1080p) | iptv-org US
 2089 | News | News of the World Arabic (720p) | iptv-org US
 2090 | News | News of the World USA (1080p) | iptv-org US
-2091 | News | News12 Conneticut (1080p) [Geo-blocked] | iptv-org US
-2094 | News | News12+ Hudson Valley (1080p) [Geo-blocked] | iptv-org US
 2095 | News | News12+ Long Island (1080p) [Geo-blocked] | iptv-org US
-2096 | News | News12+ New Jersey (1080p) [Geo-blocked] | iptv-org US
 2097 | News | Newsmax 2 (1080p) | iptv-org US
 2098 | News | Newsmax TV (720p) | iptv-org US
 2099 | News | Newsmax2 | Pluto TV
@@ -308,7 +305,7 @@ number | group | name | source
 2132 | News | Yahoo Finance | Samsung TV Plus
 2133 | News | Yahoo! Finance (1080p) | iptv-org US
 2134 | News | The Young Turks (720p) | iptv-org US
-2137 | News | News12+ New York (1080p) [Geo-blocked] | iptv-org US
+2135 | News | News12 Brooklyn (720p) [Geo-blocked] | iptv-org US
 2144 | News | CNN Headlines (1080p) [Geo-blocked] | iptv-org US
 2148 | News | News12 New York (1080p) | iptv-org US
 2149 | News | FINTECH.TV (1080p) | iptv-org US
@@ -316,10 +313,10 @@ number | group | name | source
 2168 | News | Botflix News Network (1080p) | iptv-org US
 3000 | Government | AccessVision Channel 17 (720p) | iptv-org US
 3001 | Government | ACTV (United States) (720p) | iptv-org US
-3002 | Government | ATL 26 | iptv-org US
 3003 | Government | ATXN1 (1080p) | iptv-org US
 3004 | Government | ATXN2 (1080p) | iptv-org US
 3005 | Government | BATV Government Channel (1080p) | iptv-org US
+3006 | Government | Brevard Government Access TV (720p) | iptv-org US
 3007 | Government | CFM TV Channel 98 (360p) | iptv-org US
 3008 | Government | Channel 10 (United States) (720p) | iptv-org US
 3010 | Government | The City of Marina (720p) | iptv-org US
@@ -337,10 +334,6 @@ number | group | name | source
 3024 | Government | Denver 8 TV (720p) | iptv-org US
 3025 | Government | DerryTV 17 (720p) | iptv-org US
 3026 | Government | District of Columbia Network (1080p) | iptv-org US
-3028 | Government | FGTV (United States) | iptv-org US
-3029 | Government | Gillette Public Access Television Channel 189 | iptv-org US
-3030 | Government | Gillette Public Access Television Channel 190 | iptv-org US
-3031 | Government | Gillette Public Access Television Channel 192 | iptv-org US
 3033 | Government | Government TV 16 (720p) | iptv-org US
 3034 | Government | Hillsborough TV (360p) | iptv-org US
 3037 | Government | Kern County TV (720p) | iptv-org US
@@ -352,6 +345,7 @@ number | group | name | source
 3045 | Government | Monroe County TV (1080p) | iptv-org US
 3046 | Government | Natick Government Channel (720p) | iptv-org US
 3047 | Government | Natick Public Access Channel (720p) | iptv-org US
+3048 | Government | NMBTV (720p) | iptv-org US
 3049 | Government | Olelo 49 (720p) | iptv-org US
 3050 | Government | Olelo 54 (720p) | iptv-org US
 3051 | Government | Ontario Public Access Channel (360p) | iptv-org US
@@ -361,6 +355,7 @@ number | group | name | source
 3055 | Government | The Peninsula Channel (720p) | iptv-org US
 3056 | Government | PHLgovTV (720p) | iptv-org US
 3057 | Government | PHXTV (720p) | iptv-org US
+3058 | Government | PSL TV (360p) | iptv-org US
 3059 | Government | RVTV Civic (720p) | iptv-org US
 3060 | Government | SFGovTV (720p) | iptv-org US
 3061 | Government | SMCTV Channel 23 (720p) | iptv-org US
@@ -369,7 +364,6 @@ number | group | name | source
 3065 | Government | YouDotGov (1080p) | iptv-org US
 3066 | Government | Yuma Channel 72 (1080p) | iptv-org US
 3067 | Government | Yuma Channel 73 (1080p) | iptv-org US
-3068 | Government | Yuma77 | iptv-org US
 3088 | Government | Greensboro TV (720p) | iptv-org US
 4000 | Community TV | Access Humboldt (1080p) | iptv-org US
 4001 | Community TV | Access Nashua (720p) | iptv-org US
@@ -423,11 +417,11 @@ number | group | name | source
 5002 | Weather | Fox Weather (1080p) | iptv-org US
 5003 | Weather | NorCast Weather (1080p) | iptv-org US
 5004 | Weather | The Weather Channel (1080p) | iptv-org US
-5005 | Weather | Weathernation | Roku Channel
 5006 | Weather | WeatherNation (1080p) | iptv-org US
 5007 | Weather | WeatherNation Los Angeles | Pluto TV
 5008 | Weather | WeatherSpy | Samsung TV Plus
 5009 | Weather | WeatherSpy (United States) (720p) | iptv-org US
+5011 | Weather | WeatherNation | Samsung TV Plus
 6000 | Sports | 30A Golf Kingdom (720p) | iptv-org US
 6001 | Sports | ACC Digital Network | Samsung TV Plus
 6002 | Sports | ACC Digital Network (1080p) | iptv-org US
@@ -560,6 +554,7 @@ number | group | name | source
 6154 | Sports | TVS Sports Bureau (720p) | iptv-org US
 6155 | Sports | TVS Turbo (360p) | iptv-org US
 6156 | Sports | TVS Women Sports (720p) | iptv-org US
+6157 | Sports | TyC Sports USA | iptv-org US
 6158 | Sports | UEFA Champions League | Pluto TV
 6160 | Sports | UFC | Pluto TV
 6161 | Sports | Unbeaten (1080p) | iptv-org US
@@ -582,7 +577,6 @@ number | group | name | source
 6181 | Sports | XFC TV (720p) | iptv-org US
 6182 | Sports | Yahoo! Sports Network | Samsung TV Plus
 6183 | Sports | Yes Network (720p) | iptv-org US
-6184 | Sports | FUEL TV | Roku Channel
 6185 | Sports | HBO Boxing | Tubi
 6186 | Sports | Pam Grier's Soul Flix | Roku Channel
 6187 | Sports | Swerve Combat | Roku Channel
@@ -665,12 +659,14 @@ number | group | name | source
 7070 | Movies | FilmRise Crímenes Verdaderos | Plex
 7071 | Movies | FilmRise Drama | Plex
 7073 | Movies | FilmRise Free Movies | Plex
+7074 | Movies | FilmRise Horror | Plex
 7075 | Movies | FilmRise Mysteries | Plex
 7076 | Movies | FilmRise Películas Gratis | Plex
 7077 | Movies | FilmRise Sci-Fi | Plex
 7078 | Movies | FilmRise Series Gratis | Plex
 7079 | Movies | FilmRise Western | Samsung TV Plus
 7080 | Movies | Flicks of Fury | Pluto TV
+7081 | Movies | Free Movies Plus | Plex
 7082 | Movies | FrightFlix (720p) | iptv-org US
 7083 | Movies | Genie K-Drama | Samsung TV Plus
 7084 | Movies | Genie K-Movie | Samsung TV Plus
@@ -783,6 +779,7 @@ number | group | name | source
 7207 | Movies | Watch it Scream! (720p) | iptv-org US
 7208 | Movies | Western Bound | Samsung TV Plus
 7209 | Movies | Western TV | Pluto TV
+7210 | Movies | Westerns 4U (1080p) | iptv-org US
 7211 | Movies | Whiplash Cinema (480p) | iptv-org US
 7212 | Movies | Wild West TV | Samsung TV Plus
 7213 | Movies | The Wild Wild West | Pluto TV
@@ -828,6 +825,7 @@ number | group | name | source
 9006 | Classic TV | Dick Van Dyke | Plex
 9007 | Classic TV | The Dick Van Dyke Show | Roku Channel
 9008 | Classic TV | The FBI | Pluto TV
+9009 | Classic TV | Flashback 70s | Plex
 9010 | Classic TV | Happy Days | Pluto TV
 9012 | Classic TV | Hogan's Heroes | Pluto TV
 9013 | Classic TV | I Love Lucy | Pluto TV
@@ -1106,6 +1104,7 @@ number | group | name | source
 13041 | Reality | Fear Factor | Samsung TV Plus
 13042 | Reality | Fear Factor (1080p) | iptv-org US
 13043 | Reality | Forged In Fire | Samsung TV Plus
+13044 | Reality | Four in a Bed | Plex
 13045 | Reality | Ghost Hunters | Pluto TV
 13046 | Reality | Gordon Ramsay's Hell's Kitchen | Pluto TV
 13048 | Reality | Hell's Kitchen | Samsung TV Plus
@@ -1525,6 +1524,7 @@ number | group | name | source
 18032 | Kids & Family | Family Ties | Pluto TV
 18033 | Kids & Family | Family Unscripted | Plex
 18034 | Kids & Family | FilmRise Kids | Plex
+18035 | Kids & Family | Fluffy TV | Plex
 18037 | Kids & Family | Garfield and Friends | Pluto TV
 18038 | Kids & Family | Giggle Mug (576p) | iptv-org US
 18039 | Kids & Family | Go Go Gadget! | Pluto TV
@@ -1610,12 +1610,12 @@ number | group | name | source
 18122 | Kids & Family | TVS Pinball Network (480p) | iptv-org US
 18123 | Kids & Family | Y2Kids TV | Pluto TV
 18124 | Kids & Family | ZooMoo | Samsung TV Plus
-18126 | Kids & Family | Fluffy TV | Roku Channel
 18127 | Kids & Family | Cartoon Network (United States) [Not 24/7;Geo-blocked] | iptv-org US
 18128 | Kids & Family | Nick Jr. (United States) (720p) | iptv-org US
 18129 | Kids & Family | Nicktoons (United States) (720p) | iptv-org US
 18131 | Kids & Family | PBS Retro (1080p) [Geo-blocked] | iptv-org US
 18132 | Kids & Family | Sesame Street | Samsung TV Plus
+18133 | Kids & Family | Freeform (720p) | iptv-org US
 18134 | Kids & Family | Paw Patrol Holiday Fireplace | Pluto TV
 18136 | Kids & Family | Toon Time (576p) | iptv-org US
 18137 | Kids & Family | Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked] | iptv-org US
@@ -1888,7 +1888,13 @@ number | group | name | source
 23085 | Spanish | FilAmTV Network (1080p) | iptv-org US
 23086 | Spanish | Fox Sports En Español | Tubi
 23088 | Spanish | FreeTV Asia | Roku Channel
+23089 | Spanish | FreeTV Banda | Plex
+23090 | Spanish | FreeTV Clásico | Plex
+23091 | Spanish | FreeTV Drama | Plex
 23092 | Spanish | FreeTV Estelar | Samsung TV Plus
+23093 | Spanish | FreeTV Hits | Plex
+23094 | Spanish | FreeTV Horror | Plex
+23096 | Spanish | FreeTV Sureño | Plex
 23097 | Spanish | FreeTV Terror | Roku Channel
 23098 | Spanish | Galanes | Samsung TV Plus
 23099 | Spanish | Galavision East HD (1080p) [Geo-blocked] | iptv-org US
@@ -1982,9 +1988,6 @@ number | group | name | source
 23209 | Spanish | Runtime Español | Roku Channel
 23210 | Spanish | Todo Novelas Más Pasiones | Roku Channel
 23216 | Spanish | FreeTV Acción | Roku Channel
-23217 | Spanish | FreeTV Clásico | Roku Channel
-23218 | Spanish | FreeTV Hits | Roku Channel
-23219 | Spanish | FreeTV Sureño | Roku Channel
 23220 | Spanish | Love Nature en Espanol (1080p) | iptv-org US
 23221 | Spanish | 123GO! Español | Roku Channel
 23222 | Spanish | BabyFirst Spanish (1080p) | iptv-org US
@@ -2022,6 +2025,7 @@ number | group | name | source
 26010 | Entertainment | Binge (720p) | iptv-org US
 26011 | Entertainment | Bizaar | Plex
 26012 | Entertainment | BOOT | Plex
+26014 | Entertainment | CC-TV (720p) | iptv-org US
 26015 | Entertainment | Celebrity Scene TV (720p) | iptv-org US
 26016 | Entertainment | Cindie TV | Plex
 26017 | Entertainment | Combat War Channel | Plex
@@ -2034,6 +2038,8 @@ number | group | name | source
 26028 | Entertainment | ET | Pluto TV
 26029 | Entertainment | Fast TV (720p) | iptv-org US
 26031 | Entertainment | FEVA TV | Plex
+26032 | Entertainment | FrightFlix | Plex
+26033 | Entertainment | FUEL TV | Plex
 26034 | Entertainment | Galxy TV (720p) | iptv-org US
 26042 | Entertainment | GlobalWorldTV (720p) | iptv-org US
 26048 | Entertainment | Great Entertainment Television (720p) | iptv-org US
@@ -2109,4 +2115,5 @@ number | group | name | source
 26261 | Entertainment | Spark TV Light & Love (1080p) | iptv-org US
 26263 | Entertainment | America TeVe (1080p) | iptv-org US
 26311 | Entertainment | AVI (1080p) | iptv-org US
+26312 | Entertainment | FXX (1080p) | iptv-org US
 26313 | Entertainment | Dogs Behaving Very Badly | Plex

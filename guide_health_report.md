@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2111.
+Window: next 24 hours. Channels: 2118.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 507 |
-| No programs in next 24 hours | 517 |
-| No program currently airing (among channels with upcoming listings) | 16 |
-| Channels with uncovered time slots | 882 |
-| Completely covered next 24 hours | 712 |
+| No program listings at all | 502 |
+| No programs in next 24 hours | 514 |
+| No program currently airing (among channels with upcoming listings) | 21 |
+| Channels with uncovered time slots | 1035 |
+| Completely covered next 24 hours | 569 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -20,7 +20,6 @@ Window: next 24 hours. Channels: 2111.
 | truTV West (720p) [Geo-blocked] | `truTV.us@West` | 1440 | no upcoming listings |
 | pocket.watch (1080p) | `pocketwatch.us@SD` | 1440 | no upcoming listings |
 | bon appetit (1080p) | `bonappetit.us@SD` | 1440 | no upcoming listings |
-| Yuma77 | `Yuma77.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 73 (1080p) | `YumaChannel73.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 72 (1080p) | `YumaChannel72.us@SD` | 1440 | no upcoming listings |
 | Yu-Gi-Oh! en espanol (1080p) | `YuGiOhenespanol.us@SD` | 1440 | no upcoming listings |
@@ -35,6 +34,7 @@ Window: next 24 hours. Channels: 2111.
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
 | Whiplash (720p) | `Whiplash.us@HD` | 1440 | no upcoming listings |
+| Westerns 4U (1080p) | `Westerns4U.us@SD` | 1440 | no upcoming listings |
 | WeatherSpy (United States) (720p) | `WeatherSpy.us@SD` | 1440 | no upcoming listings |
 | WeHoTV (360p) | `WeHoTV.us@SD` | 1440 | no upcoming listings |
 | Watch it Scream! (720p) | `WatchitScream.us@SD` | 1440 | no upcoming listings |
@@ -62,6 +62,7 @@ Window: next 24 hours. Channels: 2111.
 | UniMas Mountain (1080p) | `UniMas.us@Mountain` | 1440 | no upcoming listings |
 | USA TODAY (1080p) | `USATODAY.us@SD` | 1440 | no upcoming listings |
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
+| TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
 | Turismo HD (720p) [Not 24/7] | `TurismoHD.do@HD` | 1440 | no upcoming listings |
 | True Crime Network (1080p) [Geo-blocked] | `TrueCrimeNetwork.us@SD` | 1440 | no upcoming listings |
 | Top Stories by Newsy (720p) | `TopStoriesbyNewsy.us@SD` | 1440 | no upcoming listings |
@@ -76,6 +77,5 @@ Window: next 24 hours. Channels: 2111.
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
 | The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 | The Monterey Channel (720p) | `TheMontereyChannel.us@SD` | 1440 | no upcoming listings |
-| The Hill TV (1080p) | `TheHillTV.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

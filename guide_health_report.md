@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2177.
+Window: next 24 hours. Channels: 2118.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 568 |
-| No programs in next 24 hours | 706 |
-| No program currently airing (among channels with upcoming listings) | 25 |
-| Channels with uncovered time slots | 907 |
-| Completely covered next 24 hours | 564 |
+| No program listings at all | 519 |
+| No programs in next 24 hours | 656 |
+| No program currently airing (among channels with upcoming listings) | 9 |
+| Channels with uncovered time slots | 1204 |
+| Completely covered next 24 hours | 258 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -37,7 +37,7 @@ Window: next 24 hours. Channels: 2177.
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | Window TV (720p) | `WindowTV.us@SD` | 1440 | no upcoming listings |
-| Willamette Falls Media Center (1080p) | `WillametteFallsMediaCenter.us@SD` | 1440 | no upcoming listings |
+| White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
 | Whiplash (720p) | `Whiplash.us@HD` | 1440 | no upcoming listings |
@@ -49,7 +49,9 @@ Window: next 24 hours. Channels: 2177.
 | WVCU-LP (1080p) | `WVCULP.us@SD` | 1440 | no upcoming listings |
 | WSMV 4 News | `d53b1fb8c41f574387cde82d084515ea` | 1440 | no upcoming listings |
 | WPS-TV (360p) | `WPSTV.us@SD` | 1440 | no upcoming listings |
+| WOX TV (1080p) | `WOXTV.us@SD` | 1440 | no upcoming listings |
 | WLNG Radio (410p) [Not 24/7] | `WLNGRadio.us@SD` | 1440 | no upcoming listings |
+| WHOH-TV (360p) | `WHOHTV.us@SD` | 1440 | no upcoming listings |
 | WCOT (720p) | `WCOT.us@SD` | 1440 | no upcoming listings |
 | WCETV Digital Channel 31.8 | `WCETVDigitalChannel318.us@SD` | 1440 | no upcoming listings |
 | WBTV News 3 | `bf7ee95e6a905222a1d24174120cc106` | 1440 | no upcoming listings |
@@ -69,13 +71,11 @@ Window: next 24 hours. Channels: 2177.
 | Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | Vas O No Vas USA | `cdfd1ee39343a406984976d2687e894d` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
-| VSCTV (1080p) | `VSCTV.us@SD` | 1440 | no upcoming listings |
 | VH010 (1080p) | `VH010.us@HD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Unspeakable | `11a0e337ea9b53d4b7a9517e219d7f5b` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Westerns | `8346cc0f3d415e39875fca80b67fd951` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
-| Unbeaten Sports | `98cafb7f4b01848a967fda4bd2225bd7` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

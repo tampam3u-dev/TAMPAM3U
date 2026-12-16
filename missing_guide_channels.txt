@@ -122,7 +122,7 @@ Entertainment | 30A Television Channel (720p) | 30ATelevisionChannel.us@SD | ipt
 Entertainment | 3TV (1080p) [Geo-blocked] | 3TV.us@KTVK | iptv-org US
 Entertainment | Ace TV (480p) | AceTV.us@SD | iptv-org US
 Entertainment | AFTV (1080p) | AFTV.us@SD | iptv-org US
-Entertainment | America TeVe (1080p) | AmericaTeVe.us@SD | iptv-org US
+Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
 Entertainment | AVI (1080p) | AVI.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
@@ -169,6 +169,7 @@ Entertainment | TNT (United States) West (720p) [Geo-blocked] | TNT.us@West | ip
 Entertainment | TV Panou (720p) [Not 24/7] | TVPanou.ht@SD | iptv-org US
 Entertainment | TV Quisqueya (720p) | TVQuisqueya.us@SD | iptv-org US
 Entertainment | TVS Select Network (720p) | TVSSelectNetwork.us@SD | iptv-org US
+Entertainment | TVS Television Network (480p) | TVSTelevisionNetwork.us@SD | iptv-org US
 Entertainment | VBS TV (480p) [Not 24/7] | VBSTV.us@SD | iptv-org US
 Entertainment | Vegas Life TV (1080p) | VegasLifeTV.us@HD | iptv-org US
 Entertainment | Whiplash (720p) | Whiplash.us@HD | iptv-org US
@@ -254,6 +255,7 @@ Kids & Family | BabyFirst (720p) | BabyFirst.us@US | iptv-org US
 Kids & Family | Botflix Kids (1080p) | BotflixKids.us@HD | iptv-org US
 Kids & Family | Brat TV (1080p) | BratTV.us@SD | iptv-org US
 Kids & Family | Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked] | CartoonNetwork.us@HDEast | iptv-org US
+Kids & Family | Cartoon Network (United States) West (1080p) [Geo-blocked] | CartoonNetwork.us@West | iptv-org US
 Kids & Family | Hasbro Legends (1080p) [Geo-blocked] | HasbroLegends.us@SD | iptv-org US
 Kids & Family | Lego Channel (1080p) | LegoChannel.us@SD | iptv-org US
 Kids & Family | Maxcine Family (720p) | MaxcineFamily.us@HD | iptv-org US
@@ -298,6 +300,7 @@ Lifestyle | Cars.TV (720p) | CarsTV.us@SD | iptv-org US
 Lifestyle | Chef Champion (720p) [Not 24/7] | ChefChampion.us@SD | iptv-org US
 Lifestyle | Chef Roc Show (720p) [Not 24/7] | ChefRocShow.us@SD | iptv-org US
 Lifestyle | Choppertown (720p) | Choppertown.us@SD | iptv-org US
+Lifestyle | Diya TV (1080p) | DiyaTV.us@SD | iptv-org US
 Lifestyle | Duck Hunting TV (1080p) | DuckHuntingTV.us@SD | iptv-org US
 Lifestyle | Fierro a Fondo TV (1080p) | FierroaFondoTV.us@SD | iptv-org US
 Lifestyle | Global Fashion Channel (1080p) | GlobalFashionChannel.us@SD | iptv-org US
@@ -375,7 +378,6 @@ Movies | TVS Drive In Movie (360p) | TVSDriveInMovie.us@SD | iptv-org US
 Movies | TVS Nostalgia Movies (480p) | TVSNostalgiaMovies.us@SD | iptv-org US
 Movies | TVS Western Movie (270p) | TVSWesternMovie.us@SD | iptv-org US
 Movies | Universal Cinema (1080p) | UniversalCinema.us@SD | iptv-org US
-Movies | Watch it Scream! (720p) | WatchitScream.us@SD | iptv-org US
 Movies | Westerns 4U (1080p) | Westerns4U.us@SD | iptv-org US
 Movies | Whiplash Cinema (480p) | WhiplashCinema.us@SD | iptv-org US
 Music | 30A Music (720p) | 30AMusic.us@SD | iptv-org US
@@ -412,7 +414,6 @@ News | ABC News Live 6 (1080p) | ABCNewsLive6.us@SD | iptv-org US
 News | ABC News Live 7 (1080p) | ABCNewsLive7.us@SD | iptv-org US
 News | ABC News Live 8 (1080p) | ABCNewsLive8.us@SD | iptv-org US
 News | ABC News Live 9 (1080p) | ABCNewsLive9.us@SD | iptv-org US
-News | America's Voice (720p) | AmericasVoice.us@SD | iptv-org US
 News | Ameritrade (1080p) [Not 24/7] | Ameritrade.us@SD | iptv-org US
 News | Amu TV | AmuTV.us@SD | iptv-org US
 News | BEK News (720p) | BEKNews.us@SD | iptv-org US
@@ -490,7 +491,6 @@ Spanish | TUDN (United States) (1080p) [Geo-blocked] | TUDN.us@SD | iptv-org US
 Spanish | Turismo HD (720p) [Not 24/7] | TurismoHD.do@HD | iptv-org US
 Spanish | TV Hispanic [Not 24/7] | TVHispanic.us@SD | iptv-org US
 Spanish | TVE Internacional America HD (1080p) [Geo-blocked] | TVEInternacionalAmerica.es@HD | iptv-org US
-Spanish | UniMas Mountain (1080p) | UniMas.us@Mountain | iptv-org US
 Spanish | Univision West (1080p) [Geo-blocked] | Univision.us@West | iptv-org US
 Spanish | Venevision Internacional (720p) | VenevisionInternacional.ve@SD | iptv-org US
 Spanish | Vision Latina Network (1080p) | VisionLatinaNetwork.us@SD | iptv-org US

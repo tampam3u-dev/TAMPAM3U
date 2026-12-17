@@ -166,6 +166,7 @@ Entertainment | The Hill TV (1080p) | TheHillTV.us@SD | iptv-org US
 Entertainment | The Walk TV | TheWalkTV.us@SD | iptv-org US
 Entertainment | Tin TV (720p) | TinTV.us@SD | iptv-org US
 Entertainment | TNT (United States) West (720p) [Geo-blocked] | TNT.us@West | iptv-org US
+Entertainment | TSTV (720p) | TSTV.us@SD | iptv-org US
 Entertainment | TV Panou (720p) [Not 24/7] | TVPanou.ht@SD | iptv-org US
 Entertainment | TV Quisqueya (720p) | TVQuisqueya.us@SD | iptv-org US
 Entertainment | TVS Select Network (720p) | TVSSelectNetwork.us@SD | iptv-org US
@@ -270,6 +271,7 @@ Kids & Family | PBS Kids Mountain (1080p) | PBSKidsMountain.us@SD | iptv-org US
 Kids & Family | PBS Kids Pacific (1080p) | PBSKidsPacific.us@SD | iptv-org US
 Kids & Family | pocket.watch (1080p) | pocketwatch.us@SD | iptv-org US
 Kids & Family | Skwad Play (1080p) | SkwadPlay.us@SD | iptv-org US
+Kids & Family | Smurf TV (1080p) | SmurfTV.us@SD | iptv-org US
 Kids & Family | Tom And Jerry (720p) [Not 24/7] | TomAndJerry.do@HD | iptv-org US
 Kids & Family | Toon Time (576p) | ToonTime.us@SD | iptv-org US
 Kids & Family | Toonami Aftermath (480p) | ToonamiAftermath.us@East | iptv-org US
@@ -416,7 +418,6 @@ News | ABC News Live 8 (1080p) | ABCNewsLive8.us@SD | iptv-org US
 News | ABC News Live 9 (1080p) | ABCNewsLive9.us@SD | iptv-org US
 News | Ameritrade (1080p) [Not 24/7] | Ameritrade.us@SD | iptv-org US
 News | Amu TV | AmuTV.us@SD | iptv-org US
-News | BEK News (720p) | BEKNews.us@SD | iptv-org US
 News | Bloomberg TV Live Event (720p) | BloombergTV.us@LiveEvent | iptv-org US
 News | Bloomberg TV Politics Live Event (720p) | BloombergTV.us@PoliticsLiveEvent | iptv-org US
 News | Botflix News Network (1080p) | BotflixNewsNetwork.us@HD | iptv-org US
@@ -491,12 +492,12 @@ Spanish | TUDN (United States) (1080p) [Geo-blocked] | TUDN.us@SD | iptv-org US
 Spanish | Turismo HD (720p) [Not 24/7] | TurismoHD.do@HD | iptv-org US
 Spanish | TV Hispanic [Not 24/7] | TVHispanic.us@SD | iptv-org US
 Spanish | TVE Internacional America HD (1080p) [Geo-blocked] | TVEInternacionalAmerica.es@HD | iptv-org US
+Spanish | UniMas Mountain (1080p) | UniMas.us@Mountain | iptv-org US
 Spanish | Univision West (1080p) [Geo-blocked] | Univision.us@West | iptv-org US
 Spanish | Venevision Internacional (720p) | VenevisionInternacional.ve@SD | iptv-org US
 Spanish | Vision Latina Network (1080p) | VisionLatinaNetwork.us@SD | iptv-org US
 Spanish | Yu-Gi-Oh! en espanol (1080p) | YuGiOhenespanol.us@SD | iptv-org US
 Sports | 30A Golf Kingdom (720p) | 30AGolfKingdom.us@SD | iptv-org US
-Sports | BEK Sports West (720p) | BEKSports.us@West | iptv-org US
 Sports | Extrema TV (United States) (720p) | ExtremaTV.us@SD | iptv-org US
 Sports | FITE 24/7 (1080p) | FITE247.us@SD | iptv-org US
 Sports | Lacrosse TV (720p) | LacrosseTV.us@SD | iptv-org US

@@ -63,6 +63,7 @@ number | group | name | source
 1068 | Local | Kentucky Educational Television WKMJ-TV (480p) | iptv-org US
 1069 | Local | Kentucky Educational Television WKPC-TV (480p) | iptv-org US
 1070 | Local | KIIO-LD 10.1 | iptv-org US
+1071 | Local | KIIO-LD 10.4 (480p) | iptv-org US
 1072 | Local | KIRO Seattle | Pluto TV
 1073 | Local | KMCT-TV 39.1 | iptv-org US
 1074 | Local | KNOV-CD 41.1 (720p) | iptv-org US
@@ -133,15 +134,13 @@ number | group | name | source
 1152 | Local | WLMB (1080p) | iptv-org US
 1153 | Local | WLNG Radio (410p) [Not 24/7] | iptv-org US
 1155 | Local | World Channel WGTV (1080p) | iptv-org US
+1156 | Local | WOX TV (1080p) | iptv-org US
 1158 | Local | WPS-TV (360p) | iptv-org US
 1159 | Local | WSOC Now (1080p) [Geo-blocked] | iptv-org US
 1161 | Local | WVCU-LP (1080p) | iptv-org US
 1162 | Local | WVVH-CD 18.1 (720p) | iptv-org US
 1163 | Local | WWON-TV Channel 48 | iptv-org US
 1164 | Local | Youtoo America KVVB-LD (1080p) [Not 24/7] | iptv-org US
-1165 | Local | KBRI-8 (720p) | iptv-org US
-1166 | Local | KCAT (1080p) | iptv-org US
-1167 | Local | KFON TV (720p) [Geo-blocked] | iptv-org US
 1170 | Local | CBS News Boston | Pluto TV
 1183 | Local | ABC KATC (1080p) | iptv-org US
 1184 | Local | ABC KIVI-TV (1080p) | iptv-org US
@@ -259,6 +258,7 @@ number | group | name | source
 2070 | News | First Alert 4 St. Louis | Roku Channel
 2071 | News | The First TV (1080p) | iptv-org US
 2075 | News | Fox News Radio (720p) | iptv-org US
+2076 | News | FRANCE 24 | Plex
 2077 | News | Free Speech TV (720p) | iptv-org US
 2078 | News | The Hill | Samsung TV Plus
 2079 | News | HLN (1080p) | iptv-org US
@@ -305,7 +305,6 @@ number | group | name | source
 2132 | News | Yahoo Finance | Samsung TV Plus
 2133 | News | Yahoo! Finance (1080p) | iptv-org US
 2134 | News | The Young Turks (720p) | iptv-org US
-2142 | News | BX Inform (1080p) | iptv-org US
 2144 | News | CNN Headlines (1080p) [Geo-blocked] | iptv-org US
 2148 | News | News12 New York (1080p) | iptv-org US
 2149 | News | FINTECH.TV (1080p) | iptv-org US
@@ -373,23 +372,6 @@ number | group | name | source
 3065 | Government | YouDotGov (1080p) | iptv-org US
 3066 | Government | Yuma Channel 72 (1080p) | iptv-org US
 3067 | Government | Yuma Channel 73 (1080p) | iptv-org US
-3070 | Government | BIG Civic Channel (1080p) | iptv-org US
-3071 | Government | BPTV (360p) | iptv-org US
-3072 | Government | Capital City Connection Montgomery (1080p) [Not 24/7] | iptv-org US
-3073 | Government | CGTV (720p) | iptv-org US
-3074 | Government | Channel 18 GAC (480p) | iptv-org US
-3075 | Government | City of Monroe Government Channel (1280p) | iptv-org US
-3076 | Government | CityTV Whittier (720p) | iptv-org US
-3077 | Government | CMAC 3 (720p) | iptv-org US
-3078 | Government | Contra Costa TV [Geo-blocked] | iptv-org US
-3079 | Government | COStv (1080p) | iptv-org US
-3080 | Government | Detroit Channel 10 (720p) | iptv-org US
-3081 | Government | G10TV (1080p) | iptv-org US
-3082 | Government | Glendale TV (720p) [Geo-blocked] | iptv-org US
-3083 | Government | HCTV Government Channel | iptv-org US
-3084 | Government | HCTV Public Access Channel | iptv-org US
-3085 | Government | Monroe Community Media Public Access Channel (1920p) | iptv-org US
-3086 | Government | Thornton 8 (1080p) | iptv-org US
 3087 | Government | Pasco TV (480p) | iptv-org US
 3088 | Government | Greensboro TV (720p) | iptv-org US
 4000 | Community TV | Access Humboldt (1080p) | iptv-org US
@@ -441,32 +423,6 @@ number | group | name | source
 4046 | Community TV | Tempe 11 | iptv-org US
 4048 | Community TV | WeHoTV (360p) | iptv-org US
 4049 | Community TV | White Plains Community Media (360p) | iptv-org US
-4050 | Community TV | Access 19 (1080p) | iptv-org US
-4051 | Community TV | Access 4 PAC (480p) | iptv-org US
-4052 | Community TV | Access Tuolumne (720p) | iptv-org US
-4054 | Community TV | BIG Community Channel (1080p) | iptv-org US
-4055 | Community TV | CCX1 (1080p) | iptv-org US
-4056 | Community TV | City of Fairfield Channel 26 (720p) [Geo-blocked] | iptv-org US
-4057 | Community TV | City of Loveland TV (1080p) | iptv-org US
-4058 | Community TV | CMAC 1 (720p) | iptv-org US
-4059 | Community TV | CMAC 2 (720p) | iptv-org US
-4060 | Community TV | CommunityTV Channel 189 (1080p) [Geo-blocked] | iptv-org US
-4061 | Community TV | Concord TV (720p) | iptv-org US
-4062 | Community TV | CreaTV Channel 15 (720p) | iptv-org US
-4063 | Community TV | CreaTV Channel 27 (720p) | iptv-org US
-4064 | Community TV | CreaTV Channel 28 (720p) | iptv-org US
-4065 | Community TV | CreaTV Channel 30 (720p) | iptv-org US
-4066 | Community TV | Detroit Channel 21 (720p) | iptv-org US
-4067 | Community TV | Detroit Channel 22 (720p) | iptv-org US
-4068 | Community TV | Detroit Channel 68 (720p) | iptv-org US
-4069 | Community TV | FC Public Media (1080p) | iptv-org US
-4070 | Community TV | FCTV (1080p) | iptv-org US
-4071 | Community TV | HBTV (720p) | iptv-org US
-4072 | Community TV | HCTV Educational Access Channel | iptv-org US
-4073 | Community TV | Monroe Community Media Education Channel (1920p) | iptv-org US
-4074 | Community TV | Montgomery Channel (1080p) | iptv-org US
-4075 | Community TV | Temecula TV (1080p) | iptv-org US
-4076 | Community TV | Willamette Falls Media Center (1080p) | iptv-org US
 5000 | Weather | AccuWeather NOW (1080p) | iptv-org US
 5001 | Weather | FOX Weather | Pluto TV
 5002 | Weather | Fox Weather (1080p) | iptv-org US
@@ -595,7 +551,6 @@ number | group | name | source
 6138 | Sports | T2 | Samsung TV Plus
 6139 | Sports | Team USA TV | Samsung TV Plus
 6140 | Sports | Tennis Channel (1080p) | iptv-org US
-6141 | Sports | Tennis Channel 2 (1080p) | iptv-org US
 6144 | Sports | TennisChannel 2 | Pluto TV
 6145 | Sports | TNA Wrestling | Pluto TV
 6147 | Sports | Top Rank Classics | Pluto TV
@@ -630,7 +585,6 @@ number | group | name | source
 6181 | Sports | XFC TV (720p) | iptv-org US
 6182 | Sports | Yahoo! Sports Network | Samsung TV Plus
 6183 | Sports | Yes Network (720p) | iptv-org US
-6184 | Sports | FUEL TV | Roku Channel
 6185 | Sports | HBO Boxing | Tubi
 6186 | Sports | Pam Grier's Soul Flix | Roku Channel
 6187 | Sports | Swerve Combat | Roku Channel
@@ -957,7 +911,6 @@ number | group | name | source
 10054 | Comedy | National Lampoon | Samsung TV Plus
 10055 | Comedy | NBC Comedy Vault (1080p) | iptv-org US
 10057 | Comedy | Penn & Teller: Fool Us (CW) | Pluto TV
-10059 | Comedy | People Are Awesome (1080p) | iptv-org US
 10060 | Comedy | Portlandia | Samsung TV Plus
 10061 | Comedy | Portlandia (1080p) | iptv-org US
 10062 | Comedy | Quirky AF | Pluto TV
@@ -1369,9 +1322,6 @@ number | group | name | source
 15119 | Documentary | The Yorkshire Vet | Samsung TV Plus
 15120 | Documentary | Naturaleza Salvaje | Roku Channel
 15121 | Entertainment | Paws & Claws | Tubi
-15122 | Documentary | HKTV (1080p) [Geo-blocked] | iptv-org US
-15123 | Documentary | LA36 (1080p) | iptv-org US
-15124 | Documentary | St Lucie Public Schools | iptv-org US
 15125 | Documentary | Popular Science (1080p) [Geo-blocked] | iptv-org US
 15126 | Documentary | Space Science Now (1080p) [Geo-blocked] | iptv-org US
 15127 | Documentary | Horizons Wild (1080p) | iptv-org US
@@ -1448,6 +1398,7 @@ number | group | name | source
 16069 | Lifestyle | FloRacing 24/7 | Roku Channel
 16070 | Lifestyle | Food Network (United States) (720p) | iptv-org US
 16071 | Lifestyle | Fun Roads (720p) | iptv-org US
+16072 | Lifestyle | Garden with Monty Don | Plex
 16073 | Lifestyle | Global Fashion Channel (1080p) | iptv-org US
 16076 | Lifestyle | Gusto TV | Samsung TV Plus
 16078 | Lifestyle | Home Cooking by Food Network | Pluto TV
@@ -1763,13 +1714,13 @@ number | group | name | source
 20021 | Music | FilmRise Music | Plex
 20022 | Music | Fuse (1080p) | iptv-org US
 20024 | Music | Growing Up Hip Hop WeTV | Roku Channel
+20025 | Music | High Vision TV (1080p) [Not 24/7] | iptv-org US
 20027 | Music | iHeartCountry Classics | Roku Channel
 20028 | Music | LaMúsica TV | Roku Channel
 20029 | Music | Live Music | Pluto TV
 20030 | Music | LIVExLIVE (1080p) | iptv-org US
 20031 | Music | Love & Hip Hop | Pluto TV
 20032 | Music | MBC America (1080p) | iptv-org US
-20033 | Music | Metaleitor TV | iptv-org US
 20035 | Music | MTV (United States) (1080p) | iptv-org US
 20036 | Music | MTV Biggest Pop | Pluto TV
 20037 | Music | MTV Live (1080p) | iptv-org US
@@ -1951,12 +1902,11 @@ number | group | name | source
 23087 | Spanish | FreeTV Acción | Plex
 23088 | Spanish | FreeTV Asia | Roku Channel
 23089 | Spanish | FreeTV Banda | Plex
-23090 | Spanish | FreeTV Clásico | Plex
 23091 | Spanish | FreeTV Drama | Plex
 23092 | Spanish | FreeTV Estelar | Samsung TV Plus
 23093 | Spanish | FreeTV Hits | Plex
 23094 | Spanish | FreeTV Horror | Plex
-23095 | Spanish | FreeTV Live | Plex
+23096 | Spanish | FreeTV Sureño | Plex
 23097 | Spanish | FreeTV Terror | Roku Channel
 23098 | Spanish | Galanes | Samsung TV Plus
 23099 | Spanish | Galavision East HD (1080p) [Geo-blocked] | iptv-org US
@@ -2049,7 +1999,7 @@ number | group | name | source
 23208 | Spanish | RCN Noticias | Roku Channel
 23209 | Spanish | Runtime Español | Roku Channel
 23210 | Spanish | Todo Novelas Más Pasiones | Roku Channel
-23219 | Spanish | FreeTV Sureño | Roku Channel
+23217 | Spanish | FreeTV Clásico | Roku Channel
 23220 | Spanish | Love Nature en Espanol (1080p) | iptv-org US
 23221 | Spanish | 123GO! Español | Roku Channel
 23222 | Spanish | BabyFirst Spanish (1080p) | iptv-org US
@@ -2103,7 +2053,7 @@ number | group | name | source
 26028 | Entertainment | ET | Pluto TV
 26029 | Entertainment | Fast TV (720p) | iptv-org US
 26031 | Entertainment | FEVA TV | Plex
-26032 | Entertainment | FrightFlix | Plex
+26033 | Entertainment | FUEL TV | Plex
 26034 | Entertainment | Galxy TV (720p) | iptv-org US
 26042 | Entertainment | GlobalWorldTV (720p) | iptv-org US
 26048 | Entertainment | Great Entertainment Television (720p) | iptv-org US
@@ -2161,13 +2111,6 @@ number | group | name | source
 26236 | Entertainment | The Ed Sullivan Show | Roku Channel
 26239 | Entertainment | Ryan Trahan | Roku Channel
 26240 | Entertainment | Unspeakable | Roku Channel
-26241 | Entertainment | AuroraTV (720p) | iptv-org US
-26242 | Entertainment | BX Omni (720p) | iptv-org US
-26243 | Entertainment | SCVTV (1080p) | iptv-org US
-26244 | Entertainment | SF Commons 29 (480p) | iptv-org US
-26245 | Entertainment | SF Commons 76 (480p) | iptv-org US
-26246 | Entertainment | TBCN (480p) | iptv-org US
-26247 | Entertainment | VSCTV (1080p) | iptv-org US
 26248 | Entertainment | TV Quisqueya (720p) | iptv-org US
 26250 | Entertainment | Ideas en 5 Minutos | Roku Channel
 26251 | Entertainment | On Patrol: Live (1080p) | iptv-org US
@@ -2181,7 +2124,6 @@ number | group | name | source
 26260 | Entertainment | Love Thy Neighbor (1080p) [Geo-blocked] | iptv-org US
 26261 | Entertainment | Spark TV Light & Love (1080p) | iptv-org US
 26262 | Entertainment | TSTV (720p) | iptv-org US
-26263 | Entertainment | America TeVe (1080p) | iptv-org US
 26311 | Entertainment | AVI (1080p) | iptv-org US
 26313 | Entertainment | Dogs Behaving Very Badly | Plex
 26316 | Entertainment | BBC America (1080p) | iptv-org US

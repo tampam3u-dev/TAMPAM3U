@@ -1,0 +1,13 @@
+{
+  "_help": "Optional public licensed PPV/event sources only. This public repository exposes output URLs. Do not enter paid links, tokenized URLs, credentials, or DRM streams. Enable a source only with explicit permission to redistribute its M3U and EPG publicly.",
+  "sources": [
+    {
+      "name": "Example authorized public event feed (disabled)",
+      "enabled": false,
+      "authorized": false,
+      "publicly_redistributable": false,
+      "url": "",
+      "epg_url": ""
+    }
+  ]
+}

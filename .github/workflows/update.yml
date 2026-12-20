@@ -14,6 +14,8 @@ on:
       - categories.json
       - favorites.json
       - excluded_channels.json
+      - ppv_sources.json
+      - test_ppv.py
       - .github/workflows/update.yml
   schedule:
     - cron: "0 9 * * *"   # daily, 09:00 UTC

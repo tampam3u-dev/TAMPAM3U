@@ -132,6 +132,39 @@ def parse_m3u(text, source, priority):
     return channels, epg_urls
 
 
+def load_ppv_sources(path):
+    """Opt-in public, redistributable PPV/event M3U feeds.
+
+    Keep purchased event tokens and private links off GitHub: this project
+    publishes the resulting M3U and XMLTV as public repository artifacts.
+    """
+    try:
+        with open(path, encoding="utf-8") as stream:
+            data = json.load(stream)
+    except FileNotFoundError:
+        return []
+    if not isinstance(data, dict) or not isinstance(data.get("sources", []), list):
+        raise ValueError("PPV configuration must contain a sources array")
+    selected = []
+    for source in data.get("sources", []):
+        if not isinstance(source, dict):
+            raise ValueError("Each PPV source must be an object")
+        if not source.get("enabled", False):
+            continue
+        if source.get("authorized") is not True or source.get("publicly_redistributable") is not True:
+            raise ValueError("Enabled PPV sources must be authorized for public redistribution")
+        name, url = source.get("name", ""), source.get("url", "")
+        if not isinstance(name, str) or not name.strip() or not isinstance(url, str) or not url.startswith("https://"):
+            raise ValueError("Enabled PPV sources require a name and https M3U URL")
+        if any(char in url for char in ("?", "#", "@")):
+            raise ValueError("Do not publish query tokens, fragments, or embedded credentials in PPV source URLs")
+        epg_url = source.get("epg_url", "")
+        if epg_url and (not isinstance(epg_url, str) or not epg_url.startswith("https://") or any(c in epg_url for c in ("?", "#", "@"))):
+            raise ValueError("PPV EPG URLs must be public HTTPS URLs without credentials")
+        selected.append({"name": "PPV: " + name.strip(), "url": url, "epg_url": epg_url})
+    return selected
+
+
 def is_local_station(ch):
     """US station call sign (KABC, WXYZ-TV) on a network affiliate or an iptv-org channel."""
     name = ch["name"]
@@ -705,6 +738,21 @@ def main():
             epg_urls.extend(guides)
         except Exception as e:
             print(f"WARNING: could not fetch {s['name']}: {e}", file=sys.stderr)
+    # Licensed/redistributable event feeds are optional and deliberately separate.
+    # All URLs in the resulting GitHub M3U are public, so paid/private tokens
+    # must never be supplied here.
+    for ppv in load_ppv_sources("ppv_sources.json"):
+        try:
+            chans, guides = parse_m3u(fetch(ppv["url"]), ppv["name"], 90)
+            for ch in chans:
+                ch["is_ppv"] = True
+            all_ch.extend(chans)
+            epg_urls.extend(guides)
+            if ppv["epg_url"]:
+                epg_urls.append(ppv["epg_url"])
+            print(f'{ppv["name"]}: {len(chans)} authorized event streams')
+        except Exception as e:
+            print(f'WARNING: could not fetch {ppv["name"]}: {e}', file=sys.stderr)
     epg_urls.extend(cfg.get("extra_epg", []))
     epg_urls = list(dict.fromkeys(epg_urls))  # de-duplicate, keep order
 
@@ -719,7 +767,7 @@ def main():
                  "Keeping the existing published playlist and guide unchanged.")
 
     for c in merged:
-        c["group"] = classify(c)
+        c["group"] = "PPV" if c.get("is_ppv") else classify(c)
         c["original_tvg_id"] = c["attrs"].get("tvg-id", "")
     merged.sort(key=lambda c: (c["group"], sort_name(c["name"])))
     store = {} if args.renumber else load_numbers(args.numbers)

@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2129.
+Window: next 24 hours. Channels: 2124.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 508 |
-| No programs in next 24 hours | 508 |
-| No program currently airing (among channels with upcoming listings) | 35 |
-| Channels with uncovered time slots | 832 |
-| Completely covered next 24 hours | 789 |
+| No program listings at all | 505 |
+| No programs in next 24 hours | 505 |
+| No program currently airing (among channels with upcoming listings) | 49 |
+| Channels with uncovered time slots | 996 |
+| Completely covered next 24 hours | 623 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -62,6 +62,7 @@ Window: next 24 hours. Channels: 2129.
 | UniMas Mountain (1080p) | `UniMas.us@Mountain` | 1440 | no upcoming listings |
 | USA TODAY (1080p) | `USATODAY.us@SD` | 1440 | no upcoming listings |
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
+| TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
 | Turismo HD (720p) [Not 24/7] | `TurismoHD.do@HD` | 1440 | no upcoming listings |
 | True Crime Network (1080p) [Geo-blocked] | `TrueCrimeNetwork.us@SD` | 1440 | no upcoming listings |
 | Top Stories by Newsy (720p) | `TopStoriesbyNewsy.us@SD` | 1440 | no upcoming listings |
@@ -76,6 +77,5 @@ Window: next 24 hours. Channels: 2129.
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
 | The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 | The Monterey Channel (720p) | `TheMontereyChannel.us@SD` | 1440 | no upcoming listings |
-| The Hill TV (1080p) | `TheHillTV.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

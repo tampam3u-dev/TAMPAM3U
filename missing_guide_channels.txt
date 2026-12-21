@@ -91,6 +91,7 @@ Community TV | White Plains Community Media (360p) | WhitePlainsCommunityMedia.u
 Crime & Mystery | 48 Hours (1080p) | 48Hours.us@US | iptv-org US
 Crime & Mystery | FilmRise Forensic Files (720p) [Geo-blocked] | FilmRiseForensicFiles.us@SD | iptv-org US
 Crime & Mystery | Justice Central.TV (720p) | JusticeCentralTV.us@SD | iptv-org US
+Crime & Mystery | Oxygen True Crime (720p) | OxygenTrueCrime.us@East | iptv-org US
 Crime & Mystery | Pluto TV Los nuevos detectives | PlutoTVLosnuevosdetectives.us@SD | iptv-org US
 Crime & Mystery | True Crime Network (1080p) [Geo-blocked] | TrueCrimeNetwork.us@SD | iptv-org US
 Documentary | Atlas (480p) | Atlas.us@SD | iptv-org US
@@ -99,7 +100,6 @@ Documentary | BUTV10 (1080p) [Not 24/7] | BUTV10.us@SD | iptv-org US
 Documentary | Create (1080p) | Create.us@SD | iptv-org US
 Documentary | CVC Education (480p) | CVCEducation.us@SD | iptv-org US
 Documentary | DerryTV 23 (720p) | DerryTV23.us@SD | iptv-org US
-Documentary | Discovery Science (United States) (1080p) | DiscoveryScience.us@SD | iptv-org US
 Documentary | Discovery Turbo (United States) (720p) | DiscoveryTurbo.us@SD | iptv-org US
 Documentary | DKN (1080p) | DKN.us@SD | iptv-org US
 Documentary | Horizons Wild (1080p) | HorizonsWild.us@SD | iptv-org US
@@ -123,7 +123,7 @@ Entertainment | 30A Sidewalks (720p) | 30ASidewalks.us@SD | iptv-org US
 Entertainment | 30A Television Channel (720p) | 30ATelevisionChannel.us@SD | iptv-org US
 Entertainment | 3TV (1080p) [Geo-blocked] | 3TV.us@KTVK | iptv-org US
 Entertainment | Ace TV (480p) | AceTV.us@SD | iptv-org US
-Entertainment | AFTV (1080p) | AFTV.us@SD | iptv-org US
+Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
 Entertainment | AVI (1080p) | AVI.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
@@ -143,6 +143,7 @@ Entertainment | NTD TV West (720p) | NTDTV.us@West | iptv-org US
 Entertainment | Pacific Island Network (1080p) | PacificIslandNetwork.us@HD | iptv-org US
 Entertainment | Pars TV | ParsTV.us@SD | iptv-org US
 Entertainment | Payam-e-Afghan TV (480p) [Not 24/7] | PayameAfghanTV.us@SD | iptv-org US
+Entertainment | PBC Tapesh TV (720p) | PBCTapeshTV.us@SD | iptv-org US
 Entertainment | PCT Channel 26 (720p) | PCTChannel26.us@SD | iptv-org US
 Entertainment | PCTV 28 (480p) | PCTV28.us@SD | iptv-org US
 Entertainment | PhillyCAM (720p) | PhillyCAM.us@SD | iptv-org US
@@ -192,9 +193,6 @@ Government | CityTV 20 Santa Monica (360p) [Not 24/7] | CityTV20SantaMonica.us@S
 Government | CityTV San Diego (360p) | CityTVSanDiego.us@SD | iptv-org US
 Government | CMAP Channel 17 (720p) | CMAPChannel17.us@SD | iptv-org US
 Government | Cruz TV (1080p) | CruzTV.us@SD | iptv-org US
-Government | CT-N Court Feed (360p) [Not 24/7] | CTNCourtFeed.us@SD | iptv-org US
-Government | CT-N Live Stream 2 (360p) [Not 24/7] | CTNLiveStream2.us@SD | iptv-org US
-Government | CT-N TV Conneticut (720p) [Not 24/7] | CTNTVConneticut.us@SD | iptv-org US
 Government | CVC Government (480p) | CVCGovernment.us@SD | iptv-org US
 Government | Cypress Channel 36 (360p) | CypressChannel36.us@SD | iptv-org US
 Government | DC Council Hearing Room 120 (1080p) | DCCouncilHearingRoom120.us@SD | iptv-org US
@@ -347,8 +345,8 @@ Movies | Charge! (1080p) | Charge.us@SD | iptv-org US
 Movies | Cine Sony (720p) | CineSony.us@SD | iptv-org US
 Movies | CineLatino (720p) | CineLatino.mx@SD | iptv-org US
 Movies | Cinevault 80s (540p) [Geo-blocked] | Cinevault80s.us@SD | iptv-org US
-Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
+Movies | FMH Movies (1080p) | FMHMovies.us@SD | iptv-org US
 Movies | Girlfriends Films | GirlfriendsFilms.us@SD | iptv-org US
 Movies | Maxcine (720p) | Maxcine.us@HD | iptv-org US
 Movies | Maxcine 2 (720p) | Maxcine2.us@HD | iptv-org US
@@ -358,7 +356,6 @@ Movies | Runtime (720p) | Runtime.us@SD | iptv-org US
 Movies | Sony Movies (United States) (720p) | SonyMovies.us@SD | iptv-org US
 Movies | Star Action (720p) | StarAction.us@SD | iptv-org US
 Movies | Starz West (720p) | Starz.us@West | iptv-org US
-Movies | SYFY (720p) | SYFY.us@East | iptv-org US
 Movies | TCM (United States) West (720p) [Geo-blocked] | TCM.us@West | iptv-org US
 Movies | TVS Classic Movies (288p) | TVSClassicMovies.us@SD | iptv-org US
 Movies | TVS Drive In Movie (360p) | TVSDriveInMovie.us@SD | iptv-org US
@@ -379,10 +376,9 @@ Music | Concert Channel (720p) | ConcertChannel.us@SD | iptv-org US
 Music | EBS Musika (720p) | EBSMusika.us@SD | iptv-org US
 Music | High Vision TV (1080p) [Not 24/7] | HighVisionTV.us@SD | iptv-org US
 Music | LIVExLIVE (1080p) | LIVExLIVE.us@SD | iptv-org US
-Music | MTV Live (1080p) | MTVLive.us@SD | iptv-org US
+Music | Metaleitor TV | MetaleitorTV.us@SD | iptv-org US
 Music | Radio y Television Marti (720p) | RadioyTelevisionMarti.us@SD | iptv-org US
 Music | Revolt (720p) | Revolt.us@SD | iptv-org US
-Music | STAR RADIO SHOW TV (1080p) | STARRADIOSHOWTV.us@HD | iptv-org US
 Music | The Country Network (1080p) | TheCountryNetwork.us@SD | iptv-org US
 Music | TVS Music Network (720p) | TVSMusicNetwork.us@SD | iptv-org US
 Music | Vevo Retro Rock (1080p) | VevoRetroRock.us@SD | iptv-org US
@@ -503,6 +499,7 @@ Sports | TVS Sports (720p) [Not 24/7] | TVSSports.us@SD | iptv-org US
 Sports | TVS Sports Bureau (720p) | TVSSportsBureau.us@SD | iptv-org US
 Sports | TVS Turbo (360p) | TVSTurbo.us@SD | iptv-org US
 Sports | TVS Women Sports (720p) | TVSWomenSports.us@SD | iptv-org US
+Sports | TyC Sports USA | TyCSportsUSA.ar@SD | iptv-org US
 Sports | VSiN (720p) | VSiN.us@SD | iptv-org US
 Sports | Wired2FishTV (720p) [Geo-blocked] | Wired2FishTV.us@SD | iptv-org US
 Weather | NorCast Weather (1080p) | NorCastWeather.us@HD | iptv-org US

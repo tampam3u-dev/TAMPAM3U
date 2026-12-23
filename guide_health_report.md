@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2126.
+Window: next 24 hours. Channels: 2218.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 504 |
-| No programs in next 24 hours | 504 |
-| No program currently airing (among channels with upcoming listings) | 34 |
-| Channels with uncovered time slots | 974 |
-| Completely covered next 24 hours | 648 |
+| No program listings at all | 568 |
+| No programs in next 24 hours | 568 |
+| No program currently airing (among channels with upcoming listings) | 35 |
+| Channels with uncovered time slots | 998 |
+| Completely covered next 24 hours | 652 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -31,11 +31,13 @@ Window: next 24 hours. Channels: 2126.
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | Window TV (720p) | `WindowTV.us@SD` | 1440 | no upcoming listings |
+| Willamette Falls Media Center (1080p) | `WillametteFallsMediaCenter.us@SD` | 1440 | no upcoming listings |
 | White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 | Whiplash II (480p) | `WhiplashII.us@SD` | 1440 | no upcoming listings |
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
 | Whiplash (720p) | `Whiplash.us@HD` | 1440 | no upcoming listings |
 | Westerns 4U (1080p) | `Westerns4U.us@SD` | 1440 | no upcoming listings |
+| WeatherSpy (United States) (720p) | `WeatherSpy.us@SD` | 1440 | no upcoming listings |
 | WeHoTV (360p) | `WeHoTV.us@SD` | 1440 | no upcoming listings |
 | WWON-TV Channel 48 | `WWONTVChannel48.us@SD` | 1440 | no upcoming listings |
 | WVCU-LP (1080p) | `WVCULP.us@SD` | 1440 | no upcoming listings |
@@ -53,7 +55,10 @@ Window: next 24 hours. Channels: 2126.
 | Video Mix TV (1080p) | `VideoMixTV.us@SD` | 1440 | no upcoming listings |
 | Vevo Retro Rock (1080p) | `VevoRetroRock.us@SD` | 1440 | no upcoming listings |
 | Venevision Internacional (720p) | `VenevisionInternacional.ve@SD` | 1440 | no upcoming listings |
+| Vegas Life TV (1080p) | `VegasLifeTV.us@HD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
+| VSCTV (1080p) | `VSCTV.us@SD` | 1440 | no upcoming listings |
+| VH010 Robot Music Television (1080p) | `VH010RobotMusicTelevision.us@HD` | 1440 | no upcoming listings |
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
@@ -69,13 +74,8 @@ Window: next 24 hours. Channels: 2126.
 | Tom And Jerry (720p) [Not 24/7] | `TomAndJerry.do@HD` | 1440 | no upcoming listings |
 | Tin TV (720p) | `TinTV.us@SD` | 1440 | no upcoming listings |
 | Timeless TV | `TimelessTV.us@SD` | 1440 | no upcoming listings |
+| Thornton 8 (1080p) | `Thornton8.us@SD` | 1440 | no upcoming listings |
 | The Young Turks (720p) | `TheYoungTurks.us@SD` | 1440 | no upcoming listings |
 | The Walk TV | `TheWalkTV.us@SD` | 1440 | no upcoming listings |
-| The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
-| The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
-| The Monterey Channel (720p) | `TheMontereyChannel.us@SD` | 1440 | no upcoming listings |
-| The Hill TV (1080p) | `TheHillTV.us@SD` | 1440 | no upcoming listings |
-| The Country Network (1080p) | `TheCountryNetwork.us@SD` | 1440 | no upcoming listings |
-| The City of Marina (720p) | `TheCityofMarina.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

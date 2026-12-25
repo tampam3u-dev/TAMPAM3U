@@ -1,14 +1,14 @@
 # Kodi TV Guide Time-Slot Health
 
-Window: next 24 hours. Channels: 2150.
+Window: next 24 hours. Channels: 2146.
 
 | Metric | Count |
 |---|---:|
-| No program listings at all | 512 |
-| No programs in next 24 hours | 512 |
-| No program currently airing (among channels with upcoming listings) | 33 |
+| No program listings at all | 505 |
+| No programs in next 24 hours | 505 |
+| No program currently airing (among channels with upcoming listings) | 32 |
 | Channels with uncovered time slots | 988 |
-| Completely covered next 24 hours | 650 |
+| Completely covered next 24 hours | 653 |
 | Invalid timestamps | 0 |
 | Missing program titles | 0 |
 | Program IDs not present in playlist | 0 |
@@ -60,7 +60,6 @@ Window: next 24 hours. Channels: 2150.
 | VBS TV (480p) [Not 24/7] | `VBSTV.us@SD` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Universal Cinema (1080p) | `UniversalCinema.us@SD` | 1440 | no upcoming listings |
-| UniMas Mountain (1080p) | `UniMas.us@Mountain` | 1440 | no upcoming listings |
 | USA TODAY (1080p) | `USATODAY.us@SD` | 1440 | no upcoming listings |
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
 | TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
@@ -77,5 +76,6 @@ Window: next 24 hours. Channels: 2150.
 | The Peninsula Channel (720p) | `ThePeninsulaChannel.us@SD` | 1440 | no upcoming listings |
 | The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 | The Monterey Channel (720p) | `TheMontereyChannel.us@SD` | 1440 | no upcoming listings |
+| The Hill TV (1080p) | `TheHillTV.us@SD` | 1440 | no upcoming listings |
 
 Only verified source programmes are published; missing titles are never invented.

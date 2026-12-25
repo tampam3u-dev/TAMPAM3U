@@ -20,6 +20,7 @@ Anime & Gaming | Comedy Central Animation | ComedyCentralAnimation.us@SD | iptv-
 Anime & Gaming | Dungeon TV (720p) | DungeonTV.us@SD | iptv-org US
 Anime & Gaming | Placid (1080p) [Not 24/7] | Placid.us@EastHD | iptv-org US
 Anime & Gaming | Sonic TV (720p) | SonicTV.us@SD | iptv-org US
+Classic TV | MeTV | MeTV.us@SD | iptv-org US
 Classic TV | Retro TV (720p) [Geo-blocked] | RetroTV.us@East | iptv-org US
 Classic TV | Retro vision TV (720p) [Not 24/7] | RetrovisionTV.do@HD | iptv-org US
 Classic TV | TVS Cipher Network (360p) | TVSCipherNetwork.us@SD | iptv-org US
@@ -66,7 +67,6 @@ Community TV | CMAP Channel 20 (720p) | CMAPChannel20.us@SD | iptv-org US
 Community TV | CVC Public (480p) | CVCPublic.us@SD | iptv-org US
 Community TV | CVTV Channel 192 (1080p) | CVTVChannel192.us@SD | iptv-org US
 Community TV | CVTV Channel 194 (1080p) | CVTVChannel194.us@SD | iptv-org US
-Community TV | Las Vegas Tonight with Dale Davidson (1080p) | LasVegasTonightwithDaleDavidson.us@HD | iptv-org US
 Community TV | Leominster TV Educational (720p) | LeominsterTVEducational.us@SD | iptv-org US
 Community TV | Leominster TV Public (720p) [Not 24/7] | LeominsterTVPublic.us@SD | iptv-org US
 Community TV | MCN6 Arts Channel (1080p) [Not 24/7] | MCN6ArtsChannel.us@SD | iptv-org US
@@ -102,7 +102,6 @@ Documentary | CVC Education (480p) | CVCEducation.us@SD | iptv-org US
 Documentary | DerryTV 23 (720p) | DerryTV23.us@SD | iptv-org US
 Documentary | Discovery Science (United States) (1080p) | DiscoveryScience.us@SD | iptv-org US
 Documentary | Discovery Turbo (United States) (720p) | DiscoveryTurbo.us@SD | iptv-org US
-Documentary | DKN (1080p) | DKN.us@SD | iptv-org US
 Documentary | Horizons Wild (1080p) | HorizonsWild.us@SD | iptv-org US
 Documentary | INWILD (1080p) | INWILD.nl@SD | iptv-org US
 Documentary | Love The Planet (1080p) | LoveThePlanet.es@EN | iptv-org US
@@ -125,6 +124,7 @@ Entertainment | 30A Television Channel (720p) | 30ATelevisionChannel.us@SD | ipt
 Entertainment | 3TV (1080p) [Geo-blocked] | 3TV.us@KTVK | iptv-org US
 Entertainment | Ace TV (480p) | AceTV.us@SD | iptv-org US
 Entertainment | AFTV (1080p) | AFTV.us@SD | iptv-org US
+Entertainment | AMGA TV (720p) [Not 24/7] | AMGATV.us@SD | iptv-org US
 Entertainment | AMP 1 (720p) | AMP1.us@SD | iptv-org US
 Entertainment | AVI (1080p) | AVI.us@SD | iptv-org US
 Entertainment | Binge (720p) | Binge.us@SD | iptv-org US
@@ -138,6 +138,7 @@ Entertainment | ION Plus (1080p) | IONPlus.us@East | iptv-org US
 Entertainment | MTC | MTC.us@SD | iptv-org US
 Entertainment | NAT TV (1080p) | NATTV.us@SD | iptv-org US
 Entertainment | NBCLX (1080p) | NBCLX.us@SD | iptv-org US
+Entertainment | NCTV79 (1080p) | NCTV79.us@SD | iptv-org US
 Entertainment | NTD TV (1080p) | NTDTV.us@East | iptv-org US
 Entertainment | NTD TV West (720p) | NTDTV.us@West | iptv-org US
 Entertainment | Pacific Island Network (1080p) | PacificIslandNetwork.us@HD | iptv-org US
@@ -156,7 +157,6 @@ Entertainment | RVTV Grants Pass (720p) | RVTVGrantsPass.us@SD | iptv-org US
 Entertainment | RVTV Prime (720p) | RVTVPrime.us@SD | iptv-org US
 Entertainment | RVTV Voices (720p) | RVTVVoices.us@SD | iptv-org US
 Entertainment | Scottsdale Channel 11 | ScottsdaleChannel11.us@SD | iptv-org US
-Entertainment | Semillitas TV (1080p) | SemillitasTV.us@SD | iptv-org US
 Entertainment | SFGovTV2 (720p) | SFGovTV2.us@SD | iptv-org US
 Entertainment | SGTN-49 (720p) | SGTN49.us@SD | iptv-org US
 Entertainment | Shout! Factory TV (1080p) | ShoutFactoryTV.us@SD | iptv-org US
@@ -199,11 +199,8 @@ Government | CT-N Live Stream 2 (360p) [Not 24/7] | CTNLiveStream2.us@SD | iptv-
 Government | CT-N TV Conneticut (720p) [Not 24/7] | CTNTVConneticut.us@SD | iptv-org US
 Government | CVC Government (480p) | CVCGovernment.us@SD | iptv-org US
 Government | Cypress Channel 36 (360p) | CypressChannel36.us@SD | iptv-org US
-Government | DC Council Hearing Room 120 (1080p) | DCCouncilHearingRoom120.us@SD | iptv-org US
-Government | DCC (1080p) | DCC.us@SD | iptv-org US
 Government | Denver 8 TV (720p) | Denver8TV.us@SD | iptv-org US
 Government | DerryTV 17 (720p) | DerryTV17.us@SD | iptv-org US
-Government | District of Columbia Network (1080p) | DistrictofColumbiaNetwork.us@SD | iptv-org US
 Government | Fernandina Beach Channel (720p) [Not 24/7] | FernandinaBeachChannel.us@SD | iptv-org US
 Government | Glendale 11 AZ (360p) | Glendale11AZ.us@SD | iptv-org US
 Government | Government TV 16 (720p) | GovernmentTV16.us@SD | iptv-org US
@@ -247,6 +244,7 @@ Kids & Family | BabyFirst (720p) | BabyFirst.us@US | iptv-org US
 Kids & Family | Botflix Kids (1080p) | BotflixKids.us@HD | iptv-org US
 Kids & Family | Brat TV (1080p) | BratTV.us@SD | iptv-org US
 Kids & Family | Cartoon Network (United States) West (1080p) [Geo-blocked] | CartoonNetwork.us@West | iptv-org US
+Kids & Family | Freeform West (480p) | Freeform.us@West | iptv-org US
 Kids & Family | Hasbro Legends (1080p) [Geo-blocked] | HasbroLegends.us@SD | iptv-org US
 Kids & Family | Lego Channel (1080p) | LegoChannel.us@SD | iptv-org US
 Kids & Family | Maxcine Family (720p) | MaxcineFamily.us@HD | iptv-org US
@@ -314,9 +312,8 @@ Local | ABC WSOC-TV (1080p) | ABC.us@WSOCTV | iptv-org US
 Local | ACE Country Radio KPVM-LD (480p) | ACECountryRadio.us@KPVMLD | iptv-org US
 Local | AWE Plus KPVM-LD (484p) | AWEPlus.us@KPVMLD | iptv-org US
 Local | Daystar TV WSLF-LD (720p) | DaystarTV.us@WSLFLD | iptv-org US
-Local | KIIO-LD 10.4 (480p) | KIIOLD104.us@SD | iptv-org US
 Local | KSCE 38.3 (360p) | KSCE383.us@HD | iptv-org US
-Local | Local Now (720p) [Geo-blocked] | LocalNow.us@SD | iptv-org US
+Local | Local Now | LocalNow.us@SD | iptv-org US
 Local | MNT WFLD (1080p) | MNT.us@WFLD | iptv-org US
 Local | Movies! KPVM-LD (480p) | Movies.us@KPVMLD | iptv-org US
 Local | MovieSphere Gold WFXT (1080p) | MovieSphereGold.us@WFXT | iptv-org US
@@ -346,7 +343,6 @@ Movies | ARTFLIX Movie Classics (720p) | ARTFLIXMovieClassics.us@SD | iptv-org U
 Movies | AVI Rewind (1080p) | AVIRewind.us@SD | iptv-org US
 Movies | Charge! (1080p) | Charge.us@SD | iptv-org US
 Movies | Cine Sony (720p) | CineSony.us@SD | iptv-org US
-Movies | CineLatino (720p) | CineLatino.mx@SD | iptv-org US
 Movies | Cinevault 80s (540p) [Geo-blocked] | Cinevault80s.us@SD | iptv-org US
 Movies | De Pelicula US (720p) | DePeliculaUS.us@SD | iptv-org US
 Movies | EBS Cinema (720p) | EBSCinema.us@SD | iptv-org US
@@ -437,7 +433,6 @@ Reality | Nosey (1080p) | Nosey.us@US | iptv-org US
 Reality | Pluto TV Wipeout | PlutoTVWipeout.us@SD | iptv-org US
 Reality | truTV West (720p) [Geo-blocked] | truTV.us@West | iptv-org US
 Relaxation | Better Life Nature Channel (480p) | BetterLifeNatureChannel.us@SD | iptv-org US
-Relaxation | Pleasant Programming (1080p) | PleasantProgramming.us@HD | iptv-org US
 Relaxation | Pluto TV Sanctuary | PlutoTVSanctuary.us@SD | iptv-org US
 Relaxation | Screen Dreams (720p) | ScreenDreams.us@SD | iptv-org US
 Sci-Fi & Fantasy | Comet (1080p) | Comet.us@SD | iptv-org US
@@ -455,20 +450,16 @@ Shopping | QVC3 (1080p) | QVC3.us@SD | iptv-org US
 Shopping | RVTV (1080p) | RVTV.us@HD | iptv-org US
 Shopping | Timeless TV | TimelessTV.us@SD | iptv-org US
 Shopping | TVS Consumer Direct (720p) | TVSConsumerDirect.us@SD | iptv-org US
-Spanish | 3ABN Latino (1080p) | 3ABNLatino.us@SD | iptv-org US
-Spanish | BabyFirst Spanish (1080p) | BabyFirst.us@Spanish | iptv-org US
 Spanish | Canal de la Fe (720p) | CanaldelaFe.us@SD | iptv-org US
 Spanish | CBN Espanol (1080p) | CBNEspanol.us@SD | iptv-org US
 Spanish | CNN en Espanol (1080p) | CNNenEspanol.us@SD | iptv-org US
 Spanish | Daystar TV Espanol (720p) | DaystarTVEspanol.us@SD | iptv-org US
 Spanish | ESPN Deportes (1080p) | ESPNDeportes.us@SD | iptv-org US
 Spanish | EWTN (United States) Spanish (720p) [Geo-blocked] | EWTN.us@Spanish | iptv-org US
-Spanish | FilAmTV Network (1080p) | FilAmTVNetwork.us@HD | iptv-org US
 Spanish | Galavision East HD (1080p) [Geo-blocked] | Galavision.us@EastHD | iptv-org US
 Spanish | Galavision West (720p) | Galavision.us@West | iptv-org US
 Spanish | Galavision West HD (1080p) [Geo-blocked] | Galavision.us@WestHD | iptv-org US
 Spanish | KNino (1080p) | KNino.us@SD | iptv-org US
-Spanish | Latino Channel TV (1080p) | LatinoChannelTV.us@HD | iptv-org US
 Spanish | Love Nature en Espanol (1080p) | LoveNatureenEspanol.us@SD | iptv-org US
 Spanish | Naruto en espanol | Narutoenespanol.us@SD | iptv-org US
 Spanish | News of the World Spanish (1080p) | NewsoftheWorld.us@Spanish | iptv-org US
@@ -478,22 +469,23 @@ Spanish | Pluto TV Minuto Para Ganar | PlutoTVMinutoParaGanar.us@SD | iptv-org U
 Spanish | Pluto TV Misterios Medicos | PlutoTVMisteriosMedicos.us@SD | iptv-org US
 Spanish | RCTV (United States) (720p) | RCTV.us@SD | iptv-org US
 Spanish | RCTV3 (480p) | RCTV3.us@SD | iptv-org US
-Spanish | RT en Espanol (1080p) | RTenEspanol.ru@SD | iptv-org US
 Spanish | Tele Boston (480p) | TeleBoston.us@SD | iptv-org US
 Spanish | Telemundo Corpus Christi (720p) | TelemundoCorpusChristi.us@SD | iptv-org US
 Spanish | TUDN (United States) (1080p) [Geo-blocked] | TUDN.us@SD | iptv-org US
 Spanish | Turismo HD (720p) [Not 24/7] | TurismoHD.do@HD | iptv-org US
 Spanish | TV Hispanic [Not 24/7] | TVHispanic.us@SD | iptv-org US
 Spanish | TVE Internacional America HD (1080p) [Geo-blocked] | TVEInternacionalAmerica.es@HD | iptv-org US
-Spanish | UniMas Mountain (1080p) | UniMas.us@Mountain | iptv-org US
 Spanish | Univision West (1080p) [Geo-blocked] | Univision.us@West | iptv-org US
 Spanish | Venevision Internacional (720p) | VenevisionInternacional.ve@SD | iptv-org US
 Spanish | Vision Latina Network (1080p) | VisionLatinaNetwork.us@SD | iptv-org US
 Spanish | Yu-Gi-Oh! en espanol (1080p) | YuGiOhenespanol.us@SD | iptv-org US
 Sports | 30A Golf Kingdom (720p) | 30AGolfKingdom.us@SD | iptv-org US
+Sports | CBS Sports Network USA HD (1080p) | CBSSportsNetworkUSA.us@HD | iptv-org US
 Sports | Extrema TV (United States) (720p) | ExtremaTV.us@SD | iptv-org US
 Sports | FITE 24/7 (1080p) | FITE247.us@SD | iptv-org US
 Sports | Lacrosse TV (720p) | LacrosseTV.us@SD | iptv-org US
+Sports | NBC Sports Boston (1080p) | NBCSportsBoston.us@SD | iptv-org US
+Sports | NFL RedZone (1080p) [Not 24/7] | NFLRedZone.us@SD | iptv-org US
 Sports | NHRA TV (1080p) | NHRATV.us@SD | iptv-org US
 Sports | Rally TV (1080p) | RallyTV.us@SD | iptv-org US
 Sports | Red Bull TV US (1080p) | RedBullTV.at@US | iptv-org US
@@ -506,6 +498,7 @@ Sports | TVS Classic Sports (360p) | TVSClassicSports.us@SD | iptv-org US
 Sports | TVS Sports (720p) [Not 24/7] | TVSSports.us@SD | iptv-org US
 Sports | TVS Sports Bureau (720p) | TVSSportsBureau.us@SD | iptv-org US
 Sports | TVS Turbo (360p) | TVSTurbo.us@SD | iptv-org US
+Sports | TVS Women Sports (720p) | TVSWomenSports.us@SD | iptv-org US
 Sports | TyC Sports USA | TyCSportsUSA.ar@SD | iptv-org US
 Sports | VSiN (720p) | VSiN.us@SD | iptv-org US
 Sports | Wired2FishTV (720p) [Geo-blocked] | Wired2FishTV.us@SD | iptv-org US

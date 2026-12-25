@@ -1,6 +1,6 @@
 # Kodi TV Guide Gaps by Category
 
-Window: next 24 hours. Total channels: 2150.
+Window: next 24 hours. Total channels: 2146.
 
 A missing channel has no upcoming programmes or at least one uncovered time slot. Only real programme schedules are used; no times are invented.
 
@@ -8,34 +8,34 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 
 | Category | Channels | No upcoming listings | Partial time gaps | Fully covered |
 |---|---:|---:|---:|---:|
-| Movies | 211 | 31 | 128 | 52 |
-| Spanish | 192 | 35 | 105 | 52 |
-| Sports | 173 | 19 | 88 | 66 |
+| Movies | 205 | 30 | 123 | 52 |
+| Spanish | 187 | 29 | 109 | 49 |
+| Sports | 183 | 23 | 90 | 70 |
 | Lifestyle | 143 | 41 | 61 | 41 |
-| Kids & Family | 130 | 26 | 68 | 36 |
+| Kids & Family | 131 | 27 | 68 | 36 |
 | Reality | 100 | 4 | 84 | 12 |
-| Documentary | 114 | 25 | 56 | 33 |
+| Documentary | 113 | 24 | 55 | 34 |
 | Music | 97 | 21 | 57 | 19 |
 | News | 118 | 42 | 36 | 40 |
 | Crime & Mystery | 104 | 6 | 67 | 31 |
-| Entertainment | 111 | 59 | 13 | 39 |
+| Entertainment | 113 | 60 | 12 | 41 |
 | Comedy | 92 | 8 | 55 | 29 |
-| Government | 62 | 62 | 0 | 0 |
-| Community TV | 49 | 49 | 0 | 0 |
-| Anime & Gaming | 59 | 21 | 27 | 11 |
-| Local | 194 | 29 | 15 | 150 |
-| Sci-Fi & Fantasy | 34 | 1 | 26 | 7 |
-| Classic TV | 29 | 11 | 13 | 5 |
-| Drama | 28 | 1 | 23 | 4 |
-| Game Shows | 35 | 1 | 23 | 11 |
-| Relaxation | 22 | 4 | 17 | 1 |
+| Government | 59 | 59 | 0 | 0 |
+| Community TV | 48 | 48 | 0 | 0 |
+| Anime & Gaming | 59 | 21 | 26 | 12 |
+| Local | 192 | 28 | 15 | 149 |
+| Game Shows | 35 | 1 | 26 | 8 |
+| Sci-Fi & Fantasy | 34 | 1 | 25 | 8 |
+| Classic TV | 30 | 12 | 13 | 5 |
+| Drama | 29 | 1 | 23 | 5 |
+| Relaxation | 21 | 3 | 17 | 1 |
 | Holiday | 21 | 0 | 19 | 2 |
 | Shopping | 22 | 14 | 3 | 5 |
 | Weather | 10 | 2 | 4 | 4 |
 
 ## All incomplete channels
 
-### Movies (159 incomplete)
+### Movies (153 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -47,7 +47,6 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Aneflix Live (720p) | `AneflixLive.us@HD` | 1440 | no upcoming listings |
 | Charge! (1080p) | `Charge.us@SD` | 1440 | no upcoming listings |
 | Cine Sony (720p) | `CineSony.us@SD` | 1440 | no upcoming listings |
-| CineLatino (720p) | `CineLatino.mx@SD` | 1440 | no upcoming listings |
 | Cinevault 80s (540p) [Geo-blocked] | `Cinevault80s.us@SD` | 1440 | no upcoming listings |
 | De Pelicula US (720p) | `DePeliculaUS.us@SD` | 1440 | no upcoming listings |
 | EBS Cinema (720p) | `EBSCinema.us@SD` | 1440 | no upcoming listings |
@@ -72,151 +71,142 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Whiplash Cinema (480p) | `WhiplashCinema.us@SD` | 1440 | no upcoming listings |
 | FrightFlix (720p) | `FrightFlix.us@SD` | 1380 | 2 gaps |
 | Watch it Scream! (720p) | `WatchitScream.us@SD` | 1380 | 2 gaps |
-| Genie K-Drama | `US2000012KX` | 1139 | 1 gaps |
-| Stories by AMC | `USBD2500018X6` | 1139 | 1 gaps |
-| Felicity | `US4100029G5` | 1138 | 1 gaps |
-| Haunt TV | `USBC4400006BR` | 1138 | 1 gaps |
-| Horror by ALTER | `USBC100001175` | 1137 | 1 gaps |
-| Tales from the Crypt | `US39000221B` | 1137 | 1 gaps |
-| OUTflix Movies | `US8000024G` | 1136 | 1 gaps |
-| Dhar Mann TV | `US2100005WS` | 1135 | 1 gaps |
-| Fear Zone | `USBC1300012VK` | 1135 | 1 gaps |
-| Wanted: Dead or Alive | `US190000918` | 1134 | 1 gaps |
-| Chicago Med | `US3000017V6` | 1133 | 1 gaps |
-| CJ ENM K-Stories | `US17000164B` | 1132 | 1 gaps |
-| Movie Hub Action West | `US38000108V` | 1131 | 1 gaps |
-| Dove Channel | `USBD700016JY` | 1130 | 1 gaps |
-| Grit Xtra | `USBC24000213P` | 1130 | 1 gaps |
-| The Brady Bunch | `US3900008GK` | 1130 | 1 gaps |
-| OuterSphere | `USBD1200007FE` | 1128 | 1 gaps |
-| Samsung Television Network | `US300068X7` | 1128 | 1 gaps |
-| Brat TV | `USBC240001823` | 1127 | 1 gaps |
-| Alfred Hitchcock Presents | `US1800014CG` | 1125 | 1 gaps |
-| Midnight Pulp | `USBD700015LK` | 1125 | 1 gaps |
-| FilmRise Western | `USBB32000196O` | 1124 | 1 gaps |
-| Nashville | `US19000072T` | 1124 | 1 gaps |
-| Van Helsing | `US200111SU` | 1124 | 1 gaps |
-| Death Valley Days | `US2900007HA` | 1123 | 1 gaps |
-| Las Vegas | `US180001143` | 1122 | 1 gaps |
-| Maverick Black Cinema | `USAJ3000007MT` | 1122 | 1 gaps |
-| Movie Hub | `USBA3000041ZP` | 1122 | 1 gaps |
-| Designated Survivor | `US1800019OC` | 1121 | 1 gaps |
-| Porchlight | `USBA300035FV` | 1119 | 1 gaps |
-| Wildfire | `US1900013Z7` | 1119 | 1 gaps |
-| Lassie | `US1800010NE` | 1115 | 1 gaps |
-| Baywatch | `USBA2000001BR` | 1114 | 1 gaps |
-| Dawson's Creek | `US4100005NW` | 1113 | 1 gaps |
-| Series K Legacy | `US440000708` | 1106 | 1 gaps |
-| Ebony TV by Lionsgate | `USBD2500012DH` | 1105 | 1 gaps |
-| BBC Drama Classics | `US3700005GP` | 1104 | 1 gaps |
-| CW Gold | `US25000063S` | 1102 | 1 gaps |
-| Z Nation | `US800014B2` | 1102 | 1 gaps |
-| MovieSphere | `USBD17000117B` | 1101 | 1 gaps |
-| ElectricNOW | `USBC6000225M` | 1100 | 1 gaps |
-| ION Plus | `USBD300003LK` | 1100 | 1 gaps |
-| get TV | `USBD1200002PM` | 1100 | 1 gaps |
-| Genie K-Movie | `US200001137` | 1097 | 1 gaps |
-| HerSphere by Lionsgate | `US3000006DF` | 1096 | 1 gaps |
-| Wild West TV | `US4500003B0` | 1096 | 1 gaps |
-| Series K Heart | `US4300002FK` | 1094 | 1 gaps |
-| CW FOREVER | `US25000075Y` | 1093 | 1 gaps |
-| Alien Nation by DUST | `USBC100000630` | 1092 | 1 gaps |
-| Mysteries Xplored | `USBB5200028MM` | 1092 | 1 gaps |
-| CINEVAULT: Westerns | `USAK3508709A` | 1090 | 1 gaps |
-| Drop Dead Diva | `US36000086E` | 1090 | 1 gaps |
-| Ghost Stories | `US4200004KK` | 1090 | 1 gaps |
-| The Curse of Oak Island | `US300002BE` | 1090 | 1 gaps |
-| The UnXplained with William Shatner | `US700011JL` | 1090 | 1 gaps |
-| ALL ACTION | `USBB2300001QP` | 1088 | 1 gaps |
-| Unidentified | `USBB10000047W` | 1088 | 1 gaps |
-| 21 Jump Street | `USBB320000397` | 1086 | 1 gaps |
-| K-Drama+ | `US1700017NM` | 1085 | 1 gaps |
-| MyTime Movie Network | `USBC3900018K6` | 1079 | 1 gaps |
-| CINEVAULT | `USAJ30000148W` | 1075 | 1 gaps |
-| Series K Edge | `US4400006IX` | 1069 | 1 gaps |
-| The Asylum | `USAJ17000014C` | 1066 | 1 gaps |
-| Lifetime Movies Love & Drama | `US1600002OK` | 1065 | 1 gaps |
-| Movie Hub West | `USBD3500036HP` | 1065 | 1 gaps |
-| Gravitas Movies | `USBD700011RE` | 1064 | 1 gaps |
-| Grjngo | `US44000027B` | 1064 | 1 gaps |
-| Miramax Movie Channel | `US18000163F` | 1056 | 1 gaps |
-| MHz Mysteries | `USAJ22000130U` | 1050 | 1 gaps |
-| Movie Hub Action | `USBD3500032H0` | 1050 | 1 gaps |
-| Movie Hub Romance | `USBD3500033U0` | 1044 | 1 gaps |
-| Western Bound | `USBC3200020QF` | 1040 | 1 gaps |
-| Universal Movies | `USBB3200030CG` | 1028 | 1 gaps |
-| Shout! TV | `USBD1200021JM` | 1017 | 1 gaps |
-| Shades of Black | `USBC1000004G8` | 1013 | 1 gaps |
-| NEW KMOVIES | `USAJ30000122O` | 986 | 1 gaps |
-| CINEVAULT: Classics | `USBB3200015M8` | 977 | 1 gaps |
+| Genie K-Movie | `US200001137` | 1147 | 1 gaps |
+| Ebony TV by Lionsgate | `USBD2500012DH` | 1146 | 1 gaps |
+| Fear Zone | `USBC1300012VK` | 1146 | 1 gaps |
+| Drop Dead Diva | `US36000086E` | 1145 | 1 gaps |
+| CW Gold | `US25000063S` | 1144 | 1 gaps |
+| Felicity | `US4100029G5` | 1144 | 1 gaps |
+| Series K Edge | `US4400006IX` | 1142 | 1 gaps |
+| The Asylum | `USAJ17000014C` | 1141 | 1 gaps |
+| Western Bound | `USBC3200020QF` | 1139 | 1 gaps |
+| Alfred Hitchcock Presents | `US1800014CG` | 1138 | 1 gaps |
+| Maverick Black Cinema | `USAJ3000007MT` | 1138 | 1 gaps |
+| Dhar Mann TV | `US2100005WS` | 1137 | 1 gaps |
+| Dove Channel | `USBD700016JY` | 1137 | 1 gaps |
+| Grit Xtra | `USBC24000213P` | 1137 | 1 gaps |
+| The Brady Bunch | `US3900008GK` | 1137 | 1 gaps |
+| Alien Nation by DUST | `USBC100000630` | 1136 | 1 gaps |
+| Brat TV | `USBC240001823` | 1134 | 1 gaps |
+| FilmRise Western | `USBB32000196O` | 1134 | 1 gaps |
+| Z Nation | `US800014B2` | 1134 | 1 gaps |
+| Death Valley Days | `US2900007HA` | 1131 | 1 gaps |
+| K-Drama+ | `US1700017NM` | 1129 | 1 gaps |
+| Movie Hub Romance | `USBD3500033U0` | 1129 | 1 gaps |
+| MovieSphere | `USBD17000117B` | 1129 | 1 gaps |
+| HerSphere by Lionsgate | `US3000006DF` | 1126 | 1 gaps |
+| Lassie | `US1800010NE` | 1126 | 1 gaps |
+| Tales from the Crypt | `US39000221B` | 1124 | 1 gaps |
+| Series K Heart | `US4300002FK` | 1123 | 1 gaps |
+| Wanted: Dead or Alive | `US190000918` | 1120 | 1 gaps |
+| Nashville | `US19000072T` | 1119 | 1 gaps |
+| 21 Jump Street | `USBB320000397` | 1118 | 1 gaps |
+| Designated Survivor | `US1800019OC` | 1118 | 1 gaps |
+| Series K Legacy | `US440000708` | 1118 | 1 gaps |
+| CW FOREVER | `US25000075Y` | 1117 | 1 gaps |
+| Dawson's Creek | `US4100005NW` | 1115 | 1 gaps |
+| Porchlight | `USBA300035FV` | 1113 | 1 gaps |
+| Las Vegas | `US180001143` | 1112 | 1 gaps |
+| Haunt TV | `USBC4400006BR` | 1109 | 1 gaps |
+| MHz Mysteries | `USAJ22000130U` | 1109 | 1 gaps |
+| ALL ACTION | `USBB2300001QP` | 1108 | 1 gaps |
+| CINEVAULT | `USAJ30000148W` | 1107 | 1 gaps |
+| ElectricNOW | `USBC6000225M` | 1107 | 1 gaps |
+| Wildfire | `US1900013Z7` | 1107 | 1 gaps |
+| get TV | `USBD1200002PM` | 1107 | 1 gaps |
+| Baywatch | `USBA2000001BR` | 1103 | 1 gaps |
+| Chicago Med | `US3000017V6` | 1102 | 1 gaps |
+| Unidentified | `USBB10000047W` | 1101 | 1 gaps |
+| Ghost Stories | `US4200004KK` | 1100 | 1 gaps |
+| Horror by ALTER | `USBC100001175` | 1100 | 1 gaps |
+| Mysteries Xplored | `USBB5200028MM` | 1100 | 1 gaps |
+| The Curse of Oak Island | `US300002BE` | 1099 | 1 gaps |
+| The UnXplained with William Shatner | `US700011JL` | 1098 | 1 gaps |
+| Van Helsing | `US200111SU` | 1098 | 1 gaps |
+| Shades of Black | `USBC1000004G8` | 1097 | 1 gaps |
+| Stories by AMC | `USBD2500018X6` | 1093 | 1 gaps |
+| MyTime Movie Network | `USBC3900018K6` | 1092 | 1 gaps |
+| Genie K-Drama | `US2000012KX` | 1090 | 1 gaps |
+| BBC Drama Classics | `US3700005GP` | 1089 | 1 gaps |
+| CINEVAULT: Westerns | `USAK3508709A` | 1087 | 1 gaps |
+| Universal Movies | `USBB3200030CG` | 1087 | 1 gaps |
+| Miramax Movie Channel | `US18000163F` | 1086 | 1 gaps |
+| Movie Hub | `USBA3000041ZP` | 1081 | 1 gaps |
+| Gravitas Movies | `USBD700011RE` | 1078 | 1 gaps |
+| Movie Hub Action | `USBD3500032H0` | 1075 | 1 gaps |
+| Grjngo | `US44000027B` | 1073 | 1 gaps |
+| Lifetime Movies Love & Drama | `US1600002OK` | 1072 | 1 gaps |
+| OUTflix Movies | `US8000024G` | 1066 | 1 gaps |
+| CINEVAULT: Classics | `USBB3200015M8` | 1063 | 1 gaps |
+| Samsung Television Network | `US300068X7` | 1061 | 1 gaps |
+| Midnight Pulp | `USBD700015LK` | 1052 | 1 gaps |
+| CJ ENM K-Stories | `US17000164B` | 1047 | 1 gaps |
+| ION Plus | `USBD300003LK` | 1047 | 1 gaps |
+| Wild West TV | `US4500003B0` | 1046 | 1 gaps |
+| Movie Hub West | `USBD3500036HP` | 1033 | 1 gaps |
+| Movie Hub Action West | `US38000108V` | 1023 | 1 gaps |
+| OuterSphere | `USBD1200007FE` | 1023 | 1 gaps |
+| NEW KMOVIES | `USAJ30000122O` | 1008 | 1 gaps |
+| Shout! TV | `USBD1200021JM` | 953 | 1 gaps |
 | Made In Hollywood (720p) | `MadeInHollywood.us@SD` | 930 | 2 gaps |
 | Action Hollywood Movies | `6a1610bebdf296985fd95603-66be944f8711311880995280` | 720 | 3 gaps |
-| Universal Action | `654933e253fc970008390114` | 557 | 1 gaps |
-| Pluto TV Action Drama | `6a065830853a01a827f6dd65` | 545 | 1 gaps |
-| The Lone Ranger | `65a6dafb7bdc8d0008473c85` | 538 | 1 gaps |
-| Gunsmoke | `60f75771dfc72a00071fd0e0` | 530 | 1 gaps |
-| The Rifleman | `5e825550e758c700077b0aef` | 530 | 1 gaps |
-| The Wild Wild West | `664e640a0120f40008be4582` | 530 | 1 gaps |
-| Western TV | `5e8df4bc16e34700077e77d3` | 530 | 1 gaps |
-| Paramount+ Picks | `5ff8c708653d080007361b14` | 524 | 1 gaps |
-| Pluto TV Recent Releases | `6aa043fe0c9f5239c2c508c2` | 515 | 1 gaps |
-| Little House on the Prairie | `654933ac986ad20008a1f406` | 511 | 1 gaps |
-| Bonanza | `68e9913c4a666b9054849832` | 500 | 1 gaps |
-| Classic Movies Channel | `561c5b0dada51f8004c4d855` | 500 | 1 gaps |
-| Dr. Quinn Medicine Woman | `6a2b0f2509705ebdf781231d` | 500 | 1 gaps |
-| Pluto TV Comedy | `5a4d3a00ad95e4718ae8d8db` | 500 | 1 gaps |
-| Rawhide | `634f307c7a068e00072c9982` | 500 | 1 gaps |
-| Cine de Horror | `6a1610bebdf296985fd95603-64e6e2f04a5e9b4cedc6d52b` | 496 | 2 gaps |
-| 50 Cent Action | `68487fb3f212bedacf5a53e3` | 488 | 1 gaps |
-| 70s Cinema | `5f4d878d3d19b30007d2e782` | 485 | 1 gaps |
-| Flicks of Fury | `58e55b14ad8e9c364d55f717` | 485 | 1 gaps |
-| Pluto TV Horror | `569546031a619b8f07ce6e25` | 485 | 1 gaps |
-| Classic Movie Westerns | `61f33318210549000806a530` | 484 | 1 gaps |
-| Pluto TV Drama | `5b4e92e4694c027be6ecece1` | 470 | 1 gaps |
-| Pluto TV Fantastic | `5b64a245a202b3337f09e51d` | 470 | 1 gaps |
-| Pluto TV Staff Picks | `5f4d863b98b41000076cd061` | 470 | 1 gaps |
-| Pluto TV Westerns | `5b4e94282d4ec87bdcbb87cd` | 470 | 1 gaps |
-| MovieSphere by Lionsgate | `645e7828e1979c00087b75b4` | 461 | 1 gaps |
-| 90s Throwback | `5f4d86f519358a00072b978e` | 455 | 1 gaps |
-| Pluto TV Romance | `5a66795ef91fef2c7031c599` | 455 | 1 gaps |
-| Star Trek: The Motion Pictures | `6675c88da1d7ad00084762cb` | 455 | 1 gaps |
-| Pluto TV Cult Films | `5c665db3e6c01b72c4977bc2` | 440 | 1 gaps |
-| Pluto TV Trending Now | `673247127d5da5000817b4d6` | 440 | 1 gaps |
-| Paramount Movie Channel | `5cb0cae7a461406ffe3f5213` | 425 | 1 gaps |
-| Pluto TV Terror | `5c6dc88fcd232425a6e0f06e` | 410 | 1 gaps |
-| 80s Rewind | `5ca525b650be2571e3943c63` | 395 | 1 gaps |
-| Pluto TV Action | `561d7d484dc7c8770484914a` | 395 | 1 gaps |
-| Pluto TV Reaction | `617b37b361e0fd0008cfd8c5` | 395 | 1 gaps |
-| Pluto TV Thrillers | `5b4e69e08291147bd04a9fd7` | 395 | 1 gaps |
-| DREAD TV | `6a1610bebdf296985fd95603-64a04b8a261d597ce8b4c9ec` | 390 | 3 gaps |
-| Pluto TV Franchise Favorites | `68fbf8101d26140175db8b58` | 365 | 1 gaps |
-| Pluto TV Spotlight | `5ba3fb9c4b078e0f37ad34e8` | 350 | 1 gaps |
-| 00s Replay | `62ba60f059624e000781c436` | 335 | 1 gaps |
-| FilmRise Drama | `6a1610bebdf296985fd95603-68db6bc5475aa6420c85f232` | 300 | 2 gaps |
-| Pluto TV Icons | `64b585f84ea480000838e446` | 290 | 1 gaps |
-| AMC Thrillers | `6a1610bebdf296985fd95603-5fc705e2a2236e002d69f36d` | 151 | 1 gaps |
-| 24 Hour Free Movies | `6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d` | 149 | 1 gaps |
-| 24 Hour Free Movies (720p) | `24HourFreeMovies.us@SD` | 149 | 1 gaps |
-| FilmRise Classic TV | `6a1610bebdf296985fd95603-66ea07049502c5778b828d3f` | 3 | 1 gaps |
+| Paramount+ Picks | `5ff8c708653d080007361b14` | 564 | 1 gaps |
+| Pluto TV Action Drama | `6a065830853a01a827f6dd65` | 552 | 1 gaps |
+| The Lone Ranger | `65a6dafb7bdc8d0008473c85` | 546 | 1 gaps |
+| Universal Action | `654933e253fc970008390114` | 544 | 1 gaps |
+| Gunsmoke | `60f75771dfc72a00071fd0e0` | 537 | 1 gaps |
+| Little House on the Prairie | `654933ac986ad20008a1f406` | 537 | 1 gaps |
+| The Rifleman | `5e825550e758c700077b0aef` | 537 | 1 gaps |
+| The Wild Wild West | `664e640a0120f40008be4582` | 537 | 1 gaps |
+| Western TV | `5e8df4bc16e34700077e77d3` | 537 | 1 gaps |
+| MovieSphere by Lionsgate | `645e7828e1979c00087b75b4` | 520 | 1 gaps |
+| 50 Cent Action | `68487fb3f212bedacf5a53e3` | 517 | 1 gaps |
+| Cine de Horror | `6a1610bebdf296985fd95603-64e6e2f04a5e9b4cedc6d52b` | 510 | 2 gaps |
+| Bonanza | `68e9913c4a666b9054849832` | 507 | 1 gaps |
+| Dr. Quinn Medicine Woman | `6a2b0f2509705ebdf781231d` | 507 | 1 gaps |
+| Rawhide | `634f307c7a068e00072c9982` | 507 | 1 gaps |
+| Flicks of Fury | `58e55b14ad8e9c364d55f717` | 492 | 1 gaps |
+| Pluto TV Recent Releases | `6aa043fe0c9f5239c2c508c2` | 492 | 1 gaps |
+| Pluto TV Romance | `5a66795ef91fef2c7031c599` | 492 | 1 gaps |
+| El Rey Rebel | `691d1200c2185a44642f5e7c` | 487 | 1 gaps |
+| 70s Cinema | `5f4d878d3d19b30007d2e782` | 477 | 1 gaps |
+| Pluto TV Cult Films | `5c665db3e6c01b72c4977bc2` | 477 | 1 gaps |
+| Pluto TV Spotlight | `5ba3fb9c4b078e0f37ad34e8` | 477 | 1 gaps |
+| 80s Rewind | `5ca525b650be2571e3943c63` | 462 | 1 gaps |
+| Classic Movies Channel | `561c5b0dada51f8004c4d855` | 462 | 1 gaps |
+| Pluto TV Comedy | `5a4d3a00ad95e4718ae8d8db` | 462 | 1 gaps |
+| Pluto TV Terror | `5c6dc88fcd232425a6e0f06e` | 462 | 1 gaps |
+| Pluto TV Trending Now | `673247127d5da5000817b4d6` | 462 | 1 gaps |
+| Pluto TV Westerns | `5b4e94282d4ec87bdcbb87cd` | 447 | 1 gaps |
+| Paramount Movie Channel | `5cb0cae7a461406ffe3f5213` | 432 | 1 gaps |
+| Pluto TV Drama | `5b4e92e4694c027be6ecece1` | 432 | 1 gaps |
+| Pluto TV Action | `561d7d484dc7c8770484914a` | 417 | 1 gaps |
+| Pluto TV Horror | `569546031a619b8f07ce6e25` | 417 | 1 gaps |
+| DREAD TV | `6a1610bebdf296985fd95603-64a04b8a261d597ce8b4c9ec` | 387 | 2 gaps |
+| Pluto TV Icons | `64b585f84ea480000838e446` | 387 | 1 gaps |
+| Pluto TV Reaction | `617b37b361e0fd0008cfd8c5` | 387 | 1 gaps |
+| Pluto TV Thrillers | `5b4e69e08291147bd04a9fd7` | 372 | 1 gaps |
+| 90s Throwback | `5f4d86f519358a00072b978e` | 357 | 1 gaps |
+| Pluto TV Staff Picks | `5f4d863b98b41000076cd061` | 327 | 1 gaps |
+| Star Trek: The Motion Pictures | `6675c88da1d7ad00084762cb` | 312 | 1 gaps |
+| Pluto TV Fantastic | `5b64a245a202b3337f09e51d` | 252 | 1 gaps |
+| 24 Hour Free Movies | `6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d` | 160 | 5 gaps |
+| 24 Hour Free Movies (720p) | `24HourFreeMovies.us@SD` | 156 | 1 gaps |
 
-### Spanish (140 incomplete)
+### Spanish (138 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
-| 3ABN Latino (1080p) | `3ABNLatino.us@SD` | 1440 | no upcoming listings |
-| BabyFirst Spanish (1080p) | `BabyFirst.us@Spanish` | 1440 | no upcoming listings |
 | CBN Espanol (1080p) | `CBNEspanol.us@SD` | 1440 | no upcoming listings |
 | CNN en Espanol (1080p) | `CNNenEspanol.us@SD` | 1440 | no upcoming listings |
 | Canal de la Fe (720p) | `CanaldelaFe.us@SD` | 1440 | no upcoming listings |
 | Daystar TV Espanol (720p) | `DaystarTVEspanol.us@SD` | 1440 | no upcoming listings |
 | ESPN Deportes (1080p) | `ESPNDeportes.us@SD` | 1440 | no upcoming listings |
 | EWTN (United States) Spanish (720p) [Geo-blocked] | `EWTN.us@Spanish` | 1440 | no upcoming listings |
-| FilAmTV Network (1080p) | `FilAmTVNetwork.us@HD` | 1440 | no upcoming listings |
 | Galavision East HD (1080p) [Geo-blocked] | `Galavision.us@EastHD` | 1440 | no upcoming listings |
 | Galavision West (720p) | `Galavision.us@West` | 1440 | no upcoming listings |
 | Galavision West HD (1080p) [Geo-blocked] | `Galavision.us@WestHD` | 1440 | no upcoming listings |
 | KNino (1080p) | `KNino.us@SD` | 1440 | no upcoming listings |
-| Latino Channel TV (1080p) | `LatinoChannelTV.us@HD` | 1440 | no upcoming listings |
 | Love Nature en Espanol (1080p) | `LoveNatureenEspanol.us@SD` | 1440 | no upcoming listings |
 | Naruto en espanol | `Narutoenespanol.us@SD` | 1440 | no upcoming listings |
 | News of the World Spanish (1080p) | `NewsoftheWorld.us@Spanish` | 1440 | no upcoming listings |
@@ -226,132 +216,137 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Pluto TV Misterios Medicos | `PlutoTVMisteriosMedicos.us@SD` | 1440 | no upcoming listings |
 | RCTV (United States) (720p) | `RCTV.us@SD` | 1440 | no upcoming listings |
 | RCTV3 (480p) | `RCTV3.us@SD` | 1440 | no upcoming listings |
-| RT en Espanol (1080p) | `RTenEspanol.ru@SD` | 1440 | no upcoming listings |
 | TUDN (United States) (1080p) [Geo-blocked] | `TUDN.us@SD` | 1440 | no upcoming listings |
 | TV Hispanic [Not 24/7] | `TVHispanic.us@SD` | 1440 | no upcoming listings |
 | TVE Internacional America HD (1080p) [Geo-blocked] | `TVEInternacionalAmerica.es@HD` | 1440 | no upcoming listings |
 | Tele Boston (480p) | `TeleBoston.us@SD` | 1440 | no upcoming listings |
 | Telemundo Corpus Christi (720p) | `TelemundoCorpusChristi.us@SD` | 1440 | no upcoming listings |
 | Turismo HD (720p) [Not 24/7] | `TurismoHD.do@HD` | 1440 | no upcoming listings |
-| UniMas Mountain (1080p) | `UniMas.us@Mountain` | 1440 | no upcoming listings |
 | Univision West (1080p) [Geo-blocked] | `Univision.us@West` | 1440 | no upcoming listings |
 | Venevision Internacional (720p) | `VenevisionInternacional.ve@SD` | 1440 | no upcoming listings |
 | Vision Latina Network (1080p) | `VisionLatinaNetwork.us@SD` | 1440 | no upcoming listings |
 | Yu-Gi-Oh! en espanol (1080p) | `YuGiOhenespanol.us@SD` | 1440 | no upcoming listings |
-| Comercio TV | `6a1610bebdf296985fd95603-6ae26499c47391f517e43755` | 1140 | 4 gaps |
-| Comercio TV (1080p) | `ComercioTV.us@SD` | 1140 | 4 gaps |
-| 40 y 20 | `US4000064JE` | 1134 | 1 gaps |
-| Dramon | `USAJ3000002OC` | 1134 | 1 gaps |
-| ViX Novelas de romance | `USBB44000099N` | 1133 | 1 gaps |
-| CJ ENM K-Novelas en Espanol | `US1700019P7` | 1132 | 1 gaps |
-| Canal ViX | `US2200005Y2` | 1130 | 1 gaps |
-| N+ Univision 24/7 | `USBD1700014QU` | 1130 | 1 gaps |
-| Noticias Telemundo Ahora | `US3000005RS` | 1130 | 1 gaps |
-| Novelas Turcas | `US27000033D` | 1130 | 1 gaps |
-| Telemundo Al Día | `USBB3200016HO` | 1130 | 1 gaps |
-| El Señor de los Cielos | `US1800002UQ` | 1125 | 1 gaps |
-| Las 3 Marías | `USBD17000172A` | 1124 | 1 gaps |
-| Lifetime Cine Selecto | `US19000247F` | 1122 | 1 gaps |
-| Rebelde | `USBD1700018II` | 1122 | 1 gaps |
-| Canela TV (1080p) | `CanelaTV.us@SD` | 1121 | 1 gaps |
-| Canela.TV | `USBC39000080S` | 1121 | 1 gaps |
-| Curiosity Motores | `US2200003ZN` | 1120 | 1 gaps |
-| Como Dice el Dicho | `USBD2700004ME` | 1119 | 1 gaps |
-| Nick en Español | `US39000177S` | 1118 | 1 gaps |
-| Caso Cerrado | `US1800004S5` | 1116 | 1 gaps |
-| Una Familia de Diez | `US4000069ML` | 1116 | 1 gaps |
-| Curiosity Animales | `US2200001IY` | 1112 | 1 gaps |
-| La Fea Mas Bella | `US40000683A` | 1109 | 1 gaps |
-| ViX Grandes Parejas | `USBC2100012EJ` | 1108 | 1 gaps |
-| Angelique | `US2200004HD` | 1103 | 1 gaps |
-| ¿Qué Culpa Tiene Fatmagül? | `US270000298` | 1103 | 1 gaps |
-| Curiosity Explora | `US22000020U` | 1102 | 1 gaps |
-| Estrella Games | `USBC24000145I` | 1100 | 1 gaps |
-| FreeTV Estelar | `USAJ1700009QJ` | 1100 | 1 gaps |
-| Galanes | `USBD2700002DU` | 1100 | 1 gaps |
-| Telemundo Deportes Ahora | `US800015QA` | 1100 | 1 gaps |
-| Vevo Latino | `USBC3600015GF` | 1100 | 1 gaps |
-| Vevo Latino (1080p) | `VevoLatino.us@SD` | 1100 | 1 gaps |
-| ViX JaJaJa | `USBC2100010OS` | 1100 | 1 gaps |
-| WAPA+ | `US41000060J` | 1100 | 1 gaps |
-| ViX Deportes 24/7 | `USBD1700016X9` | 1099 | 1 gaps |
-| Escape Perfecto | `USAJ3504719A` | 1093 | 1 gaps |
-| AMC en Español | `USBD7000017L` | 1092 | 1 gaps |
-| Historia | `US2600019IC` | 1092 | 1 gaps |
-| Cine de Oro | `USBD2700005KL` | 1091 | 1 gaps |
-| ViX Villanos de Novela | `USBC2100011WI` | 1089 | 1 gaps |
-| Cine Retro | `USBD2500022U5` | 1060 | 1 gaps |
-| Cine Romantico | `USBA3800001E0` | 1040 | 1 gaps |
-| Stingray Romance Latino | `USBD3500017CE` | 1040 | 1 gaps |
-| Stingray Today's Latin Pop | `USBD3500009Y3` | 1040 | 1 gaps |
-| XITE Nuevo Latino | `USBD3300007PB` | 1040 | 1 gaps |
-| XITE Siempre Latino | `USBD3300010L9` | 1040 | 1 gaps |
-| Novelisima (1080p) | `Novelisima.us@SD` | 1020 | 2 gaps |
-| CG MMA En Español | `US4600005ST` | 1009 | 1 gaps |
-| Corazón | `6a1610bebdf296985fd95603-64694d52f73356567a64ce8c` | 960 | 3 gaps |
-| Emoción Atres | `6a1610bebdf296985fd95603-65f0e049046e6131ecc31847` | 870 | 4 gaps |
-| Delito | `6a1610bebdf296985fd95603-69a516217c245b3390e8a4d2` | 810 | 2 gaps |
-| Canela.TV Deportes | `6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949` | 647 | 2 gaps |
-| El Reino Infantil | `66fedd65d7de140008dccd66` | 558 | 1 gaps |
-| Vidas Extremas | `673249afc7626f0008c7205d` | 550 | 1 gaps |
-| MTV en español | `5cf96d351652631e36d4331f` | 545 | 1 gaps |
-| Pluto TV Novelas | `5cf96c0222df39f1a338d163` | 545 | 1 gaps |
-| Nickelodeon en español | `5d8d08395f39465da6fb3ec4` | 544 | 1 gaps |
-| Pokémon en español | `69e6be40fde57cd5ba562b29` | 544 | 1 gaps |
-| Construcciones Asombrosas | `673249433a61d400087a51ed` | 531 | 1 gaps |
-| CNN Noticias | `673248f9030a2c0008033af8` | 530 | 1 gaps |
-| Comedy Central en español | `5cf96dad1652631e36d43320` | 530 | 1 gaps |
-| Crímenes imperfectos | `5e94cd036cc69d0007e8a1ba` | 530 | 1 gaps |
-| Estrella News | `60492e6d7f3f560007ab0f62` | 530 | 1 gaps |
-| La Familia del Barrio | `668c566d08d5490008075948` | 530 | 1 gaps |
-| Telemundo Noticias California | `65790feacbd0d60008fac87a` | 525 | 1 gaps |
-| The Walking Dead en español | `5e82bb378601b80007b4bd78` | 517 | 1 gaps |
-| Crimen | `6732499ce40c4a0008bb9894` | 512 | 1 gaps |
-| Acapulco Shore | `64dab1f835425100080e1e7b` | 500 | 1 gaps |
-| CBS en español | `668c5cb4f01dbe0008dd4082` | 500 | 1 gaps |
-| CSI en Español | `604928d54a4f730007ff76bc` | 500 | 1 gaps |
-| CSI: Miami en español | `632b5950b515b000079e6b81` | 500 | 1 gaps |
-| CSI: NY en español | `632b606e12a67b0007c9e371` | 500 | 1 gaps |
-| Casos de la Dra. Polo | `60d393e5579a420007ee553c` | 500 | 1 gaps |
-| Celia | `6a722821ff94431f8bfbc260` | 500 | 1 gaps |
-| El Capo | `6a7228e19307bc770a5b440c` | 500 | 1 gaps |
-| EstrellaTV | `5cf0622da00ca1e2f6fac712` | 500 | 1 gaps |
-| Investiga | `5cf96b8f4f1ca3f0629f4bf1` | 500 | 1 gaps |
-| La novia de Estambul | `6a7b7c50307dc8b67b372008` | 500 | 1 gaps |
-| MTV Flow Latino | `5d3609cd6a6c78d7672f2a81` | 500 | 1 gaps |
-| Misterios sin resolver | `5f4d882d5233170007ee880e` | 500 | 1 gaps |
-| Sala de Emergencias: Historias Inéditas | `66ba53cda4ee2700083fac09` | 500 | 1 gaps |
-| Telemundo telenovelas clásicas | `5cf96cc422df39f1a338d165` | 500 | 1 gaps |
+| Comercio TV | `6a1610bebdf296985fd95603-6ae26499c47391f517e43755` | 1290 | 3 gaps |
+| Comercio TV (1080p) | `ComercioTV.us@SD` | 1290 | 3 gaps |
+| 40 y 20 | `US4000064JE` | 1147 | 1 gaps |
+| CJ ENM K-Novelas en Espanol | `US1700019P7` | 1147 | 1 gaps |
+| Historia | `US2600019IC` | 1147 | 1 gaps |
+| Caso Cerrado | `US1800004S5` | 1144 | 1 gaps |
+| Nick en Español | `US39000177S` | 1141 | 1 gaps |
+| Dramon | `USAJ3000002OC` | 1140 | 1 gaps |
+| Una Familia de Diez | `US4000069ML` | 1139 | 1 gaps |
+| Canal ViX | `US2200005Y2` | 1137 | 1 gaps |
+| Curiosity Animales | `US2200001IY` | 1137 | 1 gaps |
+| Las 3 Marías | `USBD17000172A` | 1137 | 1 gaps |
+| N+ Univision 24/7 | `USBD1700014QU` | 1137 | 1 gaps |
+| Noticias Telemundo Ahora | `US3000005RS` | 1137 | 1 gaps |
+| Telemundo Al Día | `USBB3200016HO` | 1137 | 1 gaps |
+| AMC en Español | `USBD7000017L` | 1133 | 1 gaps |
+| Cine de Oro | `USBD2700005KL` | 1132 | 1 gaps |
+| Galanes | `USBD2700002DU` | 1129 | 1 gaps |
+| ¿Qué Culpa Tiene Fatmagül? | `US270000298` | 1127 | 1 gaps |
+| CG MMA En Español | `US4600005ST` | 1123 | 1 gaps |
+| Curiosity Motores | `US2200003ZN` | 1122 | 1 gaps |
+| ViX Grandes Parejas | `USBC2100012EJ` | 1119 | 1 gaps |
+| Curiosity Explora | `US22000020U` | 1118 | 1 gaps |
+| ViX Novelas de romance | `USBB44000099N` | 1118 | 1 gaps |
+| La Fea Mas Bella | `US40000683A` | 1117 | 1 gaps |
+| Escape Perfecto | `USAJ3504719A` | 1116 | 1 gaps |
+| El Señor de los Cielos | `US1800002UQ` | 1115 | 1 gaps |
+| Canela TV (1080p) | `CanelaTV.us@SD` | 1112 | 1 gaps |
+| Canela.TV | `USBC39000080S` | 1112 | 1 gaps |
+| Como Dice el Dicho | `USBD2700004ME` | 1111 | 1 gaps |
+| Estrella Games | `USBC24000145I` | 1107 | 1 gaps |
+| Telemundo Deportes Ahora | `US800015QA` | 1107 | 1 gaps |
+| Vevo Latino | `USBC3600015GF` | 1107 | 1 gaps |
+| Vevo Latino (1080p) | `VevoLatino.us@SD` | 1107 | 1 gaps |
+| WAPA+ | `US41000060J` | 1107 | 1 gaps |
+| Angelique | `US2200004HD` | 1104 | 1 gaps |
+| Novelas Turcas | `US27000033D` | 1104 | 1 gaps |
+| ViX Villanos de Novela | `USBC2100011WI` | 1103 | 1 gaps |
+| Rebelde | `USBD1700018II` | 1096 | 1 gaps |
+| Cine Romantico | `USBA3800001E0` | 1089 | 1 gaps |
+| ViX JaJaJa | `USBC2100010OS` | 1089 | 1 gaps |
+| ViX Deportes 24/7 | `USBD1700016X9` | 1080 | 1 gaps |
+| Lifetime Cine Selecto | `US19000247F` | 1071 | 1 gaps |
+| Cine Retro | `USBD2500022U5` | 1064 | 1 gaps |
+| FreeTV Estelar | `USAJ1700009QJ` | 1062 | 1 gaps |
+| Stingray Romance Latino | `USBD3500017CE` | 1047 | 1 gaps |
+| Stingray Today's Latin Pop | `USBD3500009Y3` | 1047 | 1 gaps |
+| XITE Nuevo Latino | `USBD3300007PB` | 1047 | 1 gaps |
+| XITE Siempre Latino | `USBD3300010L9` | 1047 | 1 gaps |
+| Corazón | `6a1610bebdf296985fd95603-64694d52f73356567a64ce8c` | 933 | 2 gaps |
+| Novelisima (1080p) | `Novelisima.us@SD` | 753 | 3 gaps |
+| Delito | `6a1610bebdf296985fd95603-69a516217c245b3390e8a4d2` | 700 | 2 gaps |
+| Canela.TV Deportes | `6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949` | 567 | 1 gaps |
+| Pokémon en español | `69e6be40fde57cd5ba562b29` | 562 | 1 gaps |
+| Construcciones Asombrosas | `673249433a61d400087a51ed` | 561 | 1 gaps |
+| Crimen | `6732499ce40c4a0008bb9894` | 555 | 1 gaps |
+| Vidas Extremas | `673249afc7626f0008c7205d` | 555 | 1 gaps |
+| Misterios sin resolver | `5f4d882d5233170007ee880e` | 552 | 1 gaps |
+| El Reino Infantil | `66fedd65d7de140008dccd66` | 542 | 1 gaps |
+| Nickelodeon en español | `5d8d08395f39465da6fb3ec4` | 539 | 1 gaps |
+| The Walking Dead en español | `5e82bb378601b80007b4bd78` | 539 | 1 gaps |
+| CNN Noticias | `673248f9030a2c0008033af8` | 537 | 1 gaps |
+| Comedy Central en español | `5cf96dad1652631e36d43320` | 537 | 1 gaps |
+| Crímenes imperfectos | `5e94cd036cc69d0007e8a1ba` | 537 | 1 gaps |
+| Estrella News | `60492e6d7f3f560007ab0f62` | 537 | 1 gaps |
+| Investiga | `5cf96b8f4f1ca3f0629f4bf1` | 537 | 1 gaps |
+| La Familia del Barrio | `668c566d08d5490008075948` | 537 | 1 gaps |
+| MTV en español | `5cf96d351652631e36d4331f` | 537 | 1 gaps |
+| Pluto TV Novelas | `5cf96c0222df39f1a338d163` | 537 | 1 gaps |
+| Telemundo Noticias California | `65790feacbd0d60008fac87a` | 532 | 1 gaps |
+| Emoción Atres | `6a1610bebdf296985fd95603-65f0e049046e6131ecc31847` | 512 | 2 gaps |
+| CBS en español | `668c5cb4f01dbe0008dd4082` | 507 | 1 gaps |
+| CSI en Español | `604928d54a4f730007ff76bc` | 507 | 1 gaps |
+| CSI: Miami en español | `632b5950b515b000079e6b81` | 507 | 1 gaps |
+| CSI: NY en español | `632b606e12a67b0007c9e371` | 507 | 1 gaps |
+| Casos de la Dra. Polo | `60d393e5579a420007ee553c` | 507 | 1 gaps |
+| Celia | `6a722821ff94431f8bfbc260` | 507 | 1 gaps |
+| El Capo | `6a7228e19307bc770a5b440c` | 507 | 1 gaps |
+| EstrellaTV | `5cf0622da00ca1e2f6fac712` | 507 | 1 gaps |
+| La novia de Estambul | `6a7b7c50307dc8b67b372008` | 507 | 1 gaps |
+| MTV Flow Latino | `5d3609cd6a6c78d7672f2a81` | 507 | 1 gaps |
+| Sala de Emergencias: Historias Inéditas | `66ba53cda4ee2700083fac09` | 507 | 1 gaps |
+| Telemundo telenovelas clásicas | `5cf96cc422df39f1a338d165` | 507 | 1 gaps |
+| Acapulco Shore | `64dab1f835425100080e1e7b` | 492 | 1 gaps |
 | C4 en Alerta | `6a1610bebdf296985fd95603-65b1568052aa31b8f64da064` | 480 | 2 gaps |
-| Star Trek en español | `6049295e7dcef800073c2499` | 470 | 1 gaps |
-| Cine comedia | `5f513564e4622a0007c578c0` | 440 | 1 gaps |
-| Cine en español | `5cf96b1c4f1ca3f0629f4bf0` | 440 | 1 gaps |
-| Cine terror | `5d8d180092e97a5e107638d3` | 440 | 1 gaps |
-| Más adrenalina | `687fea9a4fa995eff284a1c8` | 440 | 1 gaps |
-| Vevo Regional Mexicano | `64dab5fe35425100080e2991` | 440 | 1 gaps |
-| Vevo Íconos Latinos | `64d161c93c785e0008df575e` | 440 | 1 gaps |
-| Cine navideño | `6334a4d7ae975100073994a2` | 425 | 1 gaps |
-| ElectricNOW en Español | `6a1610bebdf296985fd95603-6434540bf43c8cfbfdc6e600` | 420 | 1 gaps |
-| Cine Amor | `5f5136317aedfb0007016f93` | 410 | 1 gaps |
-| Cine aventura | `60fb2f47c133270007327375` | 410 | 1 gaps |
-| Cine Premiere | `5cf968040ab7d8f181e6a68b` | 380 | 1 gaps |
-| Cine adrenalina | `5d8d164d92e97a5e107638d2` | 380 | 1 gaps |
-| Canela.TV Novelas y Dramas | `6a1610bebdf296985fd95603-5f5132e362fe160040f26c18` | 281 | 3 gaps |
-| DEPORTES ESTRELLATV | `b3c06fdf730b2bc048507d096111d6c5` | 199 | 2 gaps |
-| Azteca Deportes Network | `6a1610bebdf296985fd95603-6a4af875410e0eea561f76af` | 195 | 5 gaps |
+| ElectricNOW en Español | `6a1610bebdf296985fd95603-6434540bf43c8cfbfdc6e600` | 480 | 2 gaps |
+| Cine navideño | `6334a4d7ae975100073994a2` | 462 | 1 gaps |
+| Vevo Regional Mexicano | `64dab5fe35425100080e2991` | 447 | 1 gaps |
+| Vevo Íconos Latinos | `64d161c93c785e0008df575e` | 447 | 1 gaps |
+| Star Trek en español | `6049295e7dcef800073c2499` | 432 | 1 gaps |
+| Cine Amor | `5f5136317aedfb0007016f93` | 417 | 1 gaps |
+| Cine adrenalina | `5d8d164d92e97a5e107638d2` | 417 | 1 gaps |
+| Cine comedia | `5f513564e4622a0007c578c0` | 417 | 1 gaps |
+| Cine terror | `5d8d180092e97a5e107638d3` | 417 | 1 gaps |
+| Cine aventura | `60fb2f47c133270007327375` | 387 | 1 gaps |
+| Cine Premiere | `5cf968040ab7d8f181e6a68b` | 357 | 1 gaps |
+| DEPORTES ESTRELLATV | `b3c06fdf730b2bc048507d096111d6c5` | 313 | 1 gaps |
+| Cine en español | `5cf96b1c4f1ca3f0629f4bf0` | 312 | 1 gaps |
+| Cine Romántico | `6a1610bebdf296985fd95603-67db0a3892cb453db28ab020` | 307 | 2 gaps |
+| Más adrenalina | `687fea9a4fa995eff284a1c8` | 297 | 1 gaps |
+| Canela.TV Novelas y Dramas | `6a1610bebdf296985fd95603-5f5132e362fe160040f26c18` | 266 | 3 gaps |
+| Azteca Deportes Network | `6a1610bebdf296985fd95603-6a4af875410e0eea561f76af` | 227 | 4 gaps |
 | beIN Sports Xtra en Español | `6a1610bebdf296985fd95603-64a8903d273b89c4e7396553` | 180 | 3 gaps |
-| Buen Viaje | `6a1610bebdf296985fd95603-666e15a3ce73ed6023b55a0f` | 129 | 1 gaps |
-| SUMtv Latino (1080p) | `SUMtvLatino.us@SD` | 75 | 5 gaps |
-| Cine Romántico | `6a1610bebdf296985fd95603-67db0a3892cb453db28ab020` | 43 | 1 gaps |
+| Mi Raza Canal | `91dded32965096a401ea15f3c9b86c81` | 150 | 1 gaps |
+| Mi Raza Canal Plus | `bb4cb7662f7c1da1e9a46f9e398d57fa` | 150 | 1 gaps |
+| Buen Viaje | `6a1610bebdf296985fd95603-666e15a3ce73ed6023b55a0f` | 135 | 3 gaps |
+| Daystar Español | `6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5` | 90 | 1 gaps |
+| SUMtv Latino (1080p) | `SUMtvLatino.us@SD` | 45 | 3 gaps |
+| Billboard Español TV | `6a1610bebdf296985fd95603-6a3c2c8c14e447db7984cc3a` | 22 | 1 gaps |
 
-### Sports (107 incomplete)
+### Sports (113 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
 | 30A Golf Kingdom (720p) | `30AGolfKingdom.us@SD` | 1440 | no upcoming listings |
+| CBS Sports Network USA HD (1080p) | `CBSSportsNetworkUSA.us@HD` | 1440 | no upcoming listings |
 | Extrema TV (United States) (720p) | `ExtremaTV.us@SD` | 1440 | no upcoming listings |
 | FITE 24/7 (1080p) | `FITE247.us@SD` | 1440 | no upcoming listings |
 | Lacrosse TV (720p) | `LacrosseTV.us@SD` | 1440 | no upcoming listings |
+| NBC Sports Boston (1080p) | `NBCSportsBoston.us@SD` | 1440 | no upcoming listings |
+| NFL RedZone (1080p) [Not 24/7] | `NFLRedZone.us@SD` | 1440 | no upcoming listings |
 | NHRA TV (1080p) | `NHRATV.us@SD` | 1440 | no upcoming listings |
 | REV'N Action (720p) [Geo-blocked] | `REVNAction.us@SD` | 1440 | no upcoming listings |
 | Rally TV (1080p) | `RallyTV.us@SD` | 1440 | no upcoming listings |
@@ -364,97 +359,100 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | TVS Sports (720p) [Not 24/7] | `TVSSports.us@SD` | 1440 | no upcoming listings |
 | TVS Sports Bureau (720p) | `TVSSportsBureau.us@SD` | 1440 | no upcoming listings |
 | TVS Turbo (360p) | `TVSTurbo.us@SD` | 1440 | no upcoming listings |
+| TVS Women Sports (720p) | `TVSWomenSports.us@SD` | 1440 | no upcoming listings |
 | TyC Sports USA | `TyCSportsUSA.ar@SD` | 1440 | no upcoming listings |
 | VSiN (720p) | `VSiN.us@SD` | 1440 | no upcoming listings |
 | Wired2FishTV (720p) [Geo-blocked] | `Wired2FishTV.us@SD` | 1440 | no upcoming listings |
-| MeatEater | `US21000043S` | 1139 | 1 gaps |
-| Hagerty | `USBD4200011W4` | 1138 | 1 gaps |
-| MotoGP Channel | `US3500007C4` | 1133 | 1 gaps |
-| ESPN8: The Ocho | `US34000040T` | 1132 | 1 gaps |
-| Rick Shiels Golf TV | `US4100032SP` | 1132 | 1 gaps |
-| Cars | `USAJ3504545A` | 1130 | 1 gaps |
-| Donut | `US17000281T` | 1130 | 1 gaps |
-| Field & Stream | `USBD1200020Y4` | 1130 | 1 gaps |
-| Pickleball TV (1080p) [Geo-blocked] | `PickleballTV.us@HD` | 1130 | 1 gaps |
-| PickleballTV | `USBD4200016QR` | 1130 | 1 gaps |
-| Pursuit UP | `USBD17000025J` | 1130 | 1 gaps |
-| SportsGrid | `USBA300031OT` | 1130 | 1 gaps |
-| Waypoint TV | `USBB440002055` | 1130 | 1 gaps |
-| MLB Channel | `US1400001WV` | 1129 | 1 gaps |
-| One Championship TV | `US2600006VY` | 1129 | 1 gaps |
-| MotoAmerica TV | `US1000014I6` | 1125 | 1 gaps |
-| Torque | `USBB5200027Z5` | 1116 | 1 gaps |
-| Game & Fish TV | `US4400001PL` | 1111 | 1 gaps |
-| SURFER TV | `USBB10000058A` | 1105 | 1 gaps |
-| Big 12 Studios | `US37000017A` | 1100 | 1 gaps |
-| CBS Sports Golazo Network | `US100000704` | 1100 | 1 gaps |
-| Carwow | `US190002290` | 1100 | 1 gaps |
-| DraftKings Network | `USBD700013BW` | 1100 | 1 gaps |
-| MiLB | `US4100032W9` | 1100 | 1 gaps |
-| Outside TV | `USAJ3504707A` | 1100 | 1 gaps |
-| PFL | `US350000231` | 1100 | 1 gaps |
-| Pac-12 Channel | `USBA300034DB` | 1100 | 1 gaps |
-| RACER Select | `USBD1700019RN` | 1100 | 1 gaps |
-| Roku Sports Channel | `US4500005Z1` | 1100 | 1 gaps |
-| Stadium | `USAJ3504705A` | 1100 | 1 gaps |
-| Team USA TV | `US3900007ZW` | 1100 | 1 gaps |
-| Willow Sports | `US20000131M` | 1100 | 1 gaps |
-| beIN SPORTS XTRA | `USAJ4300001Q7` | 1100 | 1 gaps |
-| fubo Sports Network | `USAJ2200023Z0` | 1100 | 1 gaps |
-| Triton Poker | `US18000206C` | 1087 | 1 gaps |
-| Yahoo! Sports Network | `US3200012O8` | 1085 | 1 gaps |
-| American Ninja Warrior (1080p) | `AmericanNinjaWarrior.us@SD` | 1077 | 1 gaps |
-| RugbyPass TV | `US1000004YJ` | 1074 | 1 gaps |
-| Billiard TV | `USBD12000183X` | 1070 | 1 gaps |
-| T2 | `USBC600001QL` | 1070 | 1 gaps |
-| Unbeaten Sports Channel | `US1400008DW` | 1063 | 1 gaps |
-| Combate Global MMA | `US4600006R8` | 1057 | 1 gaps |
-| FIFA+ | `USBD12000255B` | 1055 | 1 gaps |
-| MSG SportsZone | `USBD300021B8` | 1040 | 1 gaps |
-| SLVR | `US4700001B4` | 1040 | 1 gaps |
-| The Jim Rome Show | `US2900014UU` | 1040 | 1 gaps |
-| WWE Superstar Central | `US700005ID` | 1040 | 1 gaps |
-| NASCAR Channel | `US700021SM` | 1017 | 1 gaps |
-| DP World Tour | `US4600010KE` | 1001 | 1 gaps |
-| Formula 1 Channel | `US600011Q2` | 992 | 1 gaps |
-| NESN Nation | `US300062TG` | 991 | 1 gaps |
-| ACC Digital Network | `USBD25000161U` | 950 | 1 gaps |
-| NHRA TV | `USBC3200019WF` | 950 | 1 gaps |
-| Bassmaster | `6a1610bebdf296985fd95603-68caada21fabab6eb2e99331` | 859 | 6 gaps |
-| GolfPass | `65493029ab052400089e9d2f` | 552 | 1 gaps |
-| PFL MMA | `6334a574605f140007e233c4` | 551 | 1 gaps |
-| Women's Sports Network | `686d8dd294a028da3ac59566` | 551 | 1 gaps |
-| Bellator MMA | `5ebc8688f3697d00072f7cf8` | 545 | 1 gaps |
-| Top Rank Classics | `64d160f53c785e0008df525e` | 545 | 1 gaps |
-| POWERNATION | `63b48016d9dd51000828fa37` | 539 | 1 gaps |
-| FOX Sports | `5a74b8e1e22a61737979c6bf` | 530 | 1 gaps |
-| NBC Sports NOW | `6549306c83595c000815a696` | 530 | 1 gaps |
-| World Poker Tour | `5616f9c0ada51f8004c4b091` | 530 | 1 gaps |
-| CW Presents WWE NXT | `6a30478d0be0264f4a4e227c` | 529 | 1 gaps |
-| DAZN Ringside | `649b6898f2ec0000081a9460` | 525 | 1 gaps |
-| Monster Jam | `65c69b683ba51e00084534a3` | 518 | 1 gaps |
-| Discovery Turbo TV | `6400f731d200410008f9b339` | 516 | 1 gaps |
-| Swerve Women’s Sports | `683df56f5195c2a60a3f5559` | 516 | 1 gaps |
-| NFL Channel | `5ced7d5df64be98e07ed47b6` | 515 | 1 gaps |
-| The NBA Channel | `6792c30abc03978b9b8bb832` | 509 | 1 gaps |
-| Golazo Network | `63a0e33a45264d000850ed7e` | 500 | 1 gaps |
-| PGA TOUR | `5de94dacb394a300099fa22a` | 500 | 1 gaps |
-| PokerGO | `5fc54366b04b2300072e31af` | 500 | 1 gaps |
-| Tennis Channel 2 (1080p) | `TennisChannel2.us@SD` | 500 | 1 gaps |
-| TennisChannel 2 | `681109b688b9d85d0938c6ba` | 500 | 1 gaps |
-| AWSN | `682e43b21295f98347710917` | 470 | 1 gaps |
-| UEFA Champions League | `65ea8b928145cb0008509426` | 440 | 1 gaps |
-| ACL Cornhole TV | `6a1610bebdf296985fd95603-63504925a97bd70eaef54f01` | 420 | 1 gaps |
-| UFC | `677d9adfa9a51b0008497fa0` | 412 | 1 gaps |
-| PBR RidePass | `60d39387706fe50007fda8e8` | 384 | 1 gaps |
-| TNA Wrestling | `59b722526996084038c01e1b` | 380 | 1 gaps |
-| Bowling TV | `6a1610bebdf296985fd95603-6970fdabbde579fb71262401` | 360 | 1 gaps |
-| FTF Sports (720p) | `FTFSports.us@SD` | 315 | 2 gaps |
-| MLB | `5e66968a70f34c0007d050be` | 309 | 1 gaps |
-| CBS Sports HQ | `5e9f2c05172a0f0007db4786` | 20 | 1 gaps |
-| FLS: Free Live Sports | `6a9741eb6d62a56d3b0df487` | 20 | 1 gaps |
-| Pac-12 Insider (1080p) | `Pac12Insider.us@SD` | 20 | 1 gaps |
-| PHLY Sports | `9ec48964d9b9502396f19fcb3a527074` | 1 | 1 gaps |
+| NASCAR Channel | `US700021SM` | 1147 | 1 gaps |
+| Donut | `US17000281T` | 1146 | 1 gaps |
+| The Jim Rome Show | `US2900014UU` | 1146 | 1 gaps |
+| MLB Channel | `US1400001WV` | 1141 | 1 gaps |
+| Cars | `USAJ3504545A` | 1137 | 1 gaps |
+| Carwow | `US190002290` | 1137 | 1 gaps |
+| Field & Stream | `USBD1200020Y4` | 1137 | 1 gaps |
+| NHRA TV | `USBC3200019WF` | 1137 | 1 gaps |
+| Pickleball TV (1080p) [Geo-blocked] | `PickleballTV.us@HD` | 1137 | 1 gaps |
+| PickleballTV | `USBD4200016QR` | 1137 | 1 gaps |
+| Pursuit UP | `USBD17000025J` | 1137 | 1 gaps |
+| SportsGrid | `USBA300031OT` | 1137 | 1 gaps |
+| T2 | `USBC600001QL` | 1137 | 1 gaps |
+| Waypoint TV | `USBB440002055` | 1137 | 1 gaps |
+| Game & Fish TV | `US4400001PL` | 1136 | 1 gaps |
+| Rick Shiels Golf TV | `US4100032SP` | 1135 | 1 gaps |
+| Hagerty | `USBD4200011W4` | 1134 | 1 gaps |
+| CBS Sports Golazo Network | `US100000704` | 1125 | 1 gaps |
+| Torque | `USBB5200027Z5` | 1123 | 1 gaps |
+| American Ninja Warrior (1080p) | `AmericanNinjaWarrior.us@SD` | 1122 | 1 gaps |
+| MotoAmerica TV | `US1000014I6` | 1117 | 1 gaps |
+| Yahoo! Sports Network | `US3200012O8` | 1114 | 1 gaps |
+| FIFA+ | `USBD12000255B` | 1112 | 1 gaps |
+| PFL | `US350000231` | 1112 | 1 gaps |
+| MSG SportsZone | `USBD300021B8` | 1109 | 1 gaps |
+| MeatEater | `US21000043S` | 1108 | 1 gaps |
+| Big 12 Studios | `US37000017A` | 1107 | 1 gaps |
+| DraftKings Network | `USBD700013BW` | 1107 | 1 gaps |
+| Pac-12 Channel | `USBA300034DB` | 1107 | 1 gaps |
+| Roku Sports Channel | `US4500005Z1` | 1107 | 1 gaps |
+| Stadium | `USAJ3504705A` | 1107 | 1 gaps |
+| Team USA TV | `US3900007ZW` | 1107 | 1 gaps |
+| Willow Sports | `US20000131M` | 1107 | 1 gaps |
+| WWE Superstar Central | `US700005ID` | 1100 | 1 gaps |
+| DP World Tour | `US4600010KE` | 1099 | 1 gaps |
+| SURFER TV | `USBB10000058A` | 1087 | 1 gaps |
+| Combate Global MMA | `US4600006R8` | 1082 | 1 gaps |
+| ESPN8: The Ocho | `US34000040T` | 1081 | 1 gaps |
+| Billiard TV | `USBD12000183X` | 1077 | 1 gaps |
+| RugbyPass TV | `US1000004YJ` | 1068 | 1 gaps |
+| MotoGP Channel | `US3500007C4` | 1058 | 1 gaps |
+| NESN Nation | `US300062TG` | 1052 | 1 gaps |
+| ACC Digital Network | `USBD25000161U` | 1047 | 1 gaps |
+| MiLB | `US4100032W9` | 1047 | 1 gaps |
+| Outside TV | `USAJ3504707A` | 1047 | 1 gaps |
+| SLVR | `US4700001B4` | 1047 | 1 gaps |
+| Unbeaten Sports Channel | `US1400008DW` | 1047 | 1 gaps |
+| beIN SPORTS XTRA | `USAJ4300001Q7` | 1047 | 1 gaps |
+| fubo Sports Network | `USAJ2200023Z0` | 1047 | 1 gaps |
+| Formula 1 Channel | `US600011Q2` | 1017 | 1 gaps |
+| Triton Poker | `US18000206C` | 985 | 1 gaps |
+| RACER Select | `USBD1700019RN` | 927 | 1 gaps |
+| One Championship TV | `US2600006VY` | 907 | 1 gaps |
+| Bassmaster | `6a1610bebdf296985fd95603-68caada21fabab6eb2e99331` | 617 | 2 gaps |
+| GolfPass | `65493029ab052400089e9d2f` | 566 | 1 gaps |
+| CW Presents WWE NXT | `6a30478d0be0264f4a4e227c` | 562 | 1 gaps |
+| PBR RidePass | `60d39387706fe50007fda8e8` | 562 | 1 gaps |
+| PFL MMA | `6334a574605f140007e233c4` | 562 | 1 gaps |
+| POWERNATION | `63b48016d9dd51000828fa37` | 558 | 1 gaps |
+| Bellator MMA | `5ebc8688f3697d00072f7cf8` | 552 | 1 gaps |
+| DAZN Ringside | `649b6898f2ec0000081a9460` | 545 | 1 gaps |
+| Golazo Network | `63a0e33a45264d000850ed7e` | 545 | 1 gaps |
+| The NBA Channel | `6792c30abc03978b9b8bb832` | 541 | 1 gaps |
+| Discovery Turbo TV | `6400f731d200410008f9b339` | 537 | 1 gaps |
+| FLS: Free Live Sports | `6a9741eb6d62a56d3b0df487` | 537 | 1 gaps |
+| NBC Sports NOW | `6549306c83595c000815a696` | 537 | 1 gaps |
+| World Poker Tour | `5616f9c0ada51f8004c4b091` | 537 | 1 gaps |
+| Monster Jam | `65c69b683ba51e00084534a3` | 513 | 1 gaps |
+| PGA TOUR | `5de94dacb394a300099fa22a` | 507 | 1 gaps |
+| PokerGO | `5fc54366b04b2300072e31af` | 507 | 1 gaps |
+| Women's Sports Network | `686d8dd294a028da3ac59566` | 505 | 1 gaps |
+| TNA Wrestling | `59b722526996084038c01e1b` | 503 | 1 gaps |
+| NFL Channel | `5ced7d5df64be98e07ed47b6` | 496 | 1 gaps |
+| Swerve Women’s Sports | `683df56f5195c2a60a3f5559` | 479 | 1 gaps |
+| Tennis Channel 2 (1080p) | `TennisChannel2.us@SD` | 477 | 1 gaps |
+| TennisChannel 2 | `681109b688b9d85d0938c6ba` | 477 | 1 gaps |
+| UFC | `677d9adfa9a51b0008497fa0` | 431 | 1 gaps |
+| Bowling TV | `6a1610bebdf296985fd95603-6970fdabbde579fb71262401` | 420 | 2 gaps |
+| AWSN | `682e43b21295f98347710917` | 418 | 1 gaps |
+| Cowboy+ Sports | `6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b` | 360 | 1 gaps |
+| CBS Sports HQ | `5e9f2c05172a0f0007db4786` | 327 | 1 gaps |
+| UEFA Champions League | `65ea8b928145cb0008509426` | 327 | 1 gaps |
+| MLB | `5e66968a70f34c0007d050be` | 211 | 1 gaps |
+| ACL Cornhole TV | `6a1610bebdf296985fd95603-63504925a97bd70eaef54f01` | 180 | 1 gaps |
+| ACCDN | `6a1610bebdf296985fd95603-5f8ee3727c75fa002d9e47c1` | 147 | 1 gaps |
+| Pac-12 Insider (1080p) | `Pac12Insider.us@SD` | 120 | 1 gaps |
+| PHLY Sports | `9ec48964d9b9502396f19fcb3a527074` | 79 | 1 gaps |
+| FTF Sports (720p) | `FTFSports.us@SD` | 60 | 2 gaps |
+| Red Bull TV | `c5e8a74546771de365652cd053f73351` | 38 | 1 gaps |
+| CHGO Sports | `b238edf1869657abb47970bc9b7bfce1` | 31 | 1 gaps |
 
 ### Lifestyle (102 incomplete)
 
@@ -501,69 +499,69 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | TVS Travel Network (720p) [Not 24/7] | `TVSTravelNetwork.us@SD` | 1440 | no upcoming listings |
 | Wine Watches & Whiskey (1080p) | `WineWatchesWhiskey.us@HD` | 1440 | no upcoming listings |
 | bon appetit (1080p) | `bonappetit.us@SD` | 1440 | no upcoming listings |
-| JOURNY TV | `USBB1000003HL` | 1137 | 1 gaps |
-| Tastemade | `USBD7000189R` | 1136 | 1 gaps |
-| Tastemade (1080p) | `Tastemade.us@US` | 1136 | 1 gaps |
-| Tastemade Home | `USBC3200022W6` | 1136 | 1 gaps |
-| Tastemade Travel | `USBD700017WC` | 1136 | 1 gaps |
-| Tastemade Travel (1080p) | `TastemadeTravel.us@SD` | 1136 | 1 gaps |
-| Epic Gardening TV | `US2000017HT` | 1135 | 1 gaps |
-| Jamie Oliver | `USBC4400016CL` | 1132 | 1 gaps |
-| TheSorryGirls TV | `US2100008CW` | 1132 | 1 gaps |
-| BuzzFeed Tasty | `US2600021HU` | 1130 | 1 gaps |
-| CraftsyTV | `US2600023WY` | 1130 | 1 gaps |
-| Gusto TV | `USAK3508724A` | 1130 | 1 gaps |
-| Hungry | `USAJ2200009C2` | 1130 | 1 gaps |
-| Localish | `USBC4400005HY` | 1130 | 1 gaps |
-| Localish (1080p) | `Localish.us@SD` | 1130 | 1 gaps |
-| NBC LX Home | `USBB40000028E` | 1130 | 1 gaps |
-| NBC LX Home (1080p) | `NBCLXHome.us@HD` | 1130 | 1 gaps |
-| This Old House Makers | `USBC1300005T6` | 1130 | 1 gaps |
-| Home Refresh | `USBC21000142T` | 1125 | 1 gaps |
-| Rachael Ray Presents | `US47000287B` | 1122 | 1 gaps |
-| BBC Travel | `US2600028R7` | 1116 | 1 gaps |
-| Million Dollar Dream Home | `US300067FX` | 1111 | 1 gaps |
-| Emeril Lagasse Channel | `US4500010B0` | 1110 | 1 gaps |
-| BBC Food | `USBC6000108Z` | 1108 | 1 gaps |
-| Bon Appétit | `USBC44000226R` | 1100 | 1 gaps |
-| The Design Network | `USBD1200022S1` | 1100 | 1 gaps |
-| BBC Home & Garden | `USBC600017FG` | 1099 | 1 gaps |
-| Plated | `USBC1300008AZ` | 1093 | 1 gaps |
-| Flipping Nation | `USBD4200008RS` | 1091 | 1 gaps |
-| CJ ENM K-Food & Travel | `US17000186W` | 1088 | 1 gaps |
-| Amazon Live | `US4900004KP` | 1077 | 1 gaps |
+| JOURNY TV | `USBB1000003HL` | 1147 | 1 gaps |
+| BBC Food | `USBC6000108Z` | 1145 | 1 gaps |
+| BBC Home & Garden | `USBC600017FG` | 1145 | 1 gaps |
+| BBC Travel | `US2600028R7` | 1144 | 1 gaps |
+| Tastemade | `USBD7000189R` | 1143 | 1 gaps |
+| Tastemade (1080p) | `Tastemade.us@US` | 1143 | 1 gaps |
+| Tastemade Home | `USBC3200022W6` | 1143 | 1 gaps |
+| Tastemade Travel | `USBD700017WC` | 1143 | 1 gaps |
+| Tastemade Travel (1080p) | `TastemadeTravel.us@SD` | 1143 | 1 gaps |
+| Emeril Lagasse Channel | `US4500010B0` | 1142 | 1 gaps |
+| TheSorryGirls TV | `US2100008CW` | 1140 | 1 gaps |
+| CraftsyTV | `US2600023WY` | 1137 | 1 gaps |
+| Hungry | `USAJ2200009C2` | 1137 | 1 gaps |
+| Localish | `USBC4400005HY` | 1137 | 1 gaps |
+| Localish (1080p) | `Localish.us@SD` | 1137 | 1 gaps |
+| The Design Network | `USBD1200022S1` | 1137 | 1 gaps |
+| This Old House Makers | `USBC1300005T6` | 1137 | 1 gaps |
+| Jamie Oliver | `USBC4400016CL` | 1131 | 1 gaps |
+| Epic Gardening TV | `US2000017HT` | 1130 | 1 gaps |
+| Rachael Ray Presents | `US47000287B` | 1129 | 1 gaps |
+| Million Dollar Dream Home | `US300067FX` | 1128 | 1 gaps |
+| NBC LX Home | `USBB40000028E` | 1126 | 1 gaps |
+| NBC LX Home (1080p) | `NBCLXHome.us@HD` | 1126 | 1 gaps |
+| Home Refresh | `USBC21000142T` | 1124 | 1 gaps |
+| Plated | `USBC1300008AZ` | 1121 | 1 gaps |
+| Amazon Live | `US4900004KP` | 1116 | 1 gaps |
+| Bon Appétit | `USBC44000226R` | 1107 | 1 gaps |
+| Gusto TV | `USAK3508724A` | 1107 | 1 gaps |
+| Flipping Nation | `USBD4200008RS` | 1099 | 1 gaps |
+| CJ ENM K-Food & Travel | `US17000186W` | 1081 | 1 gaps |
+| BuzzFeed Tasty | `US2600021HU` | 1077 | 1 gaps |
 | Cesar's Pack Leader TV | `6a1610bebdf296985fd95603-693cbba358076a970420f597` | 1066 | 2 gaps |
 | FashionTV | `6a1610bebdf296985fd95603-6490c01f3b3ce9e1aaad95be` | 750 | 23 gaps |
 | Classic Car Auctions | `6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5` | 720 | 2 gaps |
-| Pluto TV Food | `5877ac8cb791f4eb4a140d81` | 560 | 1 gaps |
-| Tastemade Smokehouse | `68509fe882d704acfc5bacd1` | 560 | 1 gaps |
-| Homeful | `66df8aa7abec540008ca8cb6` | 557 | 1 gaps |
-| Antiques Roadshow UK | `5ce44810b421747ae467b7cd` | 554 | 1 gaps |
-| Rustic Retreats | `6565430c9d5ac4000822f508` | 547 | 1 gaps |
-| Best of Bobby Flay by Food Network | `68bb167e00a2f063fdf7ee8f` | 545 | 1 gaps |
+| 5-Minute Crafts | `6a1610bebdf296985fd95603-63894c1965b848bf2c8a7800` | 640 | 2 gaps |
+| Autopista al Cielo | `6a1610bebdf296985fd95603-6449369eb3ff17382cae5811` | 600 | 2 gaps |
+| Pluto TV Food | `5877ac8cb791f4eb4a140d81` | 567 | 1 gaps |
+| Tastemade Smokehouse | `68509fe882d704acfc5bacd1` | 567 | 1 gaps |
+| Property Brothers | `698384cb7230043f21f4a3f4` | 564 | 1 gaps |
+| Homeful | `66df8aa7abec540008ca8cb6` | 563 | 1 gaps |
+| Home Cooking by Food Network | `68bb16916523408b14bac7f8` | 560 | 1 gaps |
+| Best of Bobby Flay by Food Network | `68bb167e00a2f063fdf7ee8f` | 559 | 1 gaps |
+| Bizarre Foods with Andrew Zimmern | `6ad79d62a4021a92c79545a6` | 555 | 1 gaps |
+| Rustic Retreats | `6565430c9d5ac4000822f508` | 553 | 1 gaps |
+| America's Test Kitchen | `5e84f54a82f05300080e6746` | 551 | 1 gaps |
+| Tiny House Nation | `601a0342dcf4370007566891` | 551 | 1 gaps |
+| The Martha Stewart Channel | `67c62ac2095aea2ec805eb34` | 548 | 1 gaps |
+| The Jamie Oliver Channel | `64dab9df3d48f40008868091` | 547 | 1 gaps |
+| Ultimate Builds | `656542ae4261ca00082154a8` | 545 | 1 gaps |
+| Delicious Eats by Food Network | `68bb16ba3efb41cd971f3ce6` | 544 | 1 gaps |
 | Warner Bros. TV Sweet Escapes | `6532e7fa045c3d0008514ca7` | 544 | 1 gaps |
-| America's Test Kitchen | `5e84f54a82f05300080e6746` | 543 | 1 gaps |
-| Home Cooking by Food Network | `68bb16916523408b14bac7f8` | 543 | 1 gaps |
-| Delicious Eats by Food Network | `68bb16ba3efb41cd971f3ce6` | 542 | 1 gaps |
-| Beach Day | `68bb162bb3900870ec364cbe` | 537 | 1 gaps |
-| Ultimate Builds | `656542ae4261ca00082154a8` | 536 | 1 gaps |
-| Property Brothers | `698384cb7230043f21f4a3f4` | 533 | 1 gaps |
-| 5-Minute Crafts | `6a1610bebdf296985fd95603-63894c1965b848bf2c8a7800` | 531 | 1 gaps |
-| The Bob Ross Channel | `5f36d726234ce10007784f2a` | 530 | 1 gaps |
-| This Old House | `5d51e791b7dba3b2ae990ab2` | 530 | 1 gaps |
-| Chef vs Chef by Food Network | `68bb16a500a2f063fdf89f8c` | 529 | 1 gaps |
-| Chip & Jo: Feels Like Home by Magnolia Network | `68bb16e7f89c82a68bcc4397` | 529 | 1 gaps |
-| The Martha Stewart Channel | `67c62ac2095aea2ec805eb34` | 529 | 1 gaps |
-| Bizarre Foods with Andrew Zimmern | `6ad79d62a4021a92c79545a6` | 519 | 1 gaps |
-| The Jamie Oliver Channel | `64dab9df3d48f40008868091` | 515 | 1 gaps |
-| No Reservations | `66ff0cf663292d0008320cf8` | 512 | 1 gaps |
-| Tiny House Nation | `601a0342dcf4370007566891` | 504 | 1 gaps |
-| Antiques Road Trip | `615b8ec39e878900073f419a` | 500 | 1 gaps |
-| Home.Made.Nation | `5dc1cb279c91420009db261d` | 500 | 1 gaps |
-| Autopista al Cielo | `6a1610bebdf296985fd95603-6449369eb3ff17382cae5811` | 480 | 2 gaps |
-| Come Dine With Me | `6a1610bebdf296985fd95603-68e03e7b18c739b4d91a6a5b` | 54 | 1 gaps |
+| Beach Day | `68bb162bb3900870ec364cbe` | 542 | 1 gaps |
+| The Bob Ross Channel | `5f36d726234ce10007784f2a` | 537 | 1 gaps |
+| This Old House | `5d51e791b7dba3b2ae990ab2` | 537 | 1 gaps |
+| Antiques Roadshow UK | `5ce44810b421747ae467b7cd` | 533 | 1 gaps |
+| Chip & Jo: Feels Like Home by Magnolia Network | `68bb16e7f89c82a68bcc4397` | 531 | 1 gaps |
+| Chef vs Chef by Food Network | `68bb16a500a2f063fdf89f8c` | 527 | 1 gaps |
+| No Reservations | `66ff0cf663292d0008320cf8` | 524 | 1 gaps |
+| Antiques Road Trip | `615b8ec39e878900073f419a` | 507 | 1 gaps |
+| Home.Made.Nation | `5dc1cb279c91420009db261d` | 505 | 1 gaps |
+| Mecum TV | `11b69d01eadbc0259b0d05042a49f842` | 60 | 1 gaps |
 
-### Kids & Family (94 incomplete)
+### Kids & Family (95 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -572,6 +570,7 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Botflix Kids (1080p) | `BotflixKids.us@HD` | 1440 | no upcoming listings |
 | Brat TV (1080p) | `BratTV.us@SD` | 1440 | no upcoming listings |
 | Cartoon Network (United States) West (1080p) [Geo-blocked] | `CartoonNetwork.us@West` | 1440 | no upcoming listings |
+| Freeform West (480p) | `Freeform.us@West` | 1440 | no upcoming listings |
 | Hasbro Legends (1080p) [Geo-blocked] | `HasbroLegends.us@SD` | 1440 | no upcoming listings |
 | Lego Channel (1080p) | `LegoChannel.us@SD` | 1440 | no upcoming listings |
 | MBC 3 USA (1080p) [Geo-blocked] | `MBC3USA.us@SD` | 1440 | no upcoming listings |
@@ -594,73 +593,73 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Toonami Aftermath West (480p) | `ToonamiAftermath.us@West` | 1440 | no upcoming listings |
 | pocket.watch (1080p) | `pocketwatch.us@SD` | 1440 | no upcoming listings |
 | Eddie's Wonderland | `6a1610bebdf296985fd95603-618ab1f175913b296fbe56db` | 1320 | 2 gaps |
-| ducktv | `US3400003HI` | 1140 | 1 gaps |
-| HappyKids | `USBC44000072I` | 1139 | 1 gaps |
-| HappyKids (1080p) | `HappyKids.us@SD` | 1139 | 1 gaps |
-| Barney and Friends | `US1600011FY` | 1138 | 1 gaps |
-| Caillou | `USBD50000048H` | 1138 | 1 gaps |
-| batteryPOP | `USBD3300012VX` | 1138 | 1 gaps |
-| Barbie and Friends | `USBD490000209` | 1136 | 1 gaps |
-| Rainbow Ruby | `USBD3300015BY` | 1136 | 1 gaps |
-| Rainbow Ruby (720p) | `RainbowRuby.us@SD` | 1136 | 1 gaps |
-| Transformers | `US29000168D` | 1136 | 1 gaps |
-| Rev and Roll | `USBD3300016AK` | 1135 | 1 gaps |
-| Rev and Roll (720p) | `RevandRoll.us@SD` | 1135 | 1 gaps |
-| The LEGO Channel | `USBA2300001S8` | 1134 | 1 gaps |
-| Peppa Pig & Friends | `US4100025G5` | 1131 | 1 gaps |
-| Sonic The Hedgehog | `USBD3300020PM` | 1131 | 1 gaps |
-| Dove Channel (1080p) | `DoveChannel.us@SD` | 1130 | 1 gaps |
-| Hot Wheels Action | `US2900013AY` | 1130 | 1 gaps |
-| Mattel Jr. | `US4500002UB` | 1130 | 1 gaps |
-| PBS Kids | `USBC3600013PC` | 1130 | 1 gaps |
-| Sensical Jr | `USBD3300013KV` | 1130 | 1 gaps |
-| TG Junior | `USBB3600001R6` | 1130 | 1 gaps |
-| Toon Goggles | `USBB1900004J9` | 1130 | 1 gaps |
-| Moonbug | `USBB11000015Q` | 1128 | 1 gaps |
-| Power Rangers | `US2900012T8` | 1128 | 1 gaps |
+| ducktv | `US3400003HI` | 1147 | 1 gaps |
+| Rainbow Ruby | `USBD3300015BY` | 1144 | 1 gaps |
+| Rainbow Ruby (720p) | `RainbowRuby.us@SD` | 1144 | 1 gaps |
+| Rev and Roll | `USBD3300016AK` | 1142 | 1 gaps |
+| Rev and Roll (720p) | `RevandRoll.us@SD` | 1142 | 1 gaps |
+| Barbie and Friends | `USBD490000209` | 1140 | 1 gaps |
+| Peppa Pig & Friends | `US4100025G5` | 1139 | 1 gaps |
+| Power Rangers | `US2900012T8` | 1138 | 1 gaps |
+| Sonic The Hedgehog | `USBD3300020PM` | 1138 | 1 gaps |
+| Transformers | `US29000168D` | 1138 | 1 gaps |
+| All Babies Channel | `USBD3300019OU` | 1137 | 1 gaps |
+| At Home with Family Handyman | `USBD25000138Y` | 1137 | 1 gaps |
+| Dove Channel (1080p) | `DoveChannel.us@SD` | 1137 | 1 gaps |
+| Hot Wheels Action | `US2900013AY` | 1137 | 1 gaps |
+| Mattel Jr. | `US4500002UB` | 1137 | 1 gaps |
+| PBS Kids | `USBC3600013PC` | 1137 | 1 gaps |
+| Sensical Jr | `USBD3300013KV` | 1137 | 1 gaps |
+| TG Junior | `USBB3600001R6` | 1137 | 1 gaps |
+| ZooMoo | `USBC2400019EF` | 1137 | 1 gaps |
+| Caillou | `USBD50000048H` | 1136 | 1 gaps |
+| HappyKids | `USBC44000072I` | 1133 | 1 gaps |
+| HappyKids (1080p) | `HappyKids.us@SD` | 1133 | 1 gaps |
+| batteryPOP | `USBD3300012VX` | 1133 | 1 gaps |
+| Baby Einstein | `USBD350002338` | 1131 | 1 gaps |
+| Barney and Friends | `US1600011FY` | 1131 | 1 gaps |
+| Nick Pluto TV | `USBA3000158L` | 1131 | 1 gaps |
+| Johnny Test | `US2000024KD` | 1130 | 1 gaps |
+| Blippi | `US9000032J` | 1126 | 1 gaps |
 | Grizzy and the Lemmings | `US1000015RF` | 1126 | 1 gaps |
-| Strawberry Shortcake | `USBC4400012QS` | 1125 | 1 gaps |
-| Nick Pluto TV | `USBA3000158L` | 1124 | 1 gaps |
-| Johnny Test | `US2000024KD` | 1122 | 1 gaps |
-| My Little Pony | `US2900011CJ` | 1120 | 1 gaps |
-| Blippi | `US9000032J` | 1118 | 1 gaps |
-| Baby Einstein | `USBD350002338` | 1115 | 1 gaps |
-| Teletubbies | `USBD3500015R5` | 1114 | 1 gaps |
-| Ninja Kidz | `US2200007QG` | 1111 | 1 gaps |
-| All Babies Channel | `USBD3300019OU` | 1110 | 1 gaps |
-| At Home with Family Handyman | `USBD25000138Y` | 1110 | 1 gaps |
-| Slugterra | `USBD33000180S` | 1105 | 1 gaps |
-| Sesame Street | `US3600009PP` | 1100 | 1 gaps |
-| ZooMoo | `USBC2400019EF` | 1100 | 1 gaps |
-| pocket.watch Game-On | `USBD12000153A` | 1100 | 1 gaps |
-| Sensical Makers | `USBD3300017XB` | 1040 | 1 gaps |
-| Mister Rogers' Neighborhood | `65e23f340d4561000821540d` | 559 | 1 gaps |
-| Dora TV | `6a70da97a4bf6cded4fdaf53` | 556 | 1 gaps |
-| Little Stars Universe | `51c75f7bb6f26ba1cd00002f` | 556 | 1 gaps |
-| iCarly TV | `6450209d939a5900084dba1d` | 556 | 1 gaps |
-| Y2Kids TV | `56171fafada51f8004c4b40f` | 555 | 1 gaps |
-| Garfield and Friends | `60faf9ddfcc1f200070a5932` | 554 | 1 gaps |
-| Strawberry Shortcake and Friends | `667f393836a2f90008fd17c0` | 554 | 1 gaps |
-| Nick Jr. Pluto TV | `5ca6748a37b88b269472dad9` | 553 | 1 gaps |
-| Nickelodeon Pluto TV | `5ca673e0d0bd6c2689c94ce3` | 550 | 1 gaps |
-| 90s Kids TV 2 | `6452c77ed3fdde00080eb3a8` | 546 | 1 gaps |
-| Family Ties | `5f77939a630f530007dde654` | 545 | 1 gaps |
-| Baby Shark TV | `60faffc3fbbc120007fc4376` | 541 | 1 gaps |
-| 90's Kids | `6452c814939a590008567a3b` | 540 | 1 gaps |
-| TOTALLY TURTLES | `5d0c16d686454ead733d08f8` | 540 | 1 gaps |
-| Peppa Pig | `5d14fb6c84dd37df3b4290c5` | 538 | 1 gaps |
-| Go Go Gadget! | `667f3852efa2a10008e1e514` | 536 | 1 gaps |
-| Paw Patrol Holiday Fireplace | `6afb376f5db95e3dacdebad9` | 536 | 1 gaps |
-| Pokémon | `6675c7868768aa0008d7f1c7` | 534 | 1 gaps |
-| LEGO Kids TV | `60fb01a24795a6000762fe83` | 533 | 1 gaps |
-| Black Family Sitcoms | `686d61503484d6073283059d` | 530 | 1 gaps |
-| Kartoon Channel! | `60fb040d4795a6000762fe8f` | 530 | 1 gaps |
-| The Addams Family | `5d81607ab737153ea3c1c80e` | 530 | 1 gaps |
-| Ryan and Friends | `5fb584b7613a31000789de5a` | 500 | 1 gaps |
-| Kids Movie Club | `5db0ad56edc89300090d2ebb` | 497 | 1 gaps |
-| Camp Spoopy | `6a1610bebdf296985fd95603-6164a963766ab4f9f57e81b1` | 400 | 3 gaps |
-| Camp Spoopy (576p) | `CampSpoopy.us@SD` | 400 | 3 gaps |
-| 123GO! | `6a1610bebdf296985fd95603-63eecb32ac23d1ee072087cb` | 22 | 1 gaps |
+| My Little Pony | `US2900011CJ` | 1125 | 1 gaps |
+| Ninja Kidz | `US2200007QG` | 1122 | 1 gaps |
+| Teletubbies | `USBD3500015R5` | 1121 | 1 gaps |
+| Sesame Street | `US3600009PP` | 1107 | 1 gaps |
+| pocket.watch Game-On | `USBD12000153A` | 1107 | 1 gaps |
+| Moonbug | `USBB11000015Q` | 1104 | 1 gaps |
+| Strawberry Shortcake | `USBC4400012QS` | 1077 | 1 gaps |
+| Toon Goggles | `USBB1900004J9` | 1077 | 1 gaps |
+| Slugterra | `USBD33000180S` | 1067 | 1 gaps |
+| Sensical Makers | `USBD3300017XB` | 1047 | 1 gaps |
+| The LEGO Channel | `USBA2300001S8` | 854 | 1 gaps |
+| 90's Kids | `6452c814939a590008567a3b` | 565 | 1 gaps |
+| 90s Kids TV 2 | `6452c77ed3fdde00080eb3a8` | 565 | 1 gaps |
+| Nick Jr. Pluto TV | `5ca6748a37b88b269472dad9` | 560 | 1 gaps |
+| Nickelodeon Pluto TV | `5ca673e0d0bd6c2689c94ce3` | 557 | 1 gaps |
+| iCarly TV | `6450209d939a5900084dba1d` | 554 | 1 gaps |
+| Family Ties | `5f77939a630f530007dde654` | 552 | 1 gaps |
+| Go Go Gadget! | `667f3852efa2a10008e1e514` | 552 | 1 gaps |
+| Pokémon | `6675c7868768aa0008d7f1c7` | 552 | 1 gaps |
+| Baby Shark TV | `60faffc3fbbc120007fc4376` | 551 | 1 gaps |
+| TOTALLY TURTLES | `5d0c16d686454ead733d08f8` | 551 | 1 gaps |
+| Peppa Pig | `5d14fb6c84dd37df3b4290c5` | 550 | 1 gaps |
+| LEGO Kids TV | `60fb01a24795a6000762fe83` | 549 | 1 gaps |
+| Little Stars Universe | `51c75f7bb6f26ba1cd00002f` | 549 | 1 gaps |
+| Dora TV | `6a70da97a4bf6cded4fdaf53` | 546 | 1 gaps |
+| Garfield and Friends | `60faf9ddfcc1f200070a5932` | 545 | 1 gaps |
+| Strawberry Shortcake and Friends | `667f393836a2f90008fd17c0` | 545 | 1 gaps |
+| Mister Rogers' Neighborhood | `65e23f340d4561000821540d` | 544 | 1 gaps |
+| Paw Patrol Holiday Fireplace | `6afb376f5db95e3dacdebad9` | 543 | 1 gaps |
+| Y2Kids TV | `56171fafada51f8004c4b40f` | 541 | 1 gaps |
+| Black Family Sitcoms | `686d61503484d6073283059d` | 537 | 1 gaps |
+| Kartoon Channel! | `60fb040d4795a6000762fe8f` | 537 | 1 gaps |
+| The Addams Family | `5d81607ab737153ea3c1c80e` | 537 | 1 gaps |
+| Ryan and Friends | `5fb584b7613a31000789de5a` | 507 | 1 gaps |
+| Kids Movie Club | `5db0ad56edc89300090d2ebb` | 488 | 1 gaps |
+| F is for Family | `6a1610bebdf296985fd95603-6b18ea6265d0dd4bd8e349f1` | 362 | 2 gaps |
+| Camp Spoopy | `6a1610bebdf296985fd95603-6164a963766ab4f9f57e81b1` | 360 | 1 gaps |
+| Camp Spoopy (576p) | `CampSpoopy.us@SD` | 360 | 1 gaps |
 
 ### Reality (88 incomplete)
 
@@ -670,92 +669,92 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Nosey (1080p) | `Nosey.us@US` | 1440 | no upcoming listings |
 | Pluto TV Wipeout | `PlutoTVWipeout.us@SD` | 1440 | no upcoming listings |
 | truTV West (720p) [Geo-blocked] | `truTV.us@West` | 1440 | no upcoming listings |
-| DangerTV | `USAJ3504708A` | 1139 | 1 gaps |
-| All-Out Reality | `USBB4400016F9` | 1138 | 1 gaps |
-| The Hills/Laguna Beach | `US3900011JQ` | 1130 | 1 gaps |
-| Hell's Kitchen | `USBB2900002Z7` | 1126 | 1 gaps |
-| Dr. Phil | `6a1610bebdf296985fd95603-66e4cbef38de9754b6b13e90` | 1124 | 2 gaps |
-| Scare Tactics | `US3100003QO` | 1124 | 1 gaps |
-| A&E Alaska State Troopers | `US1900023QQ` | 1122 | 1 gaps |
-| Caught on Tape | `US700007CV` | 1122 | 1 gaps |
-| Duck Dynasty | `USBC4400002GF` | 1122 | 1 gaps |
-| Storage Wars: LA | `USBD1700006T2` | 1120 | 1 gaps |
-| Bondi Rescue | `US2900010UT` | 1119 | 1 gaps |
-| Life Below Zero | `US4100033DZ` | 1118 | 1 gaps |
-| Pawn Stars | `US300003S3` | 1117 | 1 gaps |
-| Road Renegades | `US700002ZB` | 1117 | 1 gaps |
-| Dallas Cowboys Cheer | `USBA300004TE` | 1115 | 1 gaps |
-| E! Keeping Up | `US18000133I` | 1114 | 1 gaps |
-| Challenge Accepted | `US2100006EH` | 1113 | 1 gaps |
-| Fear Factor | `USBB2300002Q6` | 1110 | 1 gaps |
-| Fear Factor (1080p) | `FearFactor.us@US` | 1110 | 1 gaps |
-| All Weddings We TV | `USBD1200005XR` | 1108 | 1 gaps |
-| IRONBOAR | `USBA300022JX` | 1100 | 1 gaps |
-| Perform | `USBB520002604` | 1096 | 1 gaps |
-| RIG TV | `US4500001DM` | 1094 | 1 gaps |
-| Ice Road Truckers | `USBB520002173` | 1093 | 1 gaps |
-| Wipeout Xtra | `USBB4400018LR` | 1093 | 1 gaps |
-| Mountain Men | `USBD17000051M` | 1092 | 1 gaps |
-| Ax Men | `USBB5200020Z0` | 1091 | 1 gaps |
-| Forged In Fire | `USBD2700014QW` | 1091 | 1 gaps |
-| Hoarders by A&E | `USBD4200009Y4` | 1091 | 1 gaps |
-| Little Women: LA | `USBD170000771` | 1091 | 1 gaps |
-| Swamp People | `USBD2700013UK` | 1091 | 1 gaps |
-| Bring It! | `USBD17000040J` | 1090 | 1 gaps |
-| Dance Moms | `USBC3900021HS` | 1090 | 1 gaps |
-| Intervention by A&E | `USBD3500040WX` | 1089 | 1 gaps |
-| Kitchen Nightmares | `USBA3000042O6` | 1088 | 1 gaps |
-| CJ ENM K-Reality | `USBB2900001P9` | 1081 | 1 gaps |
-| American Ninja Warrior | `US19000017A` | 1077 | 1 gaps |
-| Matched Married Meet | `USBC440000193` | 1040 | 1 gaps |
-| America's Got Talent | `US3500006VF` | 1025 | 1 gaps |
-| Bad Girls Club | `654932fa4d6d8f00084c4723` | 556 | 1 gaps |
-| Storage Wars by A&E | `6887aaf4e3703b7d42b71a1e` | 556 | 1 gaps |
-| Extreme Expeditions | `6ad7a07e13fe741bc260bfe0` | 549 | 1 gaps |
-| Ghost Hunters | `64e561a4354251000823a0e0` | 545 | 1 gaps |
-| Pluto TV Lives | `5d8beeb39b5d5d5f8c672530` | 545 | 1 gaps |
-| The Challenge | `5d48685da7e9f476aa8a1888` | 545 | 1 gaps |
-| Warner Bros. TV Say Yes to the Dress | `6532e8342cf13100083b404c` | 544 | 1 gaps |
-| Survive or Die | `6ad7a6a1e341f17f18909399` | 538 | 1 gaps |
-| Dating Disasters | `651f239d9c7aeb0008286823` | 530 | 1 gaps |
-| Dog the Bounty Hunter | `5bee1a7359ee03633e780238` | 530 | 1 gaps |
-| Pluto TV Backcountry | `5cabdf1437b88b26947346b2` | 530 | 1 gaps |
-| Pluto TV Cars | `5812b3a4249444e05d09cc46` | 530 | 1 gaps |
-| Pluto TV Competition | `603fde9026ecbf0007752c2c` | 530 | 1 gaps |
-| Pluto TV Reality | `5d8bf0b06d2d855ee15115e3` | 530 | 1 gaps |
-| Spike Pluto TV | `5812bcc8237a6ff45d16c407` | 530 | 1 gaps |
-| Dr. G: Medical Examiner | `6aeb692ff2095818bac4db50` | 528 | 1 gaps |
-| UnXplained Zone | `656538f8954b020008d389db` | 526 | 1 gaps |
+| A&E Alaska State Troopers | `US1900023QQ` | 1147 | 1 gaps |
+| Bondi Rescue | `US2900010UT` | 1146 | 1 gaps |
+| RIG TV | `US4500001DM` | 1145 | 1 gaps |
+| All-Out Reality | `USBB4400016F9` | 1144 | 1 gaps |
+| E! Keeping Up | `US18000133I` | 1141 | 1 gaps |
+| All Weddings We TV | `USBD1200005XR` | 1139 | 1 gaps |
+| Fear Factor | `USBB2300002Q6` | 1139 | 1 gaps |
+| Fear Factor (1080p) | `FearFactor.us@US` | 1139 | 1 gaps |
+| Scare Tactics | `US3100003QO` | 1139 | 1 gaps |
+| The Hills/Laguna Beach | `US3900011JQ` | 1137 | 1 gaps |
+| IRONBOAR | `USBA300022JX` | 1135 | 1 gaps |
+| Storage Wars: LA | `USBD1700006T2` | 1130 | 1 gaps |
+| Duck Dynasty | `USBC4400002GF` | 1129 | 1 gaps |
+| Caught on Tape | `US700007CV` | 1128 | 1 gaps |
+| Matched Married Meet | `USBC440000193` | 1125 | 1 gaps |
+| Kitchen Nightmares | `USBA3000042O6` | 1124 | 1 gaps |
+| Road Renegades | `US700002ZB` | 1124 | 1 gaps |
+| American Ninja Warrior | `US19000017A` | 1122 | 1 gaps |
+| Dallas Cowboys Cheer | `USBA300004TE` | 1122 | 1 gaps |
+| Hell's Kitchen | `USBB2900002Z7` | 1119 | 1 gaps |
+| CJ ENM K-Reality | `USBB2900001P9` | 1116 | 1 gaps |
+| Challenge Accepted | `US2100006EH` | 1115 | 1 gaps |
+| DangerTV | `USAJ3504708A` | 1108 | 1 gaps |
+| America's Got Talent | `US3500006VF` | 1105 | 1 gaps |
+| Perform | `USBB520002604` | 1101 | 1 gaps |
+| Forged In Fire | `USBD2700014QW` | 1100 | 1 gaps |
+| Mountain Men | `USBD17000051M` | 1100 | 1 gaps |
+| Pawn Stars | `US300003S3` | 1100 | 1 gaps |
+| Hoarders by A&E | `USBD4200009Y4` | 1099 | 1 gaps |
+| Ax Men | `USBB5200020Z0` | 1098 | 1 gaps |
+| Bring It! | `USBD17000040J` | 1098 | 1 gaps |
+| Dance Moms | `USBC3900021HS` | 1098 | 1 gaps |
+| Ice Road Truckers | `USBB520002173` | 1098 | 1 gaps |
+| Intervention by A&E | `USBD3500040WX` | 1098 | 1 gaps |
+| Little Women: LA | `USBD170000771` | 1098 | 1 gaps |
+| Swamp People | `USBD2700013UK` | 1098 | 1 gaps |
+| Life Below Zero | `US4100033DZ` | 1097 | 1 gaps |
+| Wipeout Xtra | `USBB4400018LR` | 1086 | 1 gaps |
+| Dr. Phil | `6a1610bebdf296985fd95603-66e4cbef38de9754b6b13e90` | 654 | 2 gaps |
+| Warner Bros. TV Say Yes to the Dress | `6532e8342cf13100083b404c` | 566 | 1 gaps |
+| World of Love Island | `69699b6d23ea437206f4a036` | 566 | 1 gaps |
+| All Reality WE tv | `5e82530945600e0007ca076c` | 565 | 1 gaps |
+| Survive or Die | `6ad7a6a1e341f17f18909399` | 565 | 1 gaps |
+| Project Runway | `68757c60552299d2b080eab6` | 560 | 1 gaps |
+| Ghost Hunters | `64e561a4354251000823a0e0` | 552 | 1 gaps |
+| Pluto TV Lives | `5d8beeb39b5d5d5f8c672530` | 552 | 1 gaps |
+| Extreme Expeditions | `6ad7a07e13fe741bc260bfe0` | 550 | 1 gaps |
+| Storage Wars by A&E | `6887aaf4e3703b7d42b71a1e` | 550 | 1 gaps |
+| Real Housewives Vault | `6549316d2c1d330008631496` | 547 | 1 gaps |
+| Strangely Addicting | `6ad7a903a4021a92c795cced` | 544 | 1 gaps |
+| Wicked Tuna | `686c2677ed17cf4c900a496d` | 543 | 1 gaps |
+| Dr. G: Medical Examiner | `6aeb692ff2095818bac4db50` | 540 | 1 gaps |
+| America's Next Top Model | `68757c45759366af05b3b199` | 537 | 1 gaps |
+| Dog the Bounty Hunter | `5bee1a7359ee03633e780238` | 537 | 1 gaps |
+| Pluto TV Backcountry | `5cabdf1437b88b26947346b2` | 537 | 1 gaps |
+| Pluto TV Cars | `5812b3a4249444e05d09cc46` | 537 | 1 gaps |
+| Pluto TV Competition | `603fde9026ecbf0007752c2c` | 537 | 1 gaps |
+| Pluto TV Reality | `5d8bf0b06d2d855ee15115e3` | 537 | 1 gaps |
+| Spike Pluto TV | `5812bcc8237a6ff45d16c407` | 537 | 1 gaps |
+| The Amazing Race | `5f21e8a6e2f12b000755afdb` | 537 | 1 gaps |
+| The Challenge | `5d48685da7e9f476aa8a1888` | 537 | 1 gaps |
+| UnXplained Zone | `656538f8954b020008d389db` | 536 | 1 gaps |
+| Top Gear | `636adc255bcf470007d6e0e2` | 530 | 1 gaps |
+| A&E’s Alaska State Troopers | `6aab1ea02cfd341eb5036c5a` | 526 | 1 gaps |
+| Million Dollar Listing Vault | `6549322e53fc97000838febc` | 526 | 1 gaps |
+| Untold Stories of the ER | `6aeb6861a0c7adad77b5fa63` | 526 | 1 gaps |
 | Bravo Vault | `6549310a53fc97000838fcc9` | 525 | 1 gaps |
-| A&E’s Alaska State Troopers | `6aab1ea02cfd341eb5036c5a` | 524 | 1 gaps |
-| Top Gear | `636adc255bcf470007d6e0e2` | 524 | 1 gaps |
-| Real Housewives Vault | `6549316d2c1d330008631496` | 521 | 1 gaps |
-| Strangely Addicting | `6ad7a903a4021a92c795cced` | 521 | 1 gaps |
-| Million Dollar Listing Vault | `6549322e53fc97000838febc` | 520 | 1 gaps |
-| World of Love Island | `69699b6d23ea437206f4a036` | 520 | 1 gaps |
-| Project Runway | `68757c60552299d2b080eab6` | 519 | 1 gaps |
-| Untold Stories of the ER | `6aeb6861a0c7adad77b5fa63` | 519 | 1 gaps |
-| America's Next Top Model | `68757c45759366af05b3b199` | 515 | 1 gaps |
-| DCC: Making the Team | `5d40855b3fb0855028c99b6f` | 515 | 1 gaps |
-| Jersey Shore | `609bfa51fbecc1000733152e` | 515 | 1 gaps |
-| Teen Mom | `6127e12ed140e900077e7b6f` | 515 | 1 gaps |
-| All Reality WE tv | `5e82530945600e0007ca076c` | 510 | 1 gaps |
-| Wicked Tuna | `686c2677ed17cf4c900a496d` | 510 | 1 gaps |
-| Bar Rescue | `60a3d889a5b3690008dc7fe8` | 500 | 1 gaps |
-| Big Brother | `6661f11a41af6400080e90d8` | 500 | 1 gaps |
-| Black Ink Crew | `5d51e2bceca5b4b2c0e06c50` | 500 | 1 gaps |
-| Car Chase | `65244c403fd33c0008ffff31` | 500 | 1 gaps |
-| Cheaters | `627d355aa95efd00077afcc7` | 500 | 1 gaps |
-| Gordon Ramsay's Hell's Kitchen | `5b4e99f4423e067bd6df6903` | 500 | 1 gaps |
-| Ink Master | `60807fd5db701400078219c2` | 500 | 1 gaps |
-| Spike Outdoors | `5c393cad2de254456f7ef8c2` | 500 | 1 gaps |
-| Tough Jobs | `65c69bf23ef47d0008583967` | 500 | 1 gaps |
-| Matched Married Meet by Lifetime | `6887a86be3703b7d42b3eca3` | 476 | 1 gaps |
-| Survivor | `5f21e7b24744c60007c1f6fc` | 470 | 1 gaps |
-| The Amazing Race | `5f21e8a6e2f12b000755afdb` | 440 | 1 gaps |
-| Don't Tell The Bride | `6a1610bebdf296985fd95603-635847d0d3a668f1cafc1f9d` | 373 | 4 gaps |
+| Big Brother | `6661f11a41af6400080e90d8` | 522 | 1 gaps |
+| DCC: Making the Team | `5d40855b3fb0855028c99b6f` | 522 | 1 gaps |
+| Dating Disasters | `651f239d9c7aeb0008286823` | 522 | 1 gaps |
+| Gordon Ramsay's Hell's Kitchen | `5b4e99f4423e067bd6df6903` | 522 | 1 gaps |
+| Jersey Shore | `609bfa51fbecc1000733152e` | 522 | 1 gaps |
+| Teen Mom | `6127e12ed140e900077e7b6f` | 522 | 1 gaps |
+| Bad Girls Club | `654932fa4d6d8f00084c4723` | 518 | 1 gaps |
+| Bar Rescue | `60a3d889a5b3690008dc7fe8` | 507 | 1 gaps |
+| Black Ink Crew | `5d51e2bceca5b4b2c0e06c50` | 507 | 1 gaps |
+| Car Chase | `65244c403fd33c0008ffff31` | 507 | 1 gaps |
+| Cheaters | `627d355aa95efd00077afcc7` | 507 | 1 gaps |
+| Ink Master | `60807fd5db701400078219c2` | 507 | 1 gaps |
+| Spike Outdoors | `5c393cad2de254456f7ef8c2` | 507 | 1 gaps |
+| Survivor | `5f21e7b24744c60007c1f6fc` | 507 | 1 gaps |
+| Tough Jobs | `65c69bf23ef47d0008583967` | 507 | 1 gaps |
+| Matched Married Meet by Lifetime | `6887a86be3703b7d42b3eca3` | 482 | 1 gaps |
+| Don't Tell The Bride | `6a1610bebdf296985fd95603-635847d0d3a668f1cafc1f9d` | 238 | 3 gaps |
 
-### Documentary (81 incomplete)
+### Documentary (79 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -764,7 +763,6 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | BUTV10 (1080p) [Not 24/7] | `BUTV10.us@SD` | 1440 | no upcoming listings |
 | CVC Education (480p) | `CVCEducation.us@SD` | 1440 | no upcoming listings |
 | Create (1080p) | `Create.us@SD` | 1440 | no upcoming listings |
-| DKN (1080p) | `DKN.us@SD` | 1440 | no upcoming listings |
 | DerryTV 23 (720p) | `DerryTV23.us@SD` | 1440 | no upcoming listings |
 | Discovery Science (United States) (1080p) | `DiscoveryScience.us@SD` | 1440 | no upcoming listings |
 | Discovery Turbo (United States) (720p) | `DiscoveryTurbo.us@SD` | 1440 | no upcoming listings |
@@ -784,62 +782,61 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | TVS Hollywood History (582p) | `TVSHollywoodHistory.us@SD` | 1440 | no upcoming listings |
 | The Nest (1080p) | `TheNest.us@SD` | 1440 | no upcoming listings |
 | UCTV (720p) [Not 24/7] | `UCTV.us@SD` | 1440 | no upcoming listings |
-| Danger TV (1080p) | `DangerTV.us@SD` | 1139 | 1 gaps |
-| Modern Marvels Presented by History | `USBB5200025DO` | 1137 | 1 gaps |
-| Samsung Wild Life | `USBA3000043LH` | 1137 | 1 gaps |
-| Samsung Wildlife (720p) [Geo-blocked] | `SamsungWildlife.us@SD` | 1137 | 1 gaps |
-| The Yorkshire Vet | `US5000051IN` | 1136 | 1 gaps |
-| Xtreme Outdoor Presented by HISTORY | `USAK3508706A` | 1136 | 1 gaps |
-| Brave Wilderness | `US2100010AB` | 1135 | 1 gaps |
-| Dog Whisperer | `US3400001FX` | 1130 | 1 gaps |
-| Rovr Pets | `USBC2400024FN` | 1130 | 1 gaps |
-| WildEarth | `US3800007CR` | 1130 | 1 gaps |
-| PBS Food | `US13000081O` | 1128 | 1 gaps |
-| Xplore | `USBC2100008DP` | 1128 | 1 gaps |
-| Lucky Dog | `USBA3000044BJ` | 1124 | 1 gaps |
-| Lucky Dog (720p) | `LuckyDog.us@SD` | 1124 | 1 gaps |
-| The Jack Hanna Channel | `USBC2100009GT` | 1121 | 1 gaps |
-| Alone By History | `USBD27000156I` | 1118 | 1 gaps |
-| Love Pets | `US300065DB` | 1114 | 1 gaps |
-| InWonder | `USBA300023G8` | 1111 | 1 gaps |
-| MagellanTV Wildest | `USAJ340000677` | 1105 | 1 gaps |
-| PBS Travel | `US1300005MK` | 1105 | 1 gaps |
-| The Incredible Dr. Pol | `US4100031FK` | 1105 | 1 gaps |
-| History & Warfare Now | `USBD1200009JI` | 1104 | 1 gaps |
-| StarTalk | `US52000010Y` | 1103 | 1 gaps |
-| Love Nature 4K | `USBA3400003IP` | 1100 | 1 gaps |
-| Mark Rober TV | `US2000010PO` | 1100 | 1 gaps |
-| Universe: Mysteries Solved | `US900001CX` | 1093 | 1 gaps |
-| American Pickers by History | `USBD3500041ZF` | 1092 | 1 gaps |
-| Military Heroes | `USBC39000204J` | 1092 | 1 gaps |
-| History 365 | `USBD35000428O` | 1091 | 1 gaps |
+| Brave Wilderness | `US2100010AB` | 1145 | 1 gaps |
+| Xplore | `USBC2100008DP` | 1145 | 1 gaps |
+| Samsung Wild Life | `USBA3000043LH` | 1142 | 1 gaps |
+| Samsung Wildlife (720p) [Geo-blocked] | `SamsungWildlife.us@SD` | 1142 | 1 gaps |
+| The Jack Hanna Channel | `USBC2100009GT` | 1142 | 1 gaps |
+| The Yorkshire Vet | `US5000051IN` | 1142 | 1 gaps |
+| Lucky Dog | `USBA3000044BJ` | 1141 | 1 gaps |
+| Lucky Dog (720p) | `LuckyDog.us@SD` | 1141 | 1 gaps |
+| Xtreme Outdoor Presented by HISTORY | `USAK3508706A` | 1140 | 1 gaps |
+| WildEarth | `US3800007CR` | 1137 | 1 gaps |
+| Rovr Pets | `USBC2400024FN` | 1131 | 1 gaps |
+| PBS Food | `US13000081O` | 1130 | 1 gaps |
+| The Incredible Dr. Pol | `US4100031FK` | 1124 | 1 gaps |
+| History & Warfare Now | `USBD1200009JI` | 1118 | 1 gaps |
+| PBS Travel | `US1300005MK` | 1110 | 1 gaps |
+| Danger TV (1080p) | `DangerTV.us@SD` | 1108 | 1 gaps |
+| Love Pets | `US300065DB` | 1108 | 1 gaps |
+| Dog Whisperer | `US3400001FX` | 1107 | 1 gaps |
+| Mark Rober TV | `US2000010PO` | 1107 | 1 gaps |
+| Modern Marvels Presented by History | `USBB5200025DO` | 1101 | 1 gaps |
+| Alone By History | `USBD27000156I` | 1100 | 1 gaps |
+| History 365 | `USBD35000428O` | 1100 | 1 gaps |
+| American Pickers by History | `USBD3500041ZF` | 1099 | 1 gaps |
+| Universe: Mysteries Solved | `US900001CX` | 1099 | 1 gaps |
+| InWonder | `USBA300023G8` | 1094 | 1 gaps |
+| Love Nature 4K | `USBA3400003IP` | 1092 | 1 gaps |
+| MagellanTV Wildest | `USAJ340000677` | 1090 | 1 gaps |
+| Military Heroes | `USBC39000204J` | 1074 | 1 gaps |
+| StarTalk | `US52000010Y` | 1047 | 1 gaps |
 | Ax Men by History | `6a1610bebdf296985fd95603-63c1ec0e0aa23f984207af82` | 1029 | 2 gaps |
-| Pluto TV Military | `5bb3fea0f711fd76340eebff` | 560 | 1 gaps |
-| 60 Minutes | `66b646f9cd0d3100086af83c` | 558 | 1 gaps |
-| Pawn Stars Plus by History | `6aab1f18c349e6a78bb489ad` | 553 | 1 gaps |
-| Torque by History | `6aab1ef220ec28a21adca712` | 552 | 1 gaps |
-| How To | `6ad7a1a6887970b5070d3994` | 550 | 1 gaps |
-| BBC Earth | `656535fc2c46f30008870fae` | 534 | 1 gaps |
-| MythBusters | `66e0b4866ad04d0008fff4d8` | 532 | 1 gaps |
-| Pluto TV Science | `563a970aa1a1f7fe7c9daad7` | 530 | 1 gaps |
-| American Pickers Plus by History | `6565413e4261ca0008215320` | 528 | 1 gaps |
-| Modern Marvels by HISTORY | `65775d29dfed030008cb3db2` | 527 | 1 gaps |
-| Dinos 24/7 | `673bf05ddaad7f0008ac7a5c` | 526 | 1 gaps |
-| Mayday: Air Disaster | `64d2b6bf9b414d0008187d83` | 525 | 1 gaps |
-| The Pet Collective | `5bb1ad55268cae539bcedb08` | 525 | 1 gaps |
-| Mysterious Worlds | `6ad7a32a91d45be5658a50fa` | 521 | 1 gaps |
-| Pluto TV History | `5a4d35dfa5c02e717a234f86` | 517 | 1 gaps |
-| PBS Antiques Roadshow | `636c2b3c55d2e700074105c4` | 507 | 1 gaps |
-| PBS Nature | `640a64bd73e013000893d4e0` | 503 | 1 gaps |
-| Dog Whisperer with Cesar Millan | `664fd48894d5580008e45e7c` | 500 | 1 gaps |
-| Naturescape | `5812bd9f249444e05d09cc4e` | 500 | 1 gaps |
-| Smithsonian Channel Selects | `5f21ea08007a49000762d349` | 500 | 1 gaps |
-| Xtreme Outdoor by HISTORY | `6000a6f4c3f8550008fc9b91` | 500 | 1 gaps |
-| True History (720p) | `TrueHistory.us@SD` | 480 | 2 gaps |
-| EarthXtra | `6a1610bebdf296985fd95603-65f0cae2046e6131ecc3183f` | 456 | 2 gaps |
-| Popular Science (1080p) [Geo-blocked] | `PopularScience.us@SD` | 381 | 1 gaps |
-| Love Nature | `66df8a29b25d2b0008fc5fe0` | 320 | 1 gaps |
-| Extreme Jobs | `6a1610bebdf296985fd95603-690ce1d0718f73527d832927` | 78 | 1 gaps |
+| Pluto TV Military | `5bb3fea0f711fd76340eebff` | 567 | 1 gaps |
+| 60 Minutes | `66b646f9cd0d3100086af83c` | 565 | 1 gaps |
+| Pawn Stars Plus by History | `6aab1f18c349e6a78bb489ad` | 561 | 1 gaps |
+| How To | `6ad7a1a6887970b5070d3994` | 551 | 1 gaps |
+| Dinos 24/7 | `673bf05ddaad7f0008ac7a5c` | 550 | 1 gaps |
+| Mysterious Worlds | `6ad7a32a91d45be5658a50fa` | 547 | 1 gaps |
+| Love Nature | `66df8a29b25d2b0008fc5fe0` | 541 | 1 gaps |
+| Modern Marvels by HISTORY | `65775d29dfed030008cb3db2` | 538 | 1 gaps |
+| PBS Antiques Roadshow | `636c2b3c55d2e700074105c4` | 537 | 1 gaps |
+| Pluto TV Science | `563a970aa1a1f7fe7c9daad7` | 537 | 1 gaps |
+| PBS Nature | `640a64bd73e013000893d4e0` | 536 | 1 gaps |
+| Mayday: Air Disaster | `64d2b6bf9b414d0008187d83` | 532 | 1 gaps |
+| Torque by History | `6aab1ef220ec28a21adca712` | 532 | 1 gaps |
+| American Pickers Plus by History | `6565413e4261ca0008215320` | 531 | 1 gaps |
+| Pluto TV History | `5a4d35dfa5c02e717a234f86` | 524 | 1 gaps |
+| The Pet Collective | `5bb1ad55268cae539bcedb08` | 524 | 1 gaps |
+| MythBusters | `66e0b4866ad04d0008fff4d8` | 523 | 1 gaps |
+| BBC Earth | `656535fc2c46f30008870fae` | 512 | 1 gaps |
+| Dog Whisperer with Cesar Millan | `664fd48894d5580008e45e7c` | 507 | 1 gaps |
+| Naturescape | `5812bd9f249444e05d09cc4e` | 507 | 1 gaps |
+| Smithsonian Channel Selects | `5f21ea08007a49000762d349` | 507 | 1 gaps |
+| Xtreme Outdoor by HISTORY | `6000a6f4c3f8550008fc9b91` | 507 | 1 gaps |
+| Extreme Jobs | `6a1610bebdf296985fd95603-690ce1d0718f73527d832927` | 487 | 3 gaps |
+| True History (720p) | `TrueHistory.us@SD` | 453 | 1 gaps |
+| EarthXtra | `6a1610bebdf296985fd95603-65f0cae2046e6131ecc3183f` | 404 | 1 gaps |
 
 ### Music (78 incomplete)
 
@@ -869,60 +866,60 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Classic Rock | `6a1610bebdf296985fd95603-61aaa0cc784a2161d3caf7ff` | 1380 | 2 gaps |
 | Easy Listening | `6a1610bebdf296985fd95603-62ee76b5271f393d2d9f709a` | 1380 | 2 gaps |
 | Euro Hits | `6a1610bebdf296985fd95603-62ee74af52f7d73061eec491` | 1380 | 2 gaps |
-| Operation Repo | `USBC6000219D` | 1119 | 1 gaps |
-| NEW KPOP | `USAJ3000013FJ` | 1108 | 1 gaps |
-| Stingray Movie Music | `US4700003DP` | 1100 | 1 gaps |
-| Vevo 2010s | `USBD120002431` | 1100 | 1 gaps |
-| Vevo Country Rewind | `US400006630` | 1100 | 1 gaps |
-| Vevo Hip Hop (1080p) | `VevoHipHop.us@SD` | 1100 | 1 gaps |
-| Vevo Hip-Hop | `USBC3600002EK` | 1100 | 1 gaps |
-| XITE 80s Flashback | `USBB320000647` | 1100 | 1 gaps |
-| Qello Concerts by Stingray | `USBD3500024YB` | 1096 | 1 gaps |
-| Stingray Classica | `USBD350002623` | 1061 | 1 gaps |
-| CJ ENM K-POP | `US39000038W` | 1058 | 1 gaps |
-| SMTOWN | `US10000135V` | 1058 | 1 gaps |
-| Stingray Classic Rock | `USBD35000180U` | 1040 | 1 gaps |
-| Stingray Country Greats | `US4700005EA` | 1040 | 1 gaps |
-| Stingray Easy Listening | `USBD3500011J3` | 1040 | 1 gaps |
-| Stingray Euro Hits | `US4700002UF` | 1040 | 1 gaps |
-| Stingray Flashback 70s | `USBD3500008IJ` | 1040 | 1 gaps |
-| Stingray Hip Hop | `USBD3500010MT` | 1040 | 1 gaps |
-| Stingray Jukebox Oldies | `US4700006XL` | 1040 | 1 gaps |
-| Stingray Nothin' But 90s | `USBD35000149S` | 1040 | 1 gaps |
-| Stingray Remember the 80s | `USBD3300022QK` | 1040 | 1 gaps |
-| Stingray Smooth Jazz | `USBD35000128A` | 1040 | 1 gaps |
-| Stingray Soft Hits | `US4700007GV` | 1040 | 1 gaps |
-| Stingray Today's K-Pop | `USBD3500016NH` | 1040 | 1 gaps |
-| XITE 90s Throwback | `USBB3200007AK` | 1040 | 1 gaps |
-| XITE Celebrates | `USBD350003932` | 1040 | 1 gaps |
-| XITE Country Today | `USBD3300006O3` | 1040 | 1 gaps |
-| XITE Hits | `USBD3300004RH` | 1040 | 1 gaps |
-| XITE R&B Classic Jams | `USBD330000948` | 1040 | 1 gaps |
-| XITE Reggae Vibes | `US4600008JA` | 920 | 1 gaps |
-| VH1 Queens of Reality | `66abefe5d2d50d00082c7d12` | 545 | 1 gaps |
-| CMT Equal Play | `5f68f53eb1e5800007390bf8` | 500 | 1 gaps |
-| Love & Hip Hop | `5d51ddf0369acdb278dfb05e` | 500 | 1 gaps |
-| MTV Biggest Pop | `5d14fd1a252d35decbc4080c` | 500 | 1 gaps |
-| MTV Pluto TV | `5ca672f515a62078d2ec0ad2` | 500 | 1 gaps |
-| MTV Spankin' New | `5d14fdb8ca91eedee1633117` | 500 | 1 gaps |
-| Stingray DJAZZ | `696689d13b9ce349c9be3a18` | 500 | 1 gaps |
-| TikTok Radio | `69445a9a78c0c45b6c9aa8b9` | 500 | 1 gaps |
-| Vevo '90s | `5fd7bb1f86d94a000796e2c2` | 500 | 1 gaps |
-| Vevo 2K | `5fd7bca3e0a4ee0007a38e8c` | 500 | 1 gaps |
-| Vevo Pop | `5d93b635b43dd1a399b39eee` | 500 | 1 gaps |
-| Vevo R&B | `5da0d83f66c9700009b96d0e` | 500 | 1 gaps |
-| Vevo Rock | `61d4b38226b8a50007fe03a6` | 500 | 1 gaps |
-| Vevo True School Hip-Hop | `61d4c2817a823d00070ba53e` | 500 | 1 gaps |
-| Yo! MTV | `5d14fc31252d35decbc4080b` | 500 | 1 gaps |
-| Classica | `5f779951372da90007fd45e8` | 485 | 1 gaps |
-| Live Music | `5873fc21cad696fb37aa9054` | 484 | 1 gaps |
-| Qello Concerts | `696998915a0ae9e1b563f0c6` | 483 | 1 gaps |
-| Vevo '70s | `5f32f26bcd8aea00071240e5` | 440 | 1 gaps |
-| Vevo '80s | `5fd7b8bf927e090007685853` | 440 | 1 gaps |
-| Vevo Country | `5da0d75e84830900098a1ea0` | 440 | 1 gaps |
-| ZenLIFE by Stingray | `696998dfa2b623e8b20125a3` | 440 | 1 gaps |
-| XITE Classic Country | `623b92a2ccefed0007b1db48` | 320 | 1 gaps |
-| XITE Rock x Metal | `623a1b5188ecdc0007c9ef5a` | 320 | 1 gaps |
+| CJ ENM K-POP | `US39000038W` | 1145 | 1 gaps |
+| Qello Concerts by Stingray | `USBD3500024YB` | 1145 | 1 gaps |
+| Operation Repo | `USBC6000219D` | 1140 | 1 gaps |
+| XITE Celebrates | `USBD350003932` | 1137 | 1 gaps |
+| Stingray Classica | `USBD350002623` | 1110 | 1 gaps |
+| Stingray Movie Music | `US4700003DP` | 1107 | 1 gaps |
+| Vevo 2010s | `USBD120002431` | 1107 | 1 gaps |
+| Vevo Country Rewind | `US400006630` | 1107 | 1 gaps |
+| Vevo Hip Hop (1080p) | `VevoHipHop.us@SD` | 1107 | 1 gaps |
+| Vevo Hip-Hop | `USBC3600002EK` | 1107 | 1 gaps |
+| XITE 80s Flashback | `USBB320000647` | 1107 | 1 gaps |
+| NEW KPOP | `USAJ3000013FJ` | 1097 | 1 gaps |
+| SMTOWN | `US10000135V` | 1066 | 1 gaps |
+| Stingray Classic Rock | `USBD35000180U` | 1047 | 1 gaps |
+| Stingray Country Greats | `US4700005EA` | 1047 | 1 gaps |
+| Stingray Easy Listening | `USBD3500011J3` | 1047 | 1 gaps |
+| Stingray Euro Hits | `US4700002UF` | 1047 | 1 gaps |
+| Stingray Flashback 70s | `USBD3500008IJ` | 1047 | 1 gaps |
+| Stingray Hip Hop | `USBD3500010MT` | 1047 | 1 gaps |
+| Stingray Jukebox Oldies | `US4700006XL` | 1047 | 1 gaps |
+| Stingray Nothin' But 90s | `USBD35000149S` | 1047 | 1 gaps |
+| Stingray Remember the 80s | `USBD3300022QK` | 1047 | 1 gaps |
+| Stingray Smooth Jazz | `USBD35000128A` | 1047 | 1 gaps |
+| Stingray Soft Hits | `US4700007GV` | 1047 | 1 gaps |
+| Stingray Today's K-Pop | `USBD3500016NH` | 1047 | 1 gaps |
+| XITE 90s Throwback | `USBB3200007AK` | 1047 | 1 gaps |
+| XITE Country Today | `USBD3300006O3` | 1047 | 1 gaps |
+| XITE Hits | `USBD3300004RH` | 1047 | 1 gaps |
+| XITE R&B Classic Jams | `USBD330000948` | 1047 | 1 gaps |
+| XITE Reggae Vibes | `US4600008JA` | 927 | 1 gaps |
+| VH1 Queens of Reality | `66abefe5d2d50d00082c7d12` | 552 | 1 gaps |
+| MTV Pluto TV | `5ca672f515a62078d2ec0ad2` | 537 | 1 gaps |
+| CMT Equal Play | `5f68f53eb1e5800007390bf8` | 507 | 1 gaps |
+| Love & Hip Hop | `5d51ddf0369acdb278dfb05e` | 507 | 1 gaps |
+| MTV Biggest Pop | `5d14fd1a252d35decbc4080c` | 507 | 1 gaps |
+| MTV Spankin' New | `5d14fdb8ca91eedee1633117` | 507 | 1 gaps |
+| Stingray DJAZZ | `696689d13b9ce349c9be3a18` | 507 | 1 gaps |
+| TikTok Radio | `69445a9a78c0c45b6c9aa8b9` | 507 | 1 gaps |
+| Vevo '90s | `5fd7bb1f86d94a000796e2c2` | 507 | 1 gaps |
+| Vevo 2K | `5fd7bca3e0a4ee0007a38e8c` | 507 | 1 gaps |
+| Vevo Pop | `5d93b635b43dd1a399b39eee` | 507 | 1 gaps |
+| Vevo R&B | `5da0d83f66c9700009b96d0e` | 507 | 1 gaps |
+| Vevo Rock | `61d4b38226b8a50007fe03a6` | 507 | 1 gaps |
+| Yo! MTV | `5d14fc31252d35decbc4080b` | 507 | 1 gaps |
+| ZenLIFE by Stingray | `696998dfa2b623e8b20125a3` | 507 | 1 gaps |
+| Live Music | `5873fc21cad696fb37aa9054` | 476 | 1 gaps |
+| Qello Concerts | `696998915a0ae9e1b563f0c6` | 463 | 1 gaps |
+| Vevo '70s | `5f32f26bcd8aea00071240e5` | 447 | 1 gaps |
+| Vevo '80s | `5fd7b8bf927e090007685853` | 447 | 1 gaps |
+| Vevo Country | `5da0d75e84830900098a1ea0` | 447 | 1 gaps |
+| Vevo True School Hip-Hop | `61d4c2817a823d00070ba53e` | 447 | 1 gaps |
+| Classica | `5f779951372da90007fd45e8` | 446 | 1 gaps |
+| XITE Classic Country | `623b92a2ccefed0007b1db48` | 327 | 1 gaps |
+| XITE Rock x Metal | `623a1b5188ecdc0007c9ef5a` | 327 | 1 gaps |
 
 ### News (78 incomplete)
 
@@ -970,42 +967,42 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | VoA TV (1080p) | `VoATV.us@SD` | 1440 | no upcoming listings |
 | VoA TV Persian (1080p) | `VoATVPersian.us@SD` | 1440 | no upcoming listings |
 | W14DK-D 14.2 (720p) | `W14DKD142.us@SD` | 1440 | no upcoming listings |
-| Euronews | `6a1610bebdf296985fd95603-60089d90f682a3002c348299` | 1327 | 7 gaps |
-| AccuWeather NOW | `US50000551O` | 1130 | 1 gaps |
-| Bloomberg Originals | `USAJ30000041W` | 1130 | 1 gaps |
-| Bloomberg Originals (1080p) | `BloombergOriginals.us@US` | 1130 | 1 gaps |
-| CBC News | `USBC4400003OU` | 1130 | 1 gaps |
-| Cheddar News | `USAJ3504714A` | 1130 | 1 gaps |
-| The Hill | `US3300008FX` | 1130 | 1 gaps |
-| HollyWire (720p) | `HollyWire.us@SD` | 1114 | 1 gaps |
-| The Daily Wire TV | `US1700030R0` | 1108 | 1 gaps |
-| Real America's Voice | `USBB1900002KF` | 1100 | 1 gaps |
-| Yahoo Finance | `USAJ4300005PJ` | 1100 | 1 gaps |
-| Yahoo! Finance (1080p) | `YahooFinance.us@SD` | 1100 | 1 gaps |
-| Business Insider | `US2400013TO` | 1099 | 1 gaps |
-| TYT Network | `USBA30002142` | 1070 | 1 gaps |
-| Scripps Sports Network | `US400221W2` | 1040 | 1 gaps |
-| CNN Originals | `66e0b4536ad04d0008fff4b2` | 531 | 1 gaps |
-| ABC News Live | `6508be683a0d700008c534e4` | 530 | 1 gaps |
-| BBC News | `65d92a8c8b24c80008e285c0` | 530 | 1 gaps |
-| CBS News 24/7 | `5a6b92f6e22a617379789618` | 530 | 1 gaps |
-| Sky News | `55b285cd2665de274553d66f` | 530 | 1 gaps |
-| CBS News Los Angeles | `5dc9b875e280c80009a8a44a` | 525 | 1 gaps |
-| America's Voice News | `5e1f7da4bc7d740009831259` | 500 | 1 gaps |
-| Blaze Live | `5e46fba0c43b0d00096e5ac1` | 500 | 1 gaps |
-| Bloomberg TV+ | `54ff7ba69222cb1c2624c584` | 500 | 1 gaps |
-| CBS News New York | `5dc9b8223687ff000936ed79` | 500 | 1 gaps |
-| CBS News Pittsburgh | `62cdcac1be7a970008781a64` | 500 | 1 gaps |
-| CNN HEADLINES | `5421f71da6af422839419cb3` | 500 | 1 gaps |
-| NBC News NOW | `5df97894467dfa00091c873c` | 500 | 1 gaps |
-| Newsmax2 | `55b179af994403942f3061d6` | 500 | 1 gaps |
-| OAN Plus | `5e7cf6c7b156d500078c5f44` | 500 | 1 gaps |
-| Scripps News | `5459795fc9f133a519bc0bef` | 500 | 1 gaps |
-| The First | `5d486acc34ceb37d3c458a64` | 500 | 1 gaps |
-| LiveNOW from FOX | `63d025db4e83e700086eaa96` | 440 | 1 gaps |
-| TODAY All Day | `5d695f7db53adf96b78e7ce3` | 320 | 1 gaps |
+| Euronews | `6a1610bebdf296985fd95603-60089d90f682a3002c348299` | 1329 | 8 gaps |
+| AccuWeather NOW | `US50000551O` | 1137 | 1 gaps |
+| Bloomberg Originals | `USAJ30000041W` | 1137 | 1 gaps |
+| Bloomberg Originals (1080p) | `BloombergOriginals.us@US` | 1137 | 1 gaps |
+| CBC News | `USBC4400003OU` | 1137 | 1 gaps |
+| Scripps Sports Network | `US400221W2` | 1137 | 1 gaps |
+| Business Insider | `US2400013TO` | 1122 | 1 gaps |
+| Real America's Voice | `USBB1900002KF` | 1107 | 1 gaps |
+| Yahoo Finance | `USAJ4300005PJ` | 1107 | 1 gaps |
+| Yahoo! Finance (1080p) | `YahooFinance.us@SD` | 1107 | 1 gaps |
+| TYT Network | `USBA30002142` | 1077 | 1 gaps |
+| The Hill | `US3300008FX` | 1077 | 1 gaps |
+| The Daily Wire TV | `US1700030R0` | 1071 | 1 gaps |
+| Cheddar News | `USAJ3504714A` | 1047 | 1 gaps |
+| HollyWire (720p) | `HollyWire.us@SD` | 967 | 1 gaps |
+| ABC News Live | `6508be683a0d700008c534e4` | 537 | 1 gaps |
+| BBC News | `65d92a8c8b24c80008e285c0` | 537 | 1 gaps |
+| Bloomberg TV+ | `54ff7ba69222cb1c2624c584` | 537 | 1 gaps |
+| Scripps News | `5459795fc9f133a519bc0bef` | 537 | 1 gaps |
+| Sky News | `55b285cd2665de274553d66f` | 537 | 1 gaps |
+| TODAY All Day | `5d695f7db53adf96b78e7ce3` | 537 | 1 gaps |
+| CBS News Los Angeles | `5dc9b875e280c80009a8a44a` | 532 | 1 gaps |
+| CNN Originals | `66e0b4536ad04d0008fff4b2` | 527 | 1 gaps |
+| America's Voice News | `5e1f7da4bc7d740009831259` | 507 | 1 gaps |
+| Blaze Live | `5e46fba0c43b0d00096e5ac1` | 507 | 1 gaps |
+| CBS News 24/7 | `5a6b92f6e22a617379789618` | 507 | 1 gaps |
+| CBS News New York | `5dc9b8223687ff000936ed79` | 507 | 1 gaps |
+| CBS News Pittsburgh | `62cdcac1be7a970008781a64` | 507 | 1 gaps |
+| CNN HEADLINES | `5421f71da6af422839419cb3` | 507 | 1 gaps |
+| Newsmax2 | `55b179af994403942f3061d6` | 507 | 1 gaps |
+| OAN Plus | `5e7cf6c7b156d500078c5f44` | 507 | 1 gaps |
+| The First | `5d486acc34ceb37d3c458a64` | 507 | 1 gaps |
+| NBC News NOW | `5df97894467dfa00091c873c` | 447 | 1 gaps |
 | BBC News (North America) | `6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a` | 210 | 7 gaps |
-| Cheddar | `6a1610bebdf296985fd95603-5f6b8e5900b0950040d0f2af` | 210 | 4 gaps |
+| Cheddar | `6a1610bebdf296985fd95603-5f6b8e5900b0950040d0f2af` | 210 | 2 gaps |
+| LiveNOW from FOX | `63d025db4e83e700086eaa96` | 87 | 1 gaps |
 
 ### Crime & Mystery (73 incomplete)
 
@@ -1017,72 +1014,72 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Oxygen True Crime (720p) | `OxygenTrueCrime.us@East` | 1440 | no upcoming listings |
 | Pluto TV Los nuevos detectives | `PlutoTVLosnuevosdetectives.us@SD` | 1440 | no upcoming listings |
 | True Crime Network (1080p) [Geo-blocked] | `TrueCrimeNetwork.us@SD` | 1440 | no upcoming listings |
-| TruBlu | `US37000036P` | 1139 | 1 gaps |
-| Crime ThrillHer | `USBB52000236D` | 1138 | 1 gaps |
-| ABC 20/20 | `US4800001W5` | 1137 | 1 gaps |
-| Crime Zone | `USBB36000040M` | 1134 | 1 gaps |
-| BuzzFeed Unsolved | `US2600022YJ` | 1130 | 1 gaps |
-| Oxygen True Crimes Archive | `US1900005VB` | 1130 | 1 gaps |
-| Killer Mysteries | `US2001109K` | 1127 | 1 gaps |
-| Witness to Justice | `US700010XK` | 1123 | 1 gaps |
-| Mystery Science Theater 3000 | `US4500004SQ` | 1122 | 1 gaps |
-| Mystery Science Theater 3000 (1080p) | `MysteryScienceTheater3000.us@SD` | 1122 | 1 gaps |
-| Acorn TV Mysteries | `US35000201T` | 1117 | 1 gaps |
+| Crime ThrillHer | `USBB52000236D` | 1144 | 1 gaps |
+| Oxygen True Crimes Archive | `US1900005VB` | 1143 | 1 gaps |
+| Acorn TV Mysteries | `US35000201T` | 1137 | 1 gaps |
+| TV One Crime & Justice | `US46000120T` | 1133 | 1 gaps |
+| Witness to Justice | `US700010XK` | 1131 | 1 gaps |
+| Killer Mysteries | `US2001109K` | 1128 | 1 gaps |
+| Crime Zone | `USBB36000040M` | 1127 | 1 gaps |
+| Crimes Cults Killers | `USBB5200022PY` | 1125 | 1 gaps |
+| Mystery Science Theater 3000 | `US4500004SQ` | 1125 | 1 gaps |
+| Mystery Science Theater 3000 (1080p) | `MysteryScienceTheater3000.us@SD` | 1125 | 1 gaps |
 | To Catch a Smuggler | `US4100030YU` | 1117 | 1 gaps |
-| Crime 24/7 | `USAK3508703A` | 1116 | 1 gaps |
-| Silent Witness & New Tricks | `US2600027AI` | 1116 | 1 gaps |
-| ION Mystery | `USBC24000223S` | 1100 | 1 gaps |
-| ION Mystery (1080p) | `IONMystery.us@SD` | 1100 | 1 gaps |
-| Law & Crime | `USAK3508710A` | 1100 | 1 gaps |
-| Cold Case Files | `USBC390002256` | 1094 | 1 gaps |
-| Cold Case Files (1080p) [Geo-blocked] | `ColdCaseFiles.us@SD` | 1094 | 1 gaps |
-| Locked Up Abroad | `US4100035CD` | 1093 | 1 gaps |
-| Crimes Cults Killers | `USBB5200022PY` | 1092 | 1 gaps |
-| I Survived… | `USBD1700008H9` | 1091 | 1 gaps |
-| The First 48 | `US3300011V9` | 1091 | 1 gaps |
-| TV One Crime & Justice | `US46000120T` | 1090 | 1 gaps |
-| REELZ Famous & Infamous | `USBB3200001MG` | 1089 | 1 gaps |
-| Reelz Famous & Infamous (1080p) | `ReelzFamousInfamous.us@HD` | 1089 | 1 gaps |
-| 60 Days In by A&E | `USBD42000073E` | 1081 | 1 gaps |
+| 60 Days In by A&E | `USBD42000073E` | 1112 | 1 gaps |
+| Silent Witness & New Tricks | `US2600027AI` | 1111 | 1 gaps |
+| TruBlu | `US37000036P` | 1109 | 1 gaps |
+| BuzzFeed Unsolved | `US2600022YJ` | 1107 | 1 gaps |
+| ION Mystery | `USBC24000223S` | 1107 | 1 gaps |
+| ION Mystery (1080p) | `IONMystery.us@SD` | 1107 | 1 gaps |
+| Law & Crime | `USAK3508710A` | 1107 | 1 gaps |
+| Cold Case Files | `USBC390002256` | 1101 | 1 gaps |
+| Cold Case Files (1080p) [Geo-blocked] | `ColdCaseFiles.us@SD` | 1101 | 1 gaps |
+| The First 48 | `US3300011V9` | 1100 | 1 gaps |
+| I Survived… | `USBD1700008H9` | 1099 | 1 gaps |
+| Crime 24/7 | `USAK3508703A` | 1098 | 1 gaps |
+| Locked Up Abroad | `US4100035CD` | 1096 | 1 gaps |
+| REELZ Famous & Infamous | `USBB3200001MG` | 1088 | 1 gaps |
+| Reelz Famous & Infamous (1080p) | `ReelzFamousInfamous.us@HD` | 1088 | 1 gaps |
+| ABC 20/20 | `US4800001W5` | 1049 | 1 gaps |
 | Chaos on Cam by A&E | `6a1610bebdf296985fd95603-67be3cc41a98aab3729899ba` | 720 | 2 gaps |
-| Law & Order | `68758038552299d2b08162e3` | 556 | 1 gaps |
-| Dateline 24/7 | `637413d8531e0c0007442d6d` | 552 | 1 gaps |
-| Live PD Presents | `6887a4e01067b66fa16966ec` | 550 | 1 gaps |
-| Living With Evil | `68bb164fb3900870ec368759` | 550 | 1 gaps |
-| American Crimes | `65492fc7056b9700088560b5` | 548 | 1 gaps |
-| I (Almost) Got Away With It | `6ad7a23d0f04c58afc0110ad` | 538 | 1 gaps |
-| Oxygen True Crime Archives | `654930a8346f420008d3b0b8` | 537 | 1 gaps |
-| Murder She Wrote | `6549337183595c000815ad05` | 534 | 1 gaps |
-| COPS | `5e1f7e089f23700009d66303` | 530 | 1 gaps |
-| CSI | `5efbd29e4aa26700076c0d06` | 530 | 1 gaps |
-| Forensic Files | `5bb1af6a268cae539bcedb0a` | 530 | 1 gaps |
-| Midsomer Murders | `5cbf6a868a1bce4a3d52a5e9` | 530 | 1 gaps |
-| See It Now Studios True Crime | `6ac5067030fb504db0658842` | 530 | 1 gaps |
-| A&E Crime 360 | `6000a5a9e767980007b497ca` | 529 | 1 gaps |
-| The First 48 by A&E | `6887aaade3703b7d42b64be8` | 528 | 1 gaps |
-| World’s Most Evil Killers | `6aeb66ec8b949dfc56d2e574` | 527 | 1 gaps |
-| A&E Live PD: Greatest Shifts | `6aab1ec6f2eaa8924745678e` | 526 | 1 gaps |
-| Crime Scenes | `6ad79f775db95e3dac2ae44c` | 526 | 1 gaps |
-| Universal Crime | `6549341853fc9700083901ac` | 518 | 1 gaps |
-| Perry Mason | `6197086891ddd4000739941a` | 515 | 1 gaps |
-| Pluto TV Crime Drama | `5f31fd1b4c510e00071c3103` | 515 | 1 gaps |
-| Nash Bridges | `6675c742ca74680008566b88` | 513 | 1 gaps |
-| FBI Files | `6aeb65de887970b5077e2196` | 504 | 1 gaps |
-| CSI: Miami | `62f54c11b3af68000702c304` | 500 | 1 gaps |
-| CSI: NY | `62f54c6439183b000769fb8f` | 500 | 1 gaps |
-| Classic TV Crime Drama | `61325c4f982acd000723287e` | 500 | 1 gaps |
-| Cold Case Files by A&E | `5c37d6712de254456f7ec340` | 500 | 1 gaps |
-| Court TV | `5dae0b4841a7d0000938ddbd` | 500 | 1 gaps |
-| Diagnosis Murder | `6a2b0eab9465b98649cd0d2f` | 500 | 1 gaps |
-| More True Crime | `6532e6a9bdf3cf000887ab29` | 500 | 1 gaps |
-| Pluto TV Mystery Drama | `6b04d1bfbd09e527332ff91c` | 500 | 1 gaps |
-| Pluto TV True Crime | `5812be1c249444e05d09cc50` | 500 | 1 gaps |
-| The New Detectives | `5aea40b35126c2157123aa64` | 500 | 1 gaps |
-| Unsolved Mysteries | `5b4e96a0423e067bd6df6901` | 500 | 1 gaps |
-| 48 Hours | `6176f39e709f160007ec61c3` | 499 | 1 gaps |
-| Dateline | `6a1610bebdf296985fd95603-5fc70600598c41002da3dd19` | 410 | 1 gaps |
-| Pluto TV Crime Movies | `5f4d8594eb979c0007706de7` | 410 | 1 gaps |
+| Law & Order | `68758038552299d2b08162e3` | 566 | 1 gaps |
+| Living With Evil | `68bb164fb3900870ec368759` | 565 | 1 gaps |
+| Crime Scenes | `6ad79f775db95e3dac2ae44c` | 559 | 1 gaps |
+| Dateline 24/7 | `637413d8531e0c0007442d6d` | 558 | 1 gaps |
+| Live PD Presents | `6887a4e01067b66fa16966ec` | 557 | 1 gaps |
+| Murder She Wrote | `6549337183595c000815ad05` | 556 | 1 gaps |
+| Pluto TV Mystery Drama | `6b04d1bfbd09e527332ff91c` | 552 | 1 gaps |
+| See It Now Studios True Crime | `6ac5067030fb504db0658842` | 552 | 1 gaps |
+| Oxygen True Crime Archives | `654930a8346f420008d3b0b8` | 549 | 1 gaps |
+| FBI Files | `6aeb65de887970b5077e2196` | 544 | 1 gaps |
+| COPS | `5e1f7e089f23700009d66303` | 537 | 1 gaps |
+| Forensic Files | `5bb1af6a268cae539bcedb0a` | 537 | 1 gaps |
+| The First 48 by A&E | `6887aaade3703b7d42b64be8` | 535 | 1 gaps |
+| A&E Live PD: Greatest Shifts | `6aab1ec6f2eaa8924745678e` | 533 | 1 gaps |
+| World’s Most Evil Killers | `6aeb66ec8b949dfc56d2e574` | 529 | 1 gaps |
+| American Crimes | `65492fc7056b9700088560b5` | 524 | 1 gaps |
+| I (Almost) Got Away With It | `6ad7a23d0f04c58afc0110ad` | 524 | 1 gaps |
+| Universal Crime | `6549341853fc9700083901ac` | 523 | 1 gaps |
+| CSI | `5efbd29e4aa26700076c0d06` | 522 | 1 gaps |
+| Midsomer Murders | `5cbf6a868a1bce4a3d52a5e9` | 522 | 1 gaps |
+| Pluto TV Crime Drama | `5f31fd1b4c510e00071c3103` | 522 | 1 gaps |
+| Nash Bridges | `6675c742ca74680008566b88` | 515 | 1 gaps |
+| A&E Crime 360 | `6000a5a9e767980007b497ca` | 508 | 1 gaps |
+| CSI: Miami | `62f54c11b3af68000702c304` | 507 | 1 gaps |
+| CSI: NY | `62f54c6439183b000769fb8f` | 507 | 1 gaps |
+| Classic TV Crime Drama | `61325c4f982acd000723287e` | 507 | 1 gaps |
+| Cold Case Files by A&E | `5c37d6712de254456f7ec340` | 507 | 1 gaps |
+| Court TV | `5dae0b4841a7d0000938ddbd` | 507 | 1 gaps |
+| Diagnosis Murder | `6a2b0eab9465b98649cd0d2f` | 507 | 1 gaps |
+| More True Crime | `6532e6a9bdf3cf000887ab29` | 507 | 1 gaps |
+| Perry Mason | `6197086891ddd4000739941a` | 507 | 1 gaps |
+| Pluto TV True Crime | `5812be1c249444e05d09cc50` | 507 | 1 gaps |
+| The New Detectives | `5aea40b35126c2157123aa64` | 507 | 1 gaps |
+| Unsolved Mysteries | `5b4e96a0423e067bd6df6901` | 507 | 1 gaps |
+| 48 Hours | `6176f39e709f160007ec61c3` | 506 | 1 gaps |
+| Pluto TV Crime Movies | `5f4d8594eb979c0007706de7` | 267 | 1 gaps |
 | Court TV Legendary Trials | `6a1610bebdf296985fd95603-648095ad190e97d15c3470e9` | 240 | 1 gaps |
+| Dateline | `6a1610bebdf296985fd95603-5fc70600598c41002da3dd19` | 64 | 1 gaps |
 | Crime Scene TV | `6a1610bebdf296985fd95603-6615360a8423b8d7e61a099c` | 51 | 1 gaps |
 
 ### Entertainment (72 incomplete)
@@ -1093,6 +1090,7 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | 30A Television Channel (720p) | `30ATelevisionChannel.us@SD` | 1440 | no upcoming listings |
 | 3TV (1080p) [Geo-blocked] | `3TV.us@KTVK` | 1440 | no upcoming listings |
 | AFTV (1080p) | `AFTV.us@SD` | 1440 | no upcoming listings |
+| AMGA TV (720p) [Not 24/7] | `AMGATV.us@SD` | 1440 | no upcoming listings |
 | AMP 1 (720p) | `AMP1.us@SD` | 1440 | no upcoming listings |
 | AVI (1080p) | `AVI.us@SD` | 1440 | no upcoming listings |
 | Ace TV (480p) | `AceTV.us@SD` | 1440 | no upcoming listings |
@@ -1107,6 +1105,7 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | MTC | `MTC.us@SD` | 1440 | no upcoming listings |
 | NAT TV (1080p) | `NATTV.us@SD` | 1440 | no upcoming listings |
 | NBCLX (1080p) | `NBCLX.us@SD` | 1440 | no upcoming listings |
+| NCTV79 (1080p) | `NCTV79.us@SD` | 1440 | no upcoming listings |
 | NTD TV (1080p) | `NTDTV.us@East` | 1440 | no upcoming listings |
 | NTD TV West (720p) | `NTDTV.us@West` | 1440 | no upcoming listings |
 | PBC Tapesh TV (720p) | `PBCTapeshTV.us@SD` | 1440 | no upcoming listings |
@@ -1128,7 +1127,6 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | SGTN-49 (720p) | `SGTN49.us@SD` | 1440 | no upcoming listings |
 | SMCTV Channel 25 (720p) | `SMCTVChannel25.us@SD` | 1440 | no upcoming listings |
 | Scottsdale Channel 11 | `ScottsdaleChannel11.us@SD` | 1440 | no upcoming listings |
-| Semillitas TV (1080p) | `SemillitasTV.us@SD` | 1440 | no upcoming listings |
 | Shout! Factory TV (1080p) | `ShoutFactoryTV.us@SD` | 1440 | no upcoming listings |
 | TBS West (720p) [Geo-blocked] | `TBS.us@West` | 1440 | no upcoming listings |
 | TNT (United States) West (720p) [Geo-blocked] | `TNT.us@West` | 1440 | no upcoming listings |
@@ -1151,16 +1149,15 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Alternative | `6a1610bebdf296985fd95603-62efbb8652f7d73061eec498` | 1380 | 2 gaps |
 | Entertains | `6a1610bebdf296985fd95603-69d57d295a891b1ff36c0c5c` | 982 | 2 gaps |
 | Dogs Behaving Very Badly | `6a1610bebdf296985fd95603-6b05af8966e9de778601dbae` | 770 | 2 gaps |
-| Best of Dr Phil (1080p) | `BestofDrPhil.us@SD` | 530 | 1 gaps |
-| Aliwko | `6a1610bebdf296985fd95603-64d4ee537b323f6abbd19e59` | 503 | 4 gaps |
-| ET | `5dc0c78281eddb0009a02d5e` | 500 | 1 gaps |
-| ION | `65453f30085df200085883d8` | 500 | 1 gaps |
-| AddictaTV | `6a1610bebdf296985fd95603-69d6d88b1790acff6189dea5` | 395 | 1 gaps |
-| Bizaar | `6a1610bebdf296985fd95603-689e1f0dd84bfb3d54b6756f` | 341 | 3 gaps |
-| Creator TV | `6a1610bebdf296985fd95603-67884bd6d37f2fd48d6220db` | 320 | 2 gaps |
-| Dove | `6a1610bebdf296985fd95603-5efe1de8e0b3f5003f5d9f91` | 265 | 3 gaps |
-| Cindie TV | `6a1610bebdf296985fd95603-6a3ec58b4ac530f3bac10721` | 233 | 2 gaps |
-| Combat War Channel | `6a1610bebdf296985fd95603-65e87f35335524a69e8e0ce1` | 33 | 1 gaps |
+| Best of Dr Phil (1080p) | `BestofDrPhil.us@SD` | 552 | 1 gaps |
+| ET | `5dc0c78281eddb0009a02d5e` | 537 | 1 gaps |
+| ION | `65453f30085df200085883d8` | 537 | 1 gaps |
+| Aliwko | `6a1610bebdf296985fd95603-64d4ee537b323f6abbd19e59` | 437 | 5 gaps |
+| Bizaar | `6a1610bebdf296985fd95603-689e1f0dd84bfb3d54b6756f` | 397 | 4 gaps |
+| AddictaTV | `6a1610bebdf296985fd95603-69d6d88b1790acff6189dea5` | 371 | 1 gaps |
+| Creator TV | `6a1610bebdf296985fd95603-67884bd6d37f2fd48d6220db` | 303 | 3 gaps |
+| Dove | `6a1610bebdf296985fd95603-5efe1de8e0b3f5003f5d9f91` | 209 | 2 gaps |
+| Cindie TV | `6a1610bebdf296985fd95603-6a3ec58b4ac530f3bac10721` | 133 | 1 gaps |
 
 ### Comedy (63 incomplete)
 
@@ -1174,63 +1171,63 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Laff (576p) | `Laff.us@SD` | 1440 | no upcoming listings |
 | TVS Comedy Network (720p) | `TVSComedyNetwork.us@SD` | 1440 | no upcoming listings |
 | The Chat Show Channel (1080p) | `TheChatShowChannel.uk@SD` | 1440 | no upcoming listings |
-| Saved by the Bell | `US18000096O` | 1140 | 1 gaps |
-| Are We There Yet? | `US1900011ZN` | 1138 | 1 gaps |
-| Portlandia | `USBD12000038K` | 1137 | 1 gaps |
-| Dry Bar Comedy | `USAJ30000039U` | 1130 | 1 gaps |
-| Dry Bar Comedy+ (720p) | `DryBarComedyPlus.us@SD` | 1130 | 1 gaps |
-| Just for Laughs GAGS | `USBC4400004KK` | 1130 | 1 gaps |
-| Laff More | `US3700002P0` | 1130 | 1 gaps |
-| Laff More (1080p) [Geo-blocked] | `LaffMore.us@HD` | 1130 | 1 gaps |
-| According to Jim | `US4100028ZF` | 1129 | 1 gaps |
-| Always Funny Videos | `USBA1600001XM` | 1129 | 1 gaps |
-| Always Funny Videos (720p) | `AlwaysFunnyVideos.us@SD` | 1129 | 1 gaps |
-| GET Comedy | `US350000563` | 1126 | 1 gaps |
-| The Conners | `US1900012GD` | 1126 | 1 gaps |
-| BBC Comedy | `US4500009VV` | 1121 | 1 gaps |
-| Letterman TV | `US4000004N1` | 1120 | 1 gaps |
-| The Try Guys | `US2000016LF` | 1117 | 1 gaps |
-| Anger Management | `US1900015FR` | 1116 | 1 gaps |
-| Conan O'Brien TV | `USBD120001614` | 1113 | 1 gaps |
-| Hot Ones | `US2900006IV` | 1112 | 1 gaps |
-| AFV with Alfonso Ribeiro | `US4100038R9` | 1108 | 1 gaps |
-| Comedy Dynamics | `USBD7000145C` | 1105 | 1 gaps |
-| SNL Vault | `US1800012MT` | 1102 | 1 gaps |
-| Gotham Comedy Live | `US4700029QM` | 1090 | 1 gaps |
-| National Lampoon | `US1800015K5` | 1089 | 1 gaps |
-| Jimmy Fallon TV | `US3500021O4` | 1087 | 1 gaps |
-| MrBeast | `US310000101` | 1076 | 1 gaps |
-| LOL! Network | `USBC1300009VM` | 1070 | 1 gaps |
-| Smosh | `US2100007V7` | 1069 | 1 gaps |
-| Mythical 24/7 | `US2900008FP` | 1040 | 1 gaps |
+| Smosh | `US2100007V7` | 1147 | 1 gaps |
+| AFV with Alfonso Ribeiro | `US4100038R9` | 1146 | 1 gaps |
+| According to Jim | `US4100028ZF` | 1141 | 1 gaps |
+| SNL Vault | `US1800012MT` | 1141 | 1 gaps |
+| Portlandia | `USBD12000038K` | 1140 | 1 gaps |
+| Conan O'Brien TV | `USBD120001614` | 1138 | 1 gaps |
+| Laff More | `US3700002P0` | 1137 | 1 gaps |
+| Laff More (1080p) [Geo-blocked] | `LaffMore.us@HD` | 1137 | 1 gaps |
+| Always Funny Videos | `USBA1600001XM` | 1136 | 1 gaps |
+| Always Funny Videos (720p) | `AlwaysFunnyVideos.us@SD` | 1136 | 1 gaps |
+| Anger Management | `US1900015FR` | 1136 | 1 gaps |
+| Letterman TV | `US4000004N1` | 1132 | 1 gaps |
+| Saved by the Bell | `US18000096O` | 1132 | 1 gaps |
+| GET Comedy | `US350000563` | 1131 | 1 gaps |
+| Hot Ones | `US2900006IV` | 1131 | 1 gaps |
+| Just for Laughs GAGS | `USBC4400004KK` | 1128 | 1 gaps |
+| The Conners | `US1900012GD` | 1127 | 1 gaps |
+| Are We There Yet? | `US1900011ZN` | 1124 | 1 gaps |
+| Dry Bar Comedy | `USAJ30000039U` | 1123 | 1 gaps |
+| Dry Bar Comedy+ (720p) | `DryBarComedyPlus.us@SD` | 1123 | 1 gaps |
+| The Try Guys | `US2000016LF` | 1123 | 1 gaps |
+| BBC Comedy | `US4500009VV` | 1118 | 1 gaps |
+| Jimmy Fallon TV | `US3500021O4` | 1100 | 1 gaps |
+| Gotham Comedy Live | `US4700029QM` | 1098 | 1 gaps |
+| National Lampoon | `US1800015K5` | 1094 | 1 gaps |
+| MrBeast | `US310000101` | 1090 | 1 gaps |
+| Comedy Dynamics | `USBD7000145C` | 1085 | 1 gaps |
+| LOL! Network | `USBC1300009VM` | 1077 | 1 gaps |
+| Mythical 24/7 | `US2900008FP` | 1047 | 1 gaps |
 | Corner Gas | `6a1610bebdf296985fd95603-66ce3cf459062698a13c39df` | 773 | 2 gaps |
-| Always Funny | `69eaa34817801c84fca05d94` | 559 | 1 gaps |
-| Classic TV Comedy | `5f15e32b297f96000768f928` | 559 | 1 gaps |
-| FailArmy | `554158e864526b29254ff105` | 551 | 1 gaps |
-| Hit Sitcoms | `66e0b4a3f0f17500085cc268` | 546 | 1 gaps |
-| RiffTrax | `58d947b9e420d8656ee101ab` | 544 | 1 gaps |
-| Weeds & Nurse Jackie | `6afc7b4b5db95e3dace4712e` | 541 | 1 gaps |
-| Whose Line Is It Anyway | `6ad7a97aa9b3de1ec8f609ad` | 539 | 1 gaps |
-| Cheers | `6a28827ef4a627f3b07df1ea` | 530 | 1 gaps |
-| Comedy Central Pluto TV | `5ca671f215a62078d2ec0abf` | 530 | 1 gaps |
-| Frasier | `66ba495ffe11e5000881f049` | 530 | 1 gaps |
-| Ghosts | `6a5ff6d9c868f8fd984e005c` | 530 | 1 gaps |
-| More TV Sitcoms | `6132619f9ddaa50007e7dd86` | 530 | 1 gaps |
-| Ridiculousness | `6996296087742204bff43147` | 530 | 1 gaps |
-| Sitcom Legends | `633354b63df9700007f6a1b7` | 530 | 1 gaps |
-| Sketchy AF | `67882c1c7b11714b795c2008` | 530 | 1 gaps |
-| TV Land Sitcoms | `5c2d64ffbdf11b71587184b8` | 530 | 1 gaps |
-| Tosh.0 | `5dae084727c8af0009fe40a4` | 530 | 1 gaps |
-| UPN Sitcoms Pluto TV | `6a8dd1d49547fd4fecc14d86` | 530 | 1 gaps |
-| Wild 'N Out | `5d48678d34ceb37d3c458a55` | 530 | 1 gaps |
-| America's Funniest Home Videos | `691cf0410a78a9ce61ad2121` | 521 | 1 gaps |
-| Penn & Teller: Fool Us (CW) | `6a304723ff3691f8e68a2e74` | 519 | 1 gaps |
-| MST3K | `545943f1c9f133a519bbac92` | 485 | 1 gaps |
-| Funny AF | `580e87ff497c73ba2f321dd3` | 484 | 1 gaps |
-| Quirky AF | `6a4fd9f5445cbf6c14ae3ea2` | 440 | 1 gaps |
+| Always Funny | `69eaa34817801c84fca05d94` | 566 | 1 gaps |
+| Classic TV Comedy | `5f15e32b297f96000768f928` | 566 | 1 gaps |
+| Hit Sitcoms | `66e0b4a3f0f17500085cc268` | 563 | 1 gaps |
+| Weeds & Nurse Jackie | `6afc7b4b5db95e3dace4712e` | 563 | 1 gaps |
+| FailArmy | `554158e864526b29254ff105` | 560 | 1 gaps |
+| Penn & Teller: Fool Us (CW) | `6a304723ff3691f8e68a2e74` | 559 | 1 gaps |
+| Whose Line Is It Anyway | `6ad7a97aa9b3de1ec8f609ad` | 550 | 1 gaps |
+| Cheers | `6a28827ef4a627f3b07df1ea` | 537 | 1 gaps |
+| Comedy Central Pluto TV | `5ca671f215a62078d2ec0abf` | 537 | 1 gaps |
+| Frasier | `66ba495ffe11e5000881f049` | 537 | 1 gaps |
+| Ghosts | `6a5ff6d9c868f8fd984e005c` | 537 | 1 gaps |
+| MST3K | `545943f1c9f133a519bbac92` | 537 | 1 gaps |
+| More TV Sitcoms | `6132619f9ddaa50007e7dd86` | 537 | 1 gaps |
+| Ridiculousness | `6996296087742204bff43147` | 537 | 1 gaps |
+| Sitcom Legends | `633354b63df9700007f6a1b7` | 537 | 1 gaps |
+| Sketchy AF | `67882c1c7b11714b795c2008` | 537 | 1 gaps |
+| TV Land Sitcoms | `5c2d64ffbdf11b71587184b8` | 537 | 1 gaps |
+| Tosh.0 | `5dae084727c8af0009fe40a4` | 537 | 1 gaps |
+| UPN Sitcoms Pluto TV | `6a8dd1d49547fd4fecc14d86` | 537 | 1 gaps |
+| America's Funniest Home Videos | `691cf0410a78a9ce61ad2121` | 527 | 1 gaps |
+| RiffTrax | `58d947b9e420d8656ee101ab` | 507 | 1 gaps |
+| Wild 'N Out | `5d48678d34ceb37d3c458a55` | 507 | 1 gaps |
+| Funny AF | `580e87ff497c73ba2f321dd3` | 447 | 1 gaps |
+| Quirky AF | `6a4fd9f5445cbf6c14ae3ea2` | 402 | 1 gaps |
 | ALF | `6a1610bebdf296985fd95603-62d1ecc8e44d39da220722aa` | 30 | 1 gaps |
 
-### Government (62 incomplete)
+### Government (59 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -1253,11 +1250,8 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | CityTV San Diego (360p) | `CityTVSanDiego.us@SD` | 1440 | no upcoming listings |
 | Cruz TV (1080p) | `CruzTV.us@SD` | 1440 | no upcoming listings |
 | Cypress Channel 36 (360p) | `CypressChannel36.us@SD` | 1440 | no upcoming listings |
-| DC Council Hearing Room 120 (1080p) | `DCCouncilHearingRoom120.us@SD` | 1440 | no upcoming listings |
-| DCC (1080p) | `DCC.us@SD` | 1440 | no upcoming listings |
 | Denver 8 TV (720p) | `Denver8TV.us@SD` | 1440 | no upcoming listings |
 | DerryTV 17 (720p) | `DerryTV17.us@SD` | 1440 | no upcoming listings |
-| District of Columbia Network (1080p) | `DistrictofColumbiaNetwork.us@SD` | 1440 | no upcoming listings |
 | Fernandina Beach Channel (720p) [Not 24/7] | `FernandinaBeachChannel.us@SD` | 1440 | no upcoming listings |
 | Glendale 11 AZ (360p) | `Glendale11AZ.us@SD` | 1440 | no upcoming listings |
 | Government TV 16 (720p) | `GovernmentTV16.us@SD` | 1440 | no upcoming listings |
@@ -1297,7 +1291,7 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Yuma Channel 72 (1080p) | `YumaChannel72.us@SD` | 1440 | no upcoming listings |
 | Yuma Channel 73 (1080p) | `YumaChannel73.us@SD` | 1440 | no upcoming listings |
 
-### Community TV (49 incomplete)
+### Community TV (48 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -1328,7 +1322,6 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Cerritos TV3 (360p) | `CerritosTV3.us@SD` | 1440 | no upcoming listings |
 | City TV Carlsbad (720p) | `CityTVCarlsbad.us@SD` | 1440 | no upcoming listings |
 | CityTV Lakewood (720p) | `CityTVLakewood.us@SD` | 1440 | no upcoming listings |
-| Las Vegas Tonight with Dale Davidson (1080p) | `LasVegasTonightwithDaleDavidson.us@HD` | 1440 | no upcoming listings |
 | Leominster TV Educational (720p) | `LeominsterTVEducational.us@SD` | 1440 | no upcoming listings |
 | Leominster TV Public (720p) [Not 24/7] | `LeominsterTVPublic.us@SD` | 1440 | no upcoming listings |
 | MCN6 Arts Channel (1080p) [Not 24/7] | `MCN6ArtsChannel.us@SD` | 1440 | no upcoming listings |
@@ -1351,7 +1344,7 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | WeHoTV (360p) | `WeHoTV.us@SD` | 1440 | no upcoming listings |
 | White Plains Community Media (360p) | `WhitePlainsCommunityMedia.us@SD` | 1440 | no upcoming listings |
 
-### Anime & Gaming (48 incomplete)
+### Anime & Gaming (47 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -1376,35 +1369,34 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | Dungeon TV (720p) | `DungeonTV.us@SD` | 1440 | no upcoming listings |
 | Placid (1080p) [Not 24/7] | `Placid.us@EastHD` | 1440 | no upcoming listings |
 | Sonic TV (720p) | `SonicTV.us@SD` | 1440 | no upcoming listings |
-| Pluto TV Pixel World | `USAJ3504531A` | 1135 | 1 gaps |
-| Animation+ | `US400002PS` | 1131 | 1 gaps |
-| Animation+ (1080p) [Geo-blocked] | `AnimationPlus.us@SD` | 1131 | 1 gaps |
-| Anime All day | `USAJ3504502A` | 1130 | 1 gaps |
-| RetroCrush | `USBC36000073J` | 1130 | 1 gaps |
-| JoJo's Bizarre Adventure | `US27000062U` | 1128 | 1 gaps |
-| Hunter x Hunter | `US270000585` | 1123 | 1 gaps |
-| BizaarTV | `US1700027JI` | 1120 | 1 gaps |
-| Team Liquid | `US240000434` | 1120 | 1 gaps |
-| Mr. Bean Animated | `US170002608` | 1119 | 1 gaps |
-| FilmRise Anime | `US3500004M7` | 1110 | 1 gaps |
-| Dungeons & Dragons: Adventures | `US3400005I4` | 1099 | 1 gaps |
-| Pluto TV Anime | `5812b7d3249444e05d09cc49` | 559 | 1 gaps |
-| Inuyasha | `67c63b90a20c0399a381b816` | 545 | 1 gaps |
-| Naruto | `5da0c85bd2c9c10009370984` | 545 | 1 gaps |
-| Pluto TV Anime Movies | `67ed8f7e443f0671bc2b2368` | 545 | 1 gaps |
-| ANIME x HIDIVE | `6793eaa4bc03978b9bc63db1` | 530 | 1 gaps |
-| Ani-Monsters | `6aaadf258cc64f2b2b7dbe3c` | 530 | 1 gaps |
-| Big A Anime | `6a3c5fa46276c42ac6726b27` | 530 | 1 gaps |
-| Crunchyroll | `65652f7fc0fc88000883537a` | 530 | 1 gaps |
-| It's Anime | `6a4fda4538f47f0af402bdb0` | 530 | 1 gaps |
-| One Piece | `5f7790b3ed0c88000720b241` | 530 | 1 gaps |
-| Sailor Moon | `637e55347427a40007fac703` | 530 | 1 gaps |
-| Yu-Gi-Oh! | `5f4ec10ed9636f00089b8c89` | 530 | 1 gaps |
-| Boruto: Naruto Next Generations | `696997049889f8db34c936c2` | 455 | 1 gaps |
-| Anime 24/7 | `6a1610bebdf296985fd95603-686452b8fbd6d9b449de2be3` | 442 | 1 gaps |
-| Fairground AI TV | `b484db42f3d31b6dc2f604d453c694a0` | 31 | 1 gaps |
+| Team Liquid | `US240000434` | 1143 | 1 gaps |
+| JoJo's Bizarre Adventure | `US27000062U` | 1140 | 1 gaps |
+| BizaarTV | `US1700027JI` | 1138 | 1 gaps |
+| Anime All day | `USAJ3504502A` | 1137 | 1 gaps |
+| Mr. Bean Animated | `US170002608` | 1137 | 1 gaps |
+| RetroCrush | `USBC36000073J` | 1137 | 1 gaps |
+| FilmRise Anime | `US3500004M7` | 1130 | 1 gaps |
+| Hunter x Hunter | `US270000585` | 1122 | 1 gaps |
+| Animation+ | `US400002PS` | 1115 | 1 gaps |
+| Animation+ (1080p) [Geo-blocked] | `AnimationPlus.us@SD` | 1115 | 1 gaps |
+| Dungeons & Dragons: Adventures | `US3400005I4` | 1111 | 1 gaps |
+| Pluto TV Pixel World | `USAJ3504531A` | 1108 | 1 gaps |
+| Anime 24/7 | `6a1610bebdf296985fd95603-686452b8fbd6d9b449de2be3` | 574 | 2 gaps |
+| Pluto TV Anime | `5812b7d3249444e05d09cc49` | 567 | 1 gaps |
+| Inuyasha | `67c63b90a20c0399a381b816` | 552 | 1 gaps |
+| Naruto | `5da0c85bd2c9c10009370984` | 552 | 1 gaps |
+| ANIME x HIDIVE | `6793eaa4bc03978b9bc63db1` | 537 | 1 gaps |
+| Ani-Monsters | `6aaadf258cc64f2b2b7dbe3c` | 537 | 1 gaps |
+| Big A Anime | `6a3c5fa46276c42ac6726b27` | 537 | 1 gaps |
+| Crunchyroll | `65652f7fc0fc88000883537a` | 537 | 1 gaps |
+| It's Anime | `6a4fda4538f47f0af402bdb0` | 537 | 1 gaps |
+| One Piece | `5f7790b3ed0c88000720b241` | 537 | 1 gaps |
+| Sailor Moon | `637e55347427a40007fac703` | 537 | 1 gaps |
+| Yu-Gi-Oh! | `5f4ec10ed9636f00089b8c89` | 537 | 1 gaps |
+| Boruto: Naruto Next Generations | `696997049889f8db34c936c2` | 477 | 1 gaps |
+| Pluto TV Anime Movies | `67ed8f7e443f0671bc2b2368` | 447 | 1 gaps |
 
-### Local (44 incomplete)
+### Local (43 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
@@ -1413,9 +1405,8 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | ACE Country Radio KPVM-LD (480p) | `ACECountryRadio.us@KPVMLD` | 1440 | no upcoming listings |
 | AWE Plus KPVM-LD (484p) | `AWEPlus.us@KPVMLD` | 1440 | no upcoming listings |
 | Daystar TV WSLF-LD (720p) | `DaystarTV.us@WSLFLD` | 1440 | no upcoming listings |
-| KIIO-LD 10.4 (480p) | `KIIOLD104.us@SD` | 1440 | no upcoming listings |
 | KSCE 38.3 (360p) | `KSCE383.us@HD` | 1440 | no upcoming listings |
-| Local Now (720p) [Geo-blocked] | `LocalNow.us@SD` | 1440 | no upcoming listings |
+| Local Now | `LocalNow.us@SD` | 1440 | no upcoming listings |
 | MNT WFLD (1080p) | `MNT.us@WFLD` | 1440 | no upcoming listings |
 | MovieSphere Gold WFXT (1080p) | `MovieSphereGold.us@WFXT` | 1440 | no upcoming listings |
 | Movies! KPVM-LD (480p) | `Movies.us@KPVMLD` | 1440 | no upcoming listings |
@@ -1437,58 +1428,90 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | WVCU-LP (1080p) | `WVCULP.us@SD` | 1440 | no upcoming listings |
 | WWON-TV Channel 48 | `WWONTVChannel48.us@SD` | 1440 | no upcoming listings |
 | Youtoo America KVVB-LD (1080p) [Not 24/7] | `YoutooAmerica.us@KVVBLD` | 1440 | no upcoming listings |
-| CBS News Baltimore | `60f75919718aed0007250d7a` | 530 | 1 gaps |
-| CBS News Bay Area | `5eb1afb21486df0007abc57c` | 530 | 1 gaps |
-| CBS News Detroit | `634f2610d5023700078f7dee` | 530 | 1 gaps |
-| CBS News Philadelphia | `5eb1b05ea168cc000767ba67` | 530 | 1 gaps |
-| CBS News Sacramento | `60cb6df2b2ad610008cd5bea` | 530 | 1 gaps |
-| CBS News Texas | `5eceb0d4065c240007688ec6` | 530 | 1 gaps |
-| FOX LOCAL Los Angeles | `667f2c7b22acab0008b7072b` | 530 | 1 gaps |
-| News 12 New York | `5fff49cfb5cd4f0007c2b0dc` | 530 | 1 gaps |
-| NBC Los Angeles News | `65790cda6e4f6a0008768764` | 526 | 1 gaps |
-| CBS News Boston | `5eb1af2ad345340008fccd1e` | 500 | 1 gaps |
-| CBS News Chicago | `5eb1aeb2fd4b8a00076c2047` | 500 | 1 gaps |
-| CBS News Colorado | `5eb1b12146cba40007aa7e5d` | 500 | 1 gaps |
-| CBS News Miami | `60fb299b79498900070b29e0` | 500 | 1 gaps |
-| CBS News Minnesota | `5eb1b0bf2240d8000732a09c` | 500 | 1 gaps |
-| KIRO Seattle | `632b619c8d2a6c0007ff534e` | 500 | 1 gaps |
+| CBS News Baltimore | `60f75919718aed0007250d7a` | 537 | 1 gaps |
+| CBS News Bay Area | `5eb1afb21486df0007abc57c` | 537 | 1 gaps |
+| CBS News Detroit | `634f2610d5023700078f7dee` | 537 | 1 gaps |
+| CBS News Philadelphia | `5eb1b05ea168cc000767ba67` | 537 | 1 gaps |
+| CBS News Sacramento | `60cb6df2b2ad610008cd5bea` | 537 | 1 gaps |
+| CBS News Texas | `5eceb0d4065c240007688ec6` | 537 | 1 gaps |
+| FOX LOCAL Los Angeles | `667f2c7b22acab0008b7072b` | 537 | 1 gaps |
+| News 12 New York | `5fff49cfb5cd4f0007c2b0dc` | 537 | 1 gaps |
+| NBC Los Angeles News | `65790cda6e4f6a0008768764` | 533 | 1 gaps |
+| CBS News Boston | `5eb1af2ad345340008fccd1e` | 507 | 1 gaps |
+| CBS News Chicago | `5eb1aeb2fd4b8a00076c2047` | 507 | 1 gaps |
+| CBS News Colorado | `5eb1b12146cba40007aa7e5d` | 507 | 1 gaps |
+| CBS News Miami | `60fb299b79498900070b29e0` | 507 | 1 gaps |
+| CBS News Minnesota | `5eb1b0bf2240d8000732a09c` | 507 | 1 gaps |
+| KIRO Seattle | `632b619c8d2a6c0007ff534e` | 507 | 1 gaps |
 
-### Sci-Fi & Fantasy (27 incomplete)
+### Game Shows (27 incomplete)
+
+| Channel | Guide ID | Missing minutes | Status |
+|---|---|---:|---|
+| TVS Quiz Show Network (720p) | `TVSQuizShowNetwork.us@SD` | 1440 | no upcoming listings |
+| Let's Make A Deal Classic | `US7000229B` | 1139 | 1 gaps |
+| Price is Right | `US5000052H1` | 1137 | 1 gaps |
+| Scrambled Up | `US1400019FA` | 1127 | 1 gaps |
+| Celebrity Name Game | `US1900010IY` | 1125 | 1 gaps |
+| Let's Make A Deal | `6267352efcf21c0007c76642` | 566 | 1 gaps |
+| Judge Nosey | `5e9decb953e157000752321c` | 563 | 1 gaps |
+| Supermarket Sweep | `649ddbfb6f29ec000874ca9e` | 562 | 1 gaps |
+| Game Show Central | `5e54187aae660e00093561d6` | 560 | 1 gaps |
+| Family Feud Classic | `643f03b9d8436e0008edf021` | 553 | 1 gaps |
+| Best of Dr. Phil | `60f760bbdf090700075d7bfe` | 552 | 1 gaps |
+| Nosey | `5aec96ec5126c2157123c657` | 551 | 1 gaps |
+| Confess by Nosey | `634ee8f95aa9870007248333` | 549 | 1 gaps |
+| BUZZR | `5812bfbe4ced4f7b601b12e6` | 537 | 1 gaps |
+| Beyond the Gates | `687ff00ff6bc08130f16ab81` | 537 | 1 gaps |
+| Hot Bench | `6036e6e7ac69c400072afca2` | 537 | 1 gaps |
+| The Judge Judy Channel | `6283d51144ad8f0007fa382d` | 537 | 1 gaps |
+| Deal or No Deal | `5e9debf8c881310007d7bde1` | 507 | 1 gaps |
+| HSN | `5f8a02476b72230007e62b7d` | 507 | 1 gaps |
+| Pluto TV Game Shows | `6036e7c385749f00075dbd3b` | 507 | 1 gaps |
+| QVC | `5bdcdf1e851dd5632e2c11d1` | 507 | 1 gaps |
+| QVC2 | `67817323dd7846fe546940dd` | 507 | 1 gaps |
+| Shop LC | `68ee9a999938143525bfc385` | 507 | 1 gaps |
+| The Price Is Right | `643f035d5a0cd50008361534` | 507 | 1 gaps |
+| The Price Is Right: The Barker Era | `5f7791b8372da90007fd45e6` | 507 | 1 gaps |
+| Family Feud | `672e4d915534bb0008c50168` | 480 | 1 gaps |
+| Tony Robbins Network | `68757effdf333e336be1e49f` | 276 | 1 gaps |
+
+### Sci-Fi & Fantasy (26 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
 | Comet (1080p) | `Comet.us@SD` | 1440 | no upcoming listings |
-| Beyond Paranormal | `6a1610bebdf296985fd95603-64d2c6acb18b113e0c61012a` | 820 | 3 gaps |
-| Charmed | `6a2b0d669465b98649cd0ba1` | 545 | 1 gaps |
-| Supernatural Drama | `5f24662bebe0f0000767de32` | 545 | 1 gaps |
-| The Twilight Zone | `67352ed93a61d4000881f9fa` | 545 | 1 gaps |
-| Teen Wolf | `6a15c9cfee864509203dd2af` | 536 | 1 gaps |
-| The Walking Dead Universe | `62fa8176b9884200074ef5ae` | 536 | 1 gaps |
-| Doctor Who Classic | `5ce4475cd43850831ca91ce7` | 533 | 1 gaps |
-| Ancient Aliens | `6887a8fd8e92b5e0a7244e88` | 529 | 1 gaps |
-| Andromeda | `66c638726838ee00085ac20d` | 500 | 1 gaps |
-| Ghost Whisperer | `6a2b0e66c2b638404f0a4ffb` | 500 | 1 gaps |
-| Pluto TV Adventure | `69d7ebb726eeec84158e28cb` | 500 | 1 gaps |
-| Pluto TV Paranormal | `5adf96e3e738977e2c31cb04` | 500 | 1 gaps |
-| Pluto TV Sci-Fi | `5b4fc274694c027be6ed3eea` | 500 | 1 gaps |
-| Star Trek | `5efbd39f8c4ce900075d7698` | 500 | 1 gaps |
-| Star Trek: Deep Space Nine | `65c69bbfd77d450008c7ffee` | 500 | 1 gaps |
-| Star Trek: Enterprise | `695c32671ca20bb8ca7fd8f7` | 500 | 1 gaps |
-| Star Trek: The Next Generation | `695c32e61ca20bb8ca802eb9` | 500 | 1 gaps |
-| Star Trek: Voyager | `634dacf51d90320007fcd5fa` | 500 | 1 gaps |
-| Stargate | `620bfa7df72827000703ddb1` | 500 | 1 gaps |
-| The X-Files | `6913e381b6bf26bb6e798c13` | 500 | 1 gaps |
-| Universal Monsters | `65a9b20f0c7ff50008d3a3b6` | 475 | 1 gaps |
-| Battlestar Galactica | `69d7ebff029c431826bd328e` | 440 | 1 gaps |
+| Beyond Paranormal | `6a1610bebdf296985fd95603-64d2c6acb18b113e0c61012a` | 585 | 3 gaps |
+| Teen Wolf | `6a15c9cfee864509203dd2af` | 561 | 1 gaps |
+| The Walking Dead Universe | `62fa8176b9884200074ef5ae` | 560 | 1 gaps |
+| Charmed | `6a2b0d669465b98649cd0ba1` | 552 | 1 gaps |
+| Supernatural Drama | `5f24662bebe0f0000767de32` | 552 | 1 gaps |
+| The Twilight Zone | `67352ed93a61d4000881f9fa` | 552 | 1 gaps |
+| Doctor Who Classic | `5ce4475cd43850831ca91ce7` | 544 | 1 gaps |
+| Ancient Aliens | `6887a8fd8e92b5e0a7244e88` | 535 | 1 gaps |
+| Andromeda | `66c638726838ee00085ac20d` | 507 | 1 gaps |
+| Ghost Whisperer | `6a2b0e66c2b638404f0a4ffb` | 507 | 1 gaps |
+| Pluto TV Adventure | `69d7ebb726eeec84158e28cb` | 507 | 1 gaps |
+| Pluto TV Paranormal | `5adf96e3e738977e2c31cb04` | 507 | 1 gaps |
+| Pluto TV Sci-Fi | `5b4fc274694c027be6ed3eea` | 507 | 1 gaps |
+| Star Trek | `5efbd39f8c4ce900075d7698` | 507 | 1 gaps |
+| Star Trek: Deep Space Nine | `65c69bbfd77d450008c7ffee` | 507 | 1 gaps |
+| Star Trek: Enterprise | `695c32671ca20bb8ca7fd8f7` | 507 | 1 gaps |
+| Star Trek: The Next Generation | `695c32e61ca20bb8ca802eb9` | 507 | 1 gaps |
+| Star Trek: Voyager | `634dacf51d90320007fcd5fa` | 507 | 1 gaps |
+| Stargate | `620bfa7df72827000703ddb1` | 507 | 1 gaps |
+| The X-Files | `6913e381b6bf26bb6e798c13` | 507 | 1 gaps |
+| Universal Monsters | `65a9b20f0c7ff50008d3a3b6` | 504 | 1 gaps |
+| Battlestar Galactica | `69d7ebff029c431826bd328e` | 447 | 1 gaps |
 | Continuum | `6a1610bebdf296985fd95603-66ce3ef09ac0b1441b19ca2b` | 385 | 1 gaps |
-| Cosmic Frontiers | `6a1610bebdf296985fd95603-63616d4c9fdbf7808e22baee` | 102 | 1 gaps |
-| Dark Matter TV | `6a1610bebdf296985fd95603-5eea605674085f0040ddc7a6` | 96 | 1 gaps |
-| Farscape | `6a1610bebdf296985fd95603-635195e9ccee3e1547a8831a` | 56 | 1 gaps |
+| Dark Matter TV | `6a1610bebdf296985fd95603-5eea605674085f0040ddc7a6` | 114 | 1 gaps |
+| Cosmic Frontiers | `6a1610bebdf296985fd95603-63616d4c9fdbf7808e22baee` | 107 | 1 gaps |
 
-### Classic TV (24 incomplete)
+### Classic TV (25 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
+| MeTV | `MeTV.us@SD` | 1440 | no upcoming listings |
 | Retro TV (720p) [Geo-blocked] | `RetroTV.us@East` | 1440 | no upcoming listings |
 | Retro vision TV (720p) [Not 24/7] | `RetrovisionTV.do@HD` | 1440 | no upcoming listings |
 | TVS Cipher Network (360p) | `TVSCipherNetwork.us@SD` | 1440 | no upcoming listings |
@@ -1500,19 +1523,19 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | TVS Tally Ho (360p) | `TVSTallyHo.us@SD` | 1440 | no upcoming listings |
 | TVS Tavern (480p) | `TVSTavern.us@SD` | 1440 | no upcoming listings |
 | TVS Vintage Network (360p) | `TVSVintageNetwork.us@SD` | 1440 | no upcoming listings |
-| Beverly Hillbillies | `5f7796e470510900070d4e3d` | 530 | 1 gaps |
-| Classic TV: Families | `61325d18f5166c00081b84e0` | 530 | 1 gaps |
-| Happy Days | `5f7794162a4559000781fc12` | 530 | 1 gaps |
-| Hogan's Heroes | `68939e206727ec919bb39061` | 530 | 1 gaps |
-| I Love Lucy | `634f3011f4fff20007431641` | 530 | 1 gaps |
-| Mission Impossible | `5f77977bd924d80007eee60c` | 530 | 1 gaps |
-| The Andy Griffith Show | `60f75178e7f8aa0007e9c259` | 530 | 1 gaps |
-| Three's Company | `5ef3977e5d773400077de284` | 530 | 1 gaps |
-| The FBI | `6ad7a739256eee83f133749e` | 528 | 1 gaps |
-| Matlock | `60f754f98185580007eb0754` | 500 | 1 gaps |
-| The Love Boat | `5f7794a788d29000079d2f07` | 500 | 1 gaps |
-| Touched By An Angel | `6a2b0edf201df02a8bfea30a` | 500 | 1 gaps |
-| Dick Van Dyke | `6a1610bebdf296985fd95603-6449369eb3ff17382cae5801` | 410 | 1 gaps |
+| Beverly Hillbillies | `5f7796e470510900070d4e3d` | 537 | 1 gaps |
+| Classic TV: Families | `61325d18f5166c00081b84e0` | 537 | 1 gaps |
+| Happy Days | `5f7794162a4559000781fc12` | 537 | 1 gaps |
+| Hogan's Heroes | `68939e206727ec919bb39061` | 537 | 1 gaps |
+| I Love Lucy | `634f3011f4fff20007431641` | 537 | 1 gaps |
+| Mission Impossible | `5f77977bd924d80007eee60c` | 537 | 1 gaps |
+| The Andy Griffith Show | `60f75178e7f8aa0007e9c259` | 537 | 1 gaps |
+| Three's Company | `5ef3977e5d773400077de284` | 537 | 1 gaps |
+| The FBI | `6ad7a739256eee83f133749e` | 517 | 1 gaps |
+| Matlock | `60f754f98185580007eb0754` | 507 | 1 gaps |
+| The Love Boat | `5f7794a788d29000079d2f07` | 507 | 1 gaps |
+| Touched By An Angel | `6a2b0edf201df02a8bfea30a` | 507 | 1 gaps |
+| Dick Van Dyke | `6a1610bebdf296985fd95603-6449369eb3ff17382cae5801` | 405 | 1 gaps |
 
 ### Drama (24 incomplete)
 
@@ -1521,106 +1544,76 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | BBC Drama US (1080p) | `BBCDrama.uk@US` | 1440 | no upcoming listings |
 | Dance Moms by Lifetime | `6a1610bebdf296985fd95603-63ec13cb290593c3fc279f48` | 720 | 2 gaps |
 | Duck Dynasty by A&E | `6a1610bebdf296985fd95603-63f688faf615dc7d3f9071f7` | 720 | 2 gaps |
-| Nikita | `6ad7a4b9e341f17f18906572` | 554 | 1 gaps |
-| TV Land Drama | `5d40bebc5e3d2750a2239d7e` | 545 | 1 gaps |
-| Third Watch | `6ad7a8411beb399aadd298d3` | 533 | 1 gaps |
-| Degrassi | `5c6eeb85c05dfc257e5a50c4` | 530 | 1 gaps |
-| Pluto TV Royal Drama | `6a4fd96d7652851fb490204f` | 530 | 1 gaps |
-| Highway to Heaven | `6aeb69ece2d1f544c5f08906` | 521 | 1 gaps |
-| Murdoch Mysteries | `6afb3e44365deb3f0203e1f2` | 518 | 1 gaps |
-| Nip/Tuck | `6ad7a57b1190f084ae117fe7` | 518 | 1 gaps |
-| Narcos | `5f7274806621ff00072651ff` | 515 | 1 gaps |
-| BritBox Mysteries | `60f5d389985a0c0007357304` | 508 | 1 gaps |
-| Beverly Hills 90210 | `5f4d83e0a382c00007bc02e7` | 500 | 1 gaps |
-| Blue Bloods | `61b3b8c645b45d0007a9bb8d` | 500 | 1 gaps |
-| Classic TV Drama | `5f15e3cccf49290007053c67` | 500 | 1 gaps |
-| Criminal Minds | `65653817c917a5000844bc30` | 500 | 1 gaps |
-| Dynasty | `64d1606b4c5ed80008e3b8b9` | 500 | 1 gaps |
-| Feel Good Drama | `65775af3b3801200084a3aa4` | 500 | 1 gaps |
-| Heartland | `61f07513227feb00073ee6bc` | 500 | 1 gaps |
-| Jane the Virgin | `6a4bf0a89ad0c6d75edc026b` | 500 | 1 gaps |
-| More TV Drama | `613260e4bdb71c00070d63fa` | 500 | 1 gaps |
-| Pluto TV Hometown Drama | `69d6c7befde57cd5ba0160c3` | 500 | 1 gaps |
-| Asian Drama | `6a1610bebdf296985fd95603-685f27cca7111a932d28f1ae` | 260 | 3 gaps |
+| Murdoch Mysteries | `6afb3e44365deb3f0203e1f2` | 558 | 1 gaps |
+| Pluto TV Royal Drama | `6a4fd96d7652851fb490204f` | 552 | 1 gaps |
+| TV Land Drama | `5d40bebc5e3d2750a2239d7e` | 552 | 1 gaps |
+| BritBox Mysteries | `60f5d389985a0c0007357304` | 541 | 1 gaps |
+| Degrassi | `5c6eeb85c05dfc257e5a50c4` | 537 | 1 gaps |
+| Highway to Heaven | `6aeb69ece2d1f544c5f08906` | 526 | 1 gaps |
+| Nip/Tuck | `6ad7a57b1190f084ae117fe7` | 524 | 1 gaps |
+| Third Watch | `6ad7a8411beb399aadd298d3` | 521 | 1 gaps |
+| Nikita | `6ad7a4b9e341f17f18906572` | 519 | 1 gaps |
+| Beverly Hills 90210 | `5f4d83e0a382c00007bc02e7` | 507 | 1 gaps |
+| Blue Bloods | `61b3b8c645b45d0007a9bb8d` | 507 | 1 gaps |
+| Classic TV Drama | `5f15e3cccf49290007053c67` | 507 | 1 gaps |
+| Criminal Minds | `65653817c917a5000844bc30` | 507 | 1 gaps |
+| Dynasty | `64d1606b4c5ed80008e3b8b9` | 507 | 1 gaps |
+| Feel Good Drama | `65775af3b3801200084a3aa4` | 507 | 1 gaps |
+| Heartland | `61f07513227feb00073ee6bc` | 507 | 1 gaps |
+| Jane the Virgin | `6a4bf0a89ad0c6d75edc026b` | 507 | 1 gaps |
+| More TV Drama | `613260e4bdb71c00070d63fa` | 507 | 1 gaps |
+| Pluto TV Hometown Drama | `69d6c7befde57cd5ba0160c3` | 507 | 1 gaps |
+| Narcos | `5f7274806621ff00072651ff` | 492 | 1 gaps |
+| Asian Drama | `6a1610bebdf296985fd95603-685f27cca7111a932d28f1ae` | 444 | 3 gaps |
 
-### Game Shows (24 incomplete)
-
-| Channel | Guide ID | Missing minutes | Status |
-|---|---|---:|---|
-| TVS Quiz Show Network (720p) | `TVSQuizShowNetwork.us@SD` | 1440 | no upcoming listings |
-| Scrambled Up | `US1400019FA` | 1131 | 1 gaps |
-| Celebrity Name Game | `US1900010IY` | 1126 | 1 gaps |
-| Let's Make A Deal Classic | `US7000229B` | 1126 | 1 gaps |
-| Price is Right | `US5000052H1` | 1110 | 1 gaps |
-| Game Show Central | `5e54187aae660e00093561d6` | 553 | 1 gaps |
-| Family Feud Classic | `643f03b9d8436e0008edf021` | 549 | 1 gaps |
-| Beyond the Gates | `687ff00ff6bc08130f16ab81` | 545 | 1 gaps |
-| Deal or No Deal | `5e9debf8c881310007d7bde1` | 545 | 1 gaps |
-| Supermarket Sweep | `649ddbfb6f29ec000874ca9e` | 545 | 1 gaps |
-| Confess by Nosey | `634ee8f95aa9870007248333` | 541 | 1 gaps |
-| Tony Robbins Network | `68757effdf333e336be1e49f` | 541 | 1 gaps |
-| Judge Nosey | `5e9decb953e157000752321c` | 540 | 1 gaps |
-| Nosey | `5aec96ec5126c2157123c657` | 540 | 1 gaps |
-| BUZZR | `5812bfbe4ced4f7b601b12e6` | 530 | 1 gaps |
-| Best of Dr. Phil | `60f760bbdf090700075d7bfe` | 530 | 1 gaps |
-| Hot Bench | `6036e6e7ac69c400072afca2` | 530 | 1 gaps |
-| Pluto TV Game Shows | `6036e7c385749f00075dbd3b` | 530 | 1 gaps |
-| The Judge Judy Channel | `6283d51144ad8f0007fa382d` | 530 | 1 gaps |
-| HSN | `5f8a02476b72230007e62b7d` | 500 | 1 gaps |
-| Shop LC | `68ee9a999938143525bfc385` | 500 | 1 gaps |
-| The Price Is Right | `643f035d5a0cd50008361534` | 500 | 1 gaps |
-| The Price Is Right: The Barker Era | `5f7791b8372da90007fd45e6` | 500 | 1 gaps |
-| Let's Make A Deal | `6267352efcf21c0007c76642` | 499 | 1 gaps |
-
-### Relaxation (21 incomplete)
+### Relaxation (20 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
 | Better Life Nature Channel (480p) | `BetterLifeNatureChannel.us@SD` | 1440 | no upcoming listings |
-| Pleasant Programming (1080p) | `PleasantProgramming.us@HD` | 1440 | no upcoming listings |
 | Pluto TV Sanctuary | `PlutoTVSanctuary.us@SD` | 1440 | no upcoming listings |
 | Screen Dreams (720p) | `ScreenDreams.us@SD` | 1440 | no upcoming listings |
-| Loupe 4K | `USBB1000002TK` | 1130 | 1 gaps |
-| Luxe Fireplace Vibes | `US2900004L2` | 1129 | 1 gaps |
-| Beach Bonfire Vibes | `US14000119Q` | 1128 | 1 gaps |
-| Fireplace Vibes | `USBA3800004EL` | 1123 | 1 gaps |
-| Clarity 4K | `USBA3800005NI` | 1111 | 1 gaps |
-| Clarity 4K (2160p) [Geo-blocked] | `Clarity4K.us@SD` | 1111 | 1 gaps |
-| Storm Vibes | `US1400014N9` | 1108 | 1 gaps |
-| Stingray Naturescape | `USAK3508705A` | 1101 | 1 gaps |
-| Cozy Vibes | `US2900005NW` | 1098 | 1 gaps |
-| Cosmos | `US2900025U8` | 1090 | 1 gaps |
-| Ocean Vibes | `US700012OU` | 1087 | 1 gaps |
-| Winter Vibes | `US1400010S0` | 1084 | 1 gaps |
-| Island Vibes | `US1400007V6` | 1079 | 1 gaps |
-| Rainy Day Vibes | `US14000030Y` | 1079 | 1 gaps |
-| Campfire Vibes | `US1500002I2` | 1077 | 1 gaps |
-| Stingray Spa | `USBD3500013DG` | 1040 | 1 gaps |
-| XITE Just Chill | `USBB2300003JZ` | 1040 | 1 gaps |
+| Cozy Vibes | `US2900005NW` | 1147 | 1 gaps |
+| Clarity 4K | `USBA3800005NI` | 1143 | 1 gaps |
+| Clarity 4K (2160p) [Geo-blocked] | `Clarity4K.us@SD` | 1143 | 1 gaps |
+| Cosmos | `US2900025U8` | 1143 | 1 gaps |
+| Loupe 4K | `USBB1000002TK` | 1138 | 1 gaps |
+| Rainy Day Vibes | `US14000030Y` | 1133 | 1 gaps |
+| Campfire Vibes | `US1500002I2` | 1126 | 1 gaps |
+| Ocean Vibes | `US700012OU` | 1115 | 1 gaps |
+| Beach Bonfire Vibes | `US14000119Q` | 1113 | 1 gaps |
+| Luxe Fireplace Vibes | `US2900004L2` | 1108 | 1 gaps |
+| Stingray Naturescape | `USAK3508705A` | 1108 | 1 gaps |
+| Winter Vibes | `US1400010S0` | 1102 | 1 gaps |
+| Island Vibes | `US1400007V6` | 1098 | 1 gaps |
+| Fireplace Vibes | `USBA3800004EL` | 1088 | 1 gaps |
+| Storm Vibes | `US1400014N9` | 1087 | 1 gaps |
+| Stingray Spa | `USBD3500013DG` | 1047 | 1 gaps |
+| XITE Just Chill | `USBB2300003JZ` | 1047 | 1 gaps |
 
 ### Holiday (19 incomplete)
 
 | Channel | Guide ID | Missing minutes | Status |
 |---|---|---:|---|
-| Movie Hub Holiday | `US3600007N4` | 1135 | 1 gaps |
-| Hallmark Holiday Favorites | `USBD270001633` | 1116 | 1 gaps |
-| Holiday Fireplace Vibes | `US3600005FR` | 1109 | 1 gaps |
-| Christmas Vibes | `US3600006IN` | 1085 | 1 gaps |
-| Stingray Greatest Holiday Hits | `USBD3500022DN` | 1040 | 1 gaps |
-| Stingray Hot Country Christmas | `USBD3300021KV` | 1040 | 1 gaps |
-| America's Funniest Home Videos: Holiday Edition | `6a1610bebdf296985fd95603-690549d77a3fc35d95153b9e` | 596 | 3 gaps |
-| Hallmark Movies & More Holiday Favorites | `628e685ba3811100070551a8` | 548 | 1 gaps |
-| Home for the Holidays | `6334a3355471ee0007609e21` | 530 | 1 gaps |
-| Stingray Holidayscapes | `66ff1d5a565d3a000892bdcd` | 530 | 1 gaps |
-| Places & Spaces | `66e0b265dd2d690008c5496b` | 529 | 1 gaps |
-| BET Holiday Movies | `68f690e7a25ba0aab32bed92` | 515 | 1 gaps |
-| Crackling Fireplace | `5bf48085851dd5632e2f7b4d` | 500 | 1 gaps |
-| Festive Fireplace | `614501c653ceee000772b0ca` | 500 | 1 gaps |
-| Pluto TV Mistletoe | `5d9ccd538661290009ecbdb7` | 500 | 1 gaps |
-| Christmas Plus | `6a1610bebdf296985fd95603-634700569d64afa6830d1521` | 489 | 4 gaps |
-| Lifetime Holiday Movie Favorites | `63335b193583440007c859fb` | 476 | 1 gaps |
-| Pluto TV Christmas | `63335df531a7590007c226b9` | 455 | 1 gaps |
-| Vevo Holiday | `6334a3ffdc283500076acf92` | 440 | 1 gaps |
+| Hallmark Holiday Favorites | `USBD270001633` | 1134 | 1 gaps |
+| Holiday Fireplace Vibes | `US3600005FR` | 1129 | 1 gaps |
+| Christmas Vibes | `US3600006IN` | 1105 | 1 gaps |
+| Movie Hub Holiday | `US3600007N4` | 1105 | 1 gaps |
+| Stingray Greatest Holiday Hits | `USBD3500022DN` | 1047 | 1 gaps |
+| Stingray Hot Country Christmas | `USBD3300021KV` | 1047 | 1 gaps |
+| Places & Spaces | `66e0b265dd2d690008c5496b` | 547 | 1 gaps |
+| Home for the Holidays | `6334a3355471ee0007609e21` | 537 | 1 gaps |
+| Stingray Holidayscapes | `66ff1d5a565d3a000892bdcd` | 537 | 1 gaps |
+| Hallmark Movies & More Holiday Favorites | `628e685ba3811100070551a8` | 508 | 1 gaps |
+| Crackling Fireplace | `5bf48085851dd5632e2f7b4d` | 507 | 1 gaps |
+| Festive Fireplace | `614501c653ceee000772b0ca` | 507 | 1 gaps |
+| Pluto TV Mistletoe | `5d9ccd538661290009ecbdb7` | 507 | 1 gaps |
+| BET Holiday Movies | `68f690e7a25ba0aab32bed92` | 492 | 1 gaps |
+| Lifetime Holiday Movie Favorites | `63335b193583440007c859fb` | 486 | 1 gaps |
+| Pluto TV Christmas | `63335df531a7590007c226b9` | 447 | 1 gaps |
+| Vevo Holiday | `6334a3ffdc283500076acf92` | 447 | 1 gaps |
+| Christmas Plus | `6a1610bebdf296985fd95603-634700569d64afa6830d1521` | 441 | 3 gaps |
+| America's Funniest Home Videos: Holiday Edition | `6a1610bebdf296985fd95603-690549d77a3fc35d95153b9e` | 260 | 3 gaps |
 
 ### Shopping (17 incomplete)
 
@@ -1640,9 +1633,9 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 | RVTV (1080p) | `RVTV.us@HD` | 1440 | no upcoming listings |
 | TVS Consumer Direct (720p) | `TVSConsumerDirect.us@SD` | 1440 | no upcoming listings |
 | Timeless TV | `TimelessTV.us@SD` | 1440 | no upcoming listings |
-| Deal Zone | `USBB52000246M` | 1093 | 1 gaps |
+| Deal Zone | `USBB52000246M` | 1099 | 1 gaps |
 | Deal Zone Presented By History | `6a1610bebdf296985fd95603-63c9724c5feb7b9655cb1950` | 771 | 2 gaps |
-| The Repair Shop | `6ad7a7be43496b8a1caf7082` | 545 | 1 gaps |
+| The Repair Shop | `6ad7a7be43496b8a1caf7082` | 515 | 1 gaps |
 
 ### Weather (6 incomplete)
 
@@ -1650,8 +1643,8 @@ A missing channel has no upcoming programmes or at least one uncovered time slot
 |---|---|---:|---|
 | NorCast Weather (1080p) | `NorCastWeather.us@HD` | 1440 | no upcoming listings |
 | WeatherSpy (United States) (720p) | `WeatherSpy.us@SD` | 1440 | no upcoming listings |
-| WeatherNation | `USBC1500009LD` | 1100 | 1 gaps |
-| WeatherNation (1080p) | `WeatherNation.us@SD` | 1100 | 1 gaps |
-| WeatherSpy | `USAJ3400014LK` | 1100 | 1 gaps |
-| FOX Weather | `640a68880e884c0009979cc2` | 440 | 1 gaps |
+| WeatherSpy | `USAJ3400014LK` | 1137 | 1 gaps |
+| WeatherNation | `USBC1500009LD` | 1107 | 1 gaps |
+| WeatherNation (1080p) | `WeatherNation.us@SD` | 1107 | 1 gaps |
+| FOX Weather | `640a68880e884c0009979cc2` | 477 | 1 gaps |
 
